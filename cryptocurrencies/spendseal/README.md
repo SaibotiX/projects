@@ -116,6 +116,10 @@ Every line of code in this repository, except the third-party components listed 
 
 This project is not maintained. Issues, pull requests and questions will not be answered, and no updates are planned.
 It is provided as is, without warranty of any kind. You use it entirely at your own risk and are solely responsible for how you use it, including compliance with all laws, terms of service and licenses that apply to you. SaibotiX accepts no liability for any damage, loss or legal consequence arising from its use.
+SaibotiX has no formal education, licence or professional qualification in law, finance, medicine, security, cryptography or any other field this project touches. Nothing in it is legal, tax, financial, investment, medical, security or other professional advice, and nobody should make a decision because of it. Ask a qualified professional.
+Everything in it, including texts, figures and results, may be wrong, incomplete or out of date and was not independently checked. No promise is made that it is correct, secure, lawful in your country or fit for any purpose.
+Whoever runs, changes or passes on this project does so as its operator and is alone responsible for it: for its content and its users, for data protection, permits, taxes and age limits, and for any money or data it handles.
+All of this applies as far as the law allows. If one part of it does not hold, the rest still does.
 Names of third-party projects, products and services are used only to identify them. This project is not affiliated with or endorsed by any of them.
 
 ## License

@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "gone",
+  "slug": "boeing",
+  "life": 1335,
+  "born": 1994,
+  "last": 2020,
+  "note": "",
+  "text": "Cash dividends have been paid on common stock every year since 1942."
+ },
+ {
+  "kind": "gone",
+  "slug": "costco",
+  "life": 49,
+  "born": 1994,
+  "last": 2019,
+  "note": "",
+  "text": "We generally have not experienced difficulty in obtaining sufficient quantities of merchandise and believe that if current sources of supply became unavailable, we would be able to obtain alternative sources without substantial disruption of our business."
+ },
+ {
+  "kind": "gone",
+  "slug": "homedepot",
+  "life": 52,
+  "born": 1994,
+  "last": 2001,
+  "note": "",
+  "text": "We have never experienced a strike or any work stoppage, and we believe that our employee relations are good."
+ },
+ {
+  "kind": "gone",
+  "slug": "netflix",
+  "life": 428,
+  "born": 2003,
+  "last": 2016,
+  "note": "",
+  "text": "We rely exclusively on the U.S. Postal Service to deliver DVDs from our shipping centers and to return DVDs to us from our members."
+ },
+ {
+  "kind": "gone",
+  "slug": "amazon",
+  "life": 366,
+  "born": 1999,
+  "last": 2005,
+  "note": "",
+  "text": "We have incurred significant net losses since we began doing business."
+ },
+ {
+  "kind": "gone",
+  "slug": "radioshack",
+  "life": 2267,
+  "born": 2005,
+  "last": 2012,
+  "note": "",
+  "text": "Dividends: We have paid common stock cash dividends for 25 consecutive years."
+ },
+ {
+  "kind": "could",
+  "slug": "boeing",
+  "life": 7849,
+  "born": 2012,
+  "last": 2026,
+  "note": "",
+  "before": "In addition, technical or quality issues could lead to schedule delays and cost impacts, which could increase our estimated cost to perform the work or reduce our estimated price, either of which could result in a material charge or otherwise adversely affect our financial condition.",
+  "after": "Technical, quality and production issues have in the past and could in the future result in schedule delays and cost impacts, which could increase our estimated cost to perform the work or reduce our estimated price, either of which could result in a material charge or otherwise adversely affect our financial condition.",
+  "changed": 2026
+ },
+ {
+  "kind": "could",
+  "slug": "tesla",
+  "life": 3650,
+  "born": 2016,
+  "last": 2026,
+  "note": "",
+  "before": "We also may face similar claims related to any misuse or failures of new technologies that we are pioneering, including autopilot in our vehicles.",
+  "after": "We have experienced and we expect to continue to face claims related to misuse or failures of new technologies that we are pioneering, including autopilot in our vehicles.",
+  "changed": 2018
+ },
+ {
+  "kind": "could",
+  "slug": "svb",
+  "life": 7602,
+  "born": 2017,
+  "last": 2023,
+  "note": "Filed on 24 February 2023. The bank was closed by regulators on 10 March.",
+  "before": "There can be no assurance that these companies will be able to continue to obtain funding at current valuation levels, if at all and valuations may drop in a meaningful manner, which may impact the financial health of our client companies.",
+  "after": "There can be no assurance that these companies will be able to continue to obtain funding at prior or current valuation levels, if at all, and valuations may drop, and in certain cases, have dropped, in a meaningful manner.",
+  "changed": 2023
+ },
+ {
+  "kind": "could",
+  "slug": "target",
+  "life": 3164,
+  "born": 2023,
+  "last": 2026,
+  "note": "",
+  "before": "In addition, sustained high rates of inventory shrink at certain stores could impact the profitability of those stores and result in the impairment of long-term assets.",
+  "after": "In addition, sustained high rates of inventory shrink at certain stores have contributed, and may continue to contribute, to the closure of certain stores and the impairment of long-term assets.",
+  "changed": 2024
+ },
+ {
+  "kind": "could",
+  "slug": "uber",
+  "life": 242,
+  "born": 2020,
+  "last": 2026,
+  "note": "",
+  "before": "Furthermore, the costs associated with defending, settling, or resolving pending and future lawsuits (including demands for arbitration) relating to the classification of Drivers could be material to our business.",
+  "after": "Furthermore, the costs associated with defending, settling, or resolving pending and future lawsuits (including demands for arbitration) relating to the classification of Drivers have been and may continue to be material to our business.",
+  "changed": 2021
+ },
+ {
+  "kind": "could",
+  "slug": "facebook",
+  "life": 446,
+  "born": 2013,
+  "last": 2026,
+  "note": "",
+  "before": "Our business, financial condition, and results of operations could be adversely affected as a result of an unfavorable resolution of the disputes and litigation referred to above.",
+  "after": "We have experienced unfavorable outcomes in such disputes and litigation in the past, and our business, financial condition, and results of operations could be adversely affected as a result of an unfavorable resolution of the disputes and litigation referred to above.",
+  "changed": 2020
+ },
+ {
+  "kind": "first",
+  "slug": "starbucks",
+  "life": 1131,
+  "born": 2005,
+  "last": 2011,
+  "note": "Fifteen years before Covid-19.",
+  "text": "A regional or global health pandemic could severely affect Starbucks business."
+ },
+ {
+  "kind": "first",
+  "slug": "countrywide",
+  "life": 86,
+  "born": 1994,
+  "last": 1994,
+  "note": "A mortgage lender, in its oldest report here. Bought by Bank of America in 2008.",
+  "text": "In addition, the Company is currently using CLUES, a proprietary artificial intelligence system that the Company believes expedites the review of applications, credit reports and property appraisals."
+ },
+ {
+  "kind": "first",
+  "slug": "borders",
+  "life": 15,
+  "born": 1997,
+  "last": 1999,
+  "note": "A chain of bookshops, in its oldest report here.",
+  "text": "The inventory management system includes a centrally controlled \"expert\" system that uses artificial intelligence principles to forecast sales and recommend inventory levels for each book in each store."
+ },
+ {
+  "kind": "first",
+  "slug": "fedex",
+  "life": 6618,
+  "born": 2017,
+  "last": 2021,
+  "note": "",
+  "text": "For instance, in May 2017 FedEx was one of many companies attacked by the rapidly spreading ransomware described as WannaCry that exploited vulnerability in Microsoft Windows and infected computers using that program, encrypting files and holding them for ransom."
+ },
+ {
+  "kind": "first",
+  "slug": "chegg",
+  "life": 2902,
+  "born": 2026,
+  "last": 2026,
+  "note": "",
+  "text": "This issue impacts education technology companies broadly, where students see generative AI products like ChatGPT and others as strong alternatives to vertically specialized solutions for education such as Chegg."
+ }
+]

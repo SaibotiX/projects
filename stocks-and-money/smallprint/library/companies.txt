@@ -1,0 +1,133 @@
+# slug|name|trade|SEC number, with the filing years it is used for|free|how it ended
+apple|Apple|tech|320193|free|
+microsoft|Microsoft|tech|789019||
+amazon|Amazon|shops|1018724||
+google|Google (Alphabet)|tech|1288776:-2015,1652044:2016-||
+facebook|Facebook (Meta)|tech|1326801|free|
+netflix|Netflix|media|1065280|free|
+tesla|Tesla|cars|1318605||
+nvidia|Nvidia|tech|1045810||
+intel|Intel|tech|50863||
+ibm|IBM|tech|51143||
+oracle|Oracle|tech|777676:-2005,1341439:2006-||
+cisco|Cisco|tech|858877||
+adobe|Adobe|tech|796343||
+boeing|Boeing|planes|12927|free|
+gm|General Motors|cars|40730:-2009,1467858:2010-||
+ford|Ford|cars|37996||
+ge|General Electric|makers|40545||
+cocacola|Coca-Cola|food|21344||
+pepsico|PepsiCo|food|77476||
+mcdonalds|McDonald's|food|63908|free|
+starbucks|Starbucks|food|829224||
+nike|Nike|makers|320187||
+disney|Disney|media|1001039:-2018,1744489:2019-||
+walmart|Walmart|shops|104169||
+costco|Costco|shops|909832||
+target|Target|shops|27419||
+homedepot|Home Depot|shops|354950||
+exxon|Exxon Mobil|energy|34088||
+chevron|Chevron|energy|93410||
+pfizer|Pfizer|health|78003||
+jnj|Johnson & Johnson|health|200406||
+merck|Merck|health|64978:-2009,310158:2010-||
+moderna|Moderna|health|1682852||
+altria|Philip Morris (Altria)|tobacco|764180|free|
+pmi|Philip Morris International|tobacco|1413329||
+jpmorgan|JPMorgan Chase|money|19617||
+goldman|Goldman Sachs|money|886982||
+citi|Citigroup|money|831001||
+bofa|Bank of America|money|70858||
+wellsfargo|Wells Fargo|money|72971||
+berkshire|Berkshire Hathaway|money|109694:-1998,1067983:1999-||
+aig|AIG|money|5272||
+visa|Visa|money|1403161||
+mastercard|Mastercard|money|1141391||
+paypal|PayPal|money|1633917||
+coinbase|Coinbase|money|1679788||
+block|Square (Block)|money|1512673||
+strategy|MicroStrategy (Strategy)|tech|1050446||
+robinhood|Robinhood|money|1783879||
+uber|Uber|travel|1543151||
+airbnb|Airbnb|travel|1559720||
+zoom|Zoom|tech|1585521||
+equifax|Equifax|money|33185||
+ebay|eBay|shops|1065088||
+mattel|Mattel|makers|63276||
+hasbro|Hasbro|makers|46080||
+pg|Procter & Gamble|makers|80424||
+colgate|Colgate-Palmolive|makers|21665||
+kellogg|Kellogg|food|55067||
+hershey|Hershey|food|47111||
+peloton|Peloton|makers|1639825||
+gamestop|GameStop|shops|1326380||
+amc|AMC Theatres|media|1411579||
+carnival|Carnival Cruise|travel|815097||
+delta|Delta Air Lines|planes|27904||
+united|United Airlines|planes|100517||
+southwest|Southwest Airlines|planes|92380||
+marriott|Marriott|travel|1048286||
+lockheed|Lockheed Martin|planes|936468||
+palantir|Palantir|tech|1321655||
+smithwesson|Smith & Wesson|makers|1092796||
+ruger|Sturm Ruger|makers|95029||
+nytimes|New York Times|media|71691||
+duolingo|Duolingo|tech|1562088||
+cloudflare|Cloudflare|tech|1477333||
+verizon|Verizon|phones|732712||
+att|AT&T|phones|732717||
+comcast|Comcast|phones|22301:-2002,1166691:2003-||
+harley|Harley-Davidson|cars|793952||
+wwe|World Wrestling Entertainment|media|1091907||Merged with UFC into TKO in 2023
+xerox|Xerox|makers|108772||
+kodak|Kodak|makers|31235|free|
+unitedhealth|UnitedHealth|health|731766||
+snap|Snapchat (Snap)|tech|1564408||
+roblox|Roblox|media|1315098||
+ea|Electronic Arts|media|712515||
+symantec|Norton (Symantec, Gen)|tech|849399||
+chegg|Chegg|tech|1364954||
+twitter|Twitter|tech|1418091||Taken private in October 2022
+yahoo|Yahoo|tech|1011006||Sold its operating business to Verizon in 2017
+aol|AOL and Time Warner|media|883780:-2000,1105705:2001-||AOL and Time Warner merged in 2001 and parted in 2009; AT&T bought Time Warner in 2018
+lehman|Lehman Brothers|money|806085|free|Filed for bankruptcy in September 2008
+worldcom|WorldCom|phones|723527||Filed for bankruptcy in July 2002, later called MCI, bought by Verizon in 2006
+bearstearns|Bear Stearns|money|777001||Sold to JPMorgan in 2008
+wamu|Washington Mutual|money|933136:-2008||Closed by regulators in September 2008
+countrywide|Countrywide|money|25191||Bought by Bank of America in 2008
+blockbuster|Blockbuster|media|1085734|free|Filed for bankruptcy in September 2010
+borders|Borders bookshops|shops|940510||Filed for bankruptcy in February 2011, its last shops closed that year
+toysrus|Toys R Us|shops|1005414||Filed for bankruptcy in September 2017
+sears|Sears|shops|319256:-2004,1310067:2005-||Filed for bankruptcy in October 2018
+kmart|Kmart|shops|56824:-2003,1229206:2004-||Filed for bankruptcy in January 2002, merged with Sears in 2005
+circuitcity|Circuit City|shops|104599||Filed for bankruptcy in November 2008
+svb|Silicon Valley Bank|money|719739||Closed by regulators in March 2023
+wework|WeWork|travel|1813756||Filed for bankruptcy in November 2023
+bbby|Bed Bath & Beyond|shops|886158||Filed for bankruptcy in April 2023
+radioshack|RadioShack|shops|96289||Filed for bankruptcy in February 2015
+polaroid|Polaroid|makers|79326||Filed for bankruptcy in October 2001
+compaq|Compaq|tech|714154||Bought by Hewlett-Packard in 2002
+sun|Sun Microsystems|tech|709519||Bought by Oracle in 2010
+enron|Enron|energy|72859:-1997,1024401:1998-|free|Filed for bankruptcy in December 2001
+fannie|Fannie Mae|money|310522||
+barnesnoble|Barnes & Noble|shops|890491||Taken private in 2019
+monsanto|Monsanto|food|1110783||Bought by Bayer in 2018
+netscape|Netscape|tech|944458||Bought by AOL in 1999
+palm|Palm|tech|1100389||Bought by Hewlett-Packard in 2010
+webvan|Webvan|shops|1092657||Filed for bankruptcy in July 2001
+amr|American Airlines|planes|6201||
+merrill|Merrill Lynch|money|65100:-2008||Bought by Bank of America in January 2009
+rosettastone|Rosetta Stone|tech|1351285||Bought by Cambium Learning in 2020
+beyondmeat|Beyond Meat|food|1655210||
+gopro|GoPro|makers|1500435||
+fitbit|Fitbit|makers|1447599||Bought by Google in 2021
+silvergate|Silvergate|money|1312109||Said in March 2023 that it would wind down its bank
+levis|Levi Strauss|makers|94845||
+moodys|Moody's|money|1059556||
+pge|PG&E|energy|1004980||
+livenation|Live Nation (Ticketmaster)|media|1335258||
+weightwatchers|Weight Watchers|health|105319||
+23andme|23andMe|health|1804591||Filed for bankruptcy in March 2025
+peabody|Peabody (coal)|energy|1064728||
+ups|UPS|travel|1090727||
+fedex|FedEx|travel|1048911||

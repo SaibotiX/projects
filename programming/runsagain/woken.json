@@ -1,0 +1,3723 @@
+[
+ {
+  "piece": "bsd/arithmetic",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "arithmetic.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "End",
+     "keys": "{ctrl-c}"
+    }
+   ]
+  },
+  "about": {
+   "what": "quick sums against the clock, and it never tells you the right answer",
+   "how": "Work out the sum, type the answer and press Enter. It says Right! or What? and asks until you get it right. After 20 sums you see your score and your time. Sums you got wrong come back more often. To leave press Ctrl and C together: you see your score.",
+   "author": "Eamonn McManus",
+   "year": 1989,
+   "proof": "Eamonn McManus of Trinity College Dublin",
+   "story": "The manual says that it \"cannot be persuaded to tell you the right answer. You must work it out for yourself.\"",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "keys": "{wait 1000}4{enter}{wait 1000}{ctrl-c}",
+    "shows": [
+     "Right!",
+     "Rights 1; Wrongs 0; Score 100%"
+    ],
+    "says": "one sum, then the score",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-o",
+     "x/"
+    ],
+    "keys": "{wait 1000}5{enter}4{enter}{wait 500}{ctrl-d}",
+    "shows": [
+     "What?",
+     "Right!"
+    ],
+    "says": "multiplication and division, first wrong, then right",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/atc",
+  "changes": [],
+  "place": {
+   "/usr/share/games/atc/Game_List": "games/Game_List",
+   "/usr/share/games/atc/Killer": "games/Killer",
+   "/usr/share/games/atc/crossover": "games/crossover",
+   "/usr/share/games/atc/default": "games/default",
+   "/usr/share/games/atc/easy": "games/easy",
+   "/usr/share/games/atc/game_2": "games/game_2",
+   "/var/games/atc_score": ""
+  },
+  "recipe": {
+   "main": "main.c",
+   "define": {
+    "BSD": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-g",
+    "easy"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "?",
+     "keys": "?"
+    },
+    {
+     "label": "Undo",
+     "keys": "{backspace}"
+    }
+   ]
+  },
+  "about": {
+   "what": "you are the air traffic controller, and the planes do not wait",
+   "how": "Each plane is a letter with its height: a7 flies at 7000 feet. The list on the right says where it must go: E0 is exit 0, A0 is airport 0. Give orders by letters, then Enter. aa9 sends plane a to height 9, which it needs at an exit. ata turns it west, atd east, atw north, atx south. atte0 turns it towards exit 0. To land, go to height 0 exactly over the airport. ? lists what you may type next. Two planes side by side crash. Leave with Ctrl and C together, then y.",
+   "author": "Ed James",
+   "year": 1987,
+   "proof": "Copyright (c) 1987 by Ed James, UC Berkeley.",
+   "story": "The manual: \"This game is based on someone's description of the overall flavor of a game written for some unknown PC many years ago, maybe.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 500}aa9{enter}{wait 6000}ata{enter}{wait 37000}atw{enter}{wait 9000}",
+    "shows": [
+     "Safe: 1"
+    ],
+    "says": "plane a climbs, flies west and leaves at exit 0",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 500}aa9{enter}{wait 6000}atte0{enter}{wait 6000}atw{enter}{wait 14000}",
+    "shows": [
+     "Plane 'a' illegally left the flight arena."
+    ],
+    "says": "turned north too early",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/banner",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "banner.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-w",
+    "60"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 60,
+   "baud": 9600,
+   "ask": {
+    "label": "Print a banner that says",
+    "value": "Hi!"
+   }
+  },
+  "about": {
+   "what": "prints your words in letters as tall as a page",
+   "how": "Type a short word and start. The letters come out lying on their side, because the banner was meant for a long strip of printer paper: tilt your head to the right side and read from top to bottom. The signs < > [ ] and some others do not exist. It ends by itself.",
+   "author": "Mark Horton",
+   "year": 1980,
+   "proof": "Mark Horton",
+   "story": "The manual finds that the characters \", ' and & \"are funny looking (but in a useful way.)\"",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "-w",
+     "60",
+     "Hi!"
+    ],
+    "keys": "{wait 8000}",
+    "shows": [
+     "#########################################",
+     "########################"
+    ],
+    "says": "a greeting",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-w",
+     "60"
+    ],
+    "keys": "42{enter}{wait 8000}",
+    "shows": [
+     "Message:",
+     "######"
+    ],
+    "says": "it asks for the words if you give none",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/bcd",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "bcd.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 50,
+   "ask": {
+    "label": "Punch a card that says",
+    "value": "HELLO WORLD"
+   }
+  },
+  "about": {
+   "what": "punches your words into a computer card made of letters",
+   "how": "Type up to 48 letters and start. Your text stands on the top edge of the card, and below each letter you see its holes, drawn as ]. Letters have two holes, digits one. The program ends by itself; change the words and start again.",
+   "author": "Steve Hayman",
+   "year": 1989,
+   "proof": "Steve Hayman of the Indiana University Computer Science Dept.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "HELLO WORLD"
+    ],
+    "keys": "",
+    "shows": [
+     "/HELLO WORLD",
+     "|________________________________________________|"
+    ],
+    "says": "a card",
+    "seed": 1
+   },
+   {
+    "args": [],
+    "keys": "hi there{enter}{ctrl-d}",
+    "shows": [
+     "/HI THERE"
+    ],
+    "says": "typed by hand, small letters become capitals",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/caesar",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "caesar.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "End",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "cracks secret messages in which every letter was moved along the alphabet",
+   "how": "Type or paste a secret line and press Enter, for example: guvf vf n frperg zrffntr. The program finds out by itself how far the letters were moved, by counting which are frequent. Longer lines are easier for it. Go on with more lines. To leave press Ctrl and D together on an empty line.",
+   "author": "Stan King",
+   "year": 1989,
+   "proof": "Stan King, John Eldridge",
+   "story": "The program knows how often each letter stands in English text: E 13 percent, T 10.5, down to Z with .07.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "guvf vf n frperg zrffntr{enter}",
+    "shows": [
+     "this is a secret message"
+    ],
+    "says": "it finds the key by itself",
+    "seed": 1
+   },
+   {
+    "args": [
+     "13"
+    ],
+    "keys": "uryyb{enter}{ctrl-d}",
+    "shows": [
+     "hello"
+    ],
+    "says": "with a given key of 13",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/cal",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "cal.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "ask": {
+    "label": "Calendar of the year",
+    "value": "1752"
+   }
+  },
+  "about": {
+   "what": "any year from 1 to 9999 on one page, and one of them lacks eleven days",
+   "how": "Type a year and start. Try 1752 and look at September: after the 2nd comes the 14th, because the calendar was changed. Then try the year you were born. It ends by itself.",
+   "author": "Kim Letkeman",
+   "year": 1989,
+   "proof": "Kim Letkeman",
+   "story": "The manual says that the days after 2 September 1752 \"were eliminated by the reformation, so the calendar for that month is a bit unusual\".",
+   "shelf": "odd tools"
+  },
+  "examples": [
+   {
+    "args": [
+     "9",
+     "1752"
+    ],
+    "keys": "",
+    "shows": [
+     "September 1752",
+     "1  2 14 15 16"
+    ],
+    "says": "the month with the hole",
+    "seed": 1
+   },
+   {
+    "args": [
+     "1991"
+    ],
+    "keys": "",
+    "shows": [
+     "October               November              December"
+    ],
+    "says": "a whole year",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/canfield",
+  "changes": [],
+  "place": {
+   "/var/games/cfscores": ""
+  },
+  "recipe": {
+   "main": "canfield/canfield.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Deal",
+     "keys": "ht{enter}"
+    },
+    {
+     "label": "Betting",
+     "keys": "b{enter}"
+    },
+    {
+     "label": "Quit",
+     "keys": "q{enter}"
+    },
+    {
+     "label": "Yes",
+     "keys": "y{enter}"
+    },
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "play the patience game Canfield against a casino, for 5 dollars a card",
+   "how": "First answer y for the rules or n to start, and press Enter. Then type a move of two letters and Enter: ht deals three cards to the talon, t2 puts the talon card on pile 2, s2 the stock card, 13 moves pile 1 onto pile 3, tf and sf play to the foundations on top. Cards go downward in alternating colours: a black 9 on a red 10. b shows your money. q ends the game, then answer the questions with y or n.",
+   "author": "Steve Levine",
+   "year": 1980,
+   "proof": "Originally written: Steve Levine",
+   "story": "Under \"Bugs\" the manual says: \"It is impossible to cheat.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "n{enter}t2{enter}s2{enter}{wait 100}",
+    "shows": [
+     "CANFIELD",
+     "| As|",
+     "| 3c|"
+    ],
+    "says": "a black 9 on a red 10, then a red 8",
+    "seed": 1
+   },
+   {
+    "keys": "n{enter}b{enter}{wait 100}",
+    "shows": [
+     "Net Worth",
+     "Inspections"
+    ],
+    "says": "the bill of the casino",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/fish",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "fish.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    },
+    {
+     "label": "A",
+     "keys": "a{enter}"
+    },
+    {
+     "label": "J",
+     "keys": "j{enter}"
+    },
+    {
+     "label": "Q",
+     "keys": "q{enter}"
+    },
+    {
+     "label": "K",
+     "keys": "k{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the card game Go Fish against a computer that cheats only rarely",
+   "how": "Answer n and press Enter: the instructions cannot be shown here. You see your hand. Ask for a card that you have yourself, such as 8, j or a, and press Enter. If the computer has it, you get it and may ask again. If not, you hear GO FISH and draw one. Four of a kind make a book; most books win. To leave before the end press Ctrl and C together.",
+   "author": "Muffy Barkocy",
+   "year": 1990,
+   "proof": "Muffy Barkocy",
+   "story": "The manual says: \"The computer cheats only rarely.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "n{enter}j{enter}a{enter}",
+    "shows": [
+     "I have 2 A's.",
+     "You get another guess!"
+    ],
+    "says": "first a miss, then two aces",
+    "seed": 1
+   },
+   {
+    "keys": "n{enter}j{enter}a{enter}k{enter}8{enter}5{enter}j{enter}a{enter}k{enter}8{enter}5{enter}3{enter}j{enter}a{enter}k{enter}8{enter}5{enter}",
+    "shows": [
+     "You made a book of 5's!"
+    ],
+    "says": "a longer game with a full book",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/gomoku",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Black",
+     "keys": "black{enter}"
+    },
+    {
+     "label": "White",
+     "keys": "white{enter}"
+    },
+    {
+     "label": "Yes",
+     "keys": "y{enter}"
+    },
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    },
+    {
+     "label": "Quit",
+     "keys": "quit{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "five in a row against a program that says ha ha when it wins",
+   "how": "Type black and Enter to begin. Then type a place such as k10 (letter and number, there is no I) and Enter. Put five of your stones in a row, across, down or slantwise, and stop the computer from doing so. The list on the right keeps all moves. If it asks \"replay?\", answer y or n. quit and Enter leaves.",
+   "author": "Ralph Campbell",
+   "year": 1994,
+   "proof": "Ralph Campbell",
+   "story": "The program can also play against itself; the manual says: \"This is mostly used for testing.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 300}black{enter}k10{enter}k11{enter}k9{enter}k8{enter}k12{enter}k7{enter}{wait 500}",
+    "shows": [
+     "Ha ha, I won",
+     "replay?"
+    ],
+    "says": "a quick defeat",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-c"
+    ],
+    "keys": "{wait 3000}",
+    "shows": [
+     "BLACK/gomoku",
+     "WHITE/gomoku"
+    ],
+    "says": "the program against itself",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/morse",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "morse.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 40,
+   "ask": {
+    "label": "Say in Morse code",
+    "value": "sos"
+   }
+  },
+  "about": {
+   "what": "reads your words aloud in Morse code: dit dit dit, daw daw daw",
+   "how": "Type letters and digits and start. Each line is one letter: dit is short, daw is long. Read it aloud. The program ends by itself; change the words and start again.",
+   "author": "The Regents of the University of California",
+   "year": 1988,
+   "proof": "The Regents of the University of California",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "sos"
+    ],
+    "keys": "",
+    "shows": [
+     "dit dit dit,",
+     "daw daw daw,"
+    ],
+    "says": "the call for help",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-s",
+     "SOS 1991"
+    ],
+    "keys": "",
+    "shows": [
+     "...,",
+     "---,",
+     ".----,"
+    ],
+    "says": "with dots and dashes instead of words",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/number",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "number.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "ask": {
+    "label": "A number, as long as you like",
+    "value": "1234567"
+   }
+  },
+  "about": {
+   "what": "writes any number out in English words, up to vigintillions",
+   "how": "Type a number and start. Each group of three digits gets its own line. Try one with thirty digits, or 3.14. The program ends by itself; change the number and start again.",
+   "author": "The Regents of the University of California",
+   "year": 1988,
+   "proof": "The Regents of the University of California",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "args": [
+     "1234567"
+    ],
+    "keys": "",
+    "shows": [
+     "one million.",
+     "five hundred sixty-seven."
+    ],
+    "says": "seven digits",
+    "seed": 1
+   },
+   {
+    "args": [],
+    "keys": "42{enter}1000000{enter}{ctrl-d}",
+    "shows": [
+     "forty-two.",
+     "one million."
+    ],
+    "says": "typed line by line",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/pig",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "pig.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "End",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "ranslatestay ouryay ordsway intoway Igpay Atinlay",
+   "how": "Type an English line and press Enter, and it comes back in Pig Latin: the first consonants go to the end, then ay. Go on with more lines. To leave press Ctrl and D together on an empty line.",
+   "author": "The Regents of the University of California",
+   "year": 1992,
+   "proof": "The Regents of the University of California",
+   "story": "Even the manual is written in Pig Latin. It ends: \"Usefulway orfay eneratinggay onthlymay eportsray.\"",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "hello strange world{enter}{ctrl-d}",
+    "shows": [
+     "ellohay angestray orldway"
+    ],
+    "says": "three words",
+    "seed": 1
+   },
+   {
+    "keys": "apple quiet{enter}{ctrl-d}",
+    "shows": [
+     "appleway ietquay"
+    ],
+    "says": "a vowel in front, and a qu",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/pom",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "pom.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44
+  },
+  "about": {
+   "what": "tells you the phase of the moon tonight",
+   "how": "Nothing to press: it looks at the clock, answers in one line and ends. Come back in a week for another moon.",
+   "author": "Keith E. Brandt",
+   "year": 1984,
+   "proof": "Keith E. Brandt  VIII 1984",
+   "story": "The manual finds it \"useful for selecting software completion target dates and predicting managerial behavior\". The formulas come from the book \"Practical Astronomy with Your Calculator\" by Duffett-Smith.",
+   "shelf": "odd tools"
+  },
+  "examples": [
+   {
+    "keys": "",
+    "shows": [
+     "The Moon is Waning Crescent"
+    ],
+    "says": "an evening in November 1991",
+    "seed": 1
+   },
+   {
+    "keys": "",
+    "shows": [
+     "The Moon is Waxing Crescent"
+    ],
+    "says": "one week later",
+    "seed": 1,
+    "date": 604800
+   }
+  ]
+ },
+ {
+  "piece": "bsd/ppt",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "ppt.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 40,
+   "ask": {
+    "label": "Punch on paper tape",
+    "value": "hello"
+   }
+  },
+  "about": {
+   "what": "punches your words as holes into a strip of paper tape",
+   "how": "Type a word and start. Each line of the tape is one letter, each o is a hole, and the points in the middle are the small holes that moved the tape along. The program ends by itself; change the word and start again.",
+   "author": "The Regents of the University of California",
+   "year": 1988,
+   "proof": "The Regents of the University of California",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "hello"
+    ],
+    "keys": "",
+    "shows": [
+     "| oo o.   |",
+     "| oo o.ooo|"
+    ],
+    "says": "the word hello",
+    "seed": 1
+   },
+   {
+    "args": [],
+    "keys": "sos{enter}{ctrl-d}",
+    "shows": [
+     "___________",
+     "| ooo ."
+    ],
+    "says": "typed by hand",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/primes",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "primes.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "1"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 40,
+   "baud": 9600,
+   "ask": {
+    "label": "Prime numbers up to",
+    "value": "1000"
+   },
+   "buttons": [
+    {
+     "label": "Stop",
+     "keys": "{ctrl-c}"
+    }
+   ]
+  },
+  "about": {
+   "what": "lists all prime numbers up to the one you choose",
+   "how": "Type where to stop, such as 1000, and start. The primes run down the screen, one on each line. The largest number it takes is 4294967295, and that takes very long: press Ctrl and C together to stop.",
+   "author": "Landon Curt Noll",
+   "year": 1989,
+   "proof": "Landon Curt Noll",
+   "story": "The manual warns: \"primes won't get you a world record.\"",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "args": [
+     "1000",
+     "1040"
+    ],
+    "keys": "",
+    "shows": [
+     "1009",
+     "1013"
+    ],
+    "says": "the first ones above a thousand",
+    "seed": 1
+   },
+   {
+    "args": [
+     "1000000",
+     "1000040"
+    ],
+    "keys": "",
+    "shows": [
+     "1000003"
+    ],
+    "says": "the first ones above a million",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/quiz",
+  "changes": [],
+  "place": {
+   "/usr/share/games/quiz.db/africa": "datfiles/africa",
+   "/usr/share/games/quiz.db/america": "datfiles/america",
+   "/usr/share/games/quiz.db/areas": "datfiles/areas",
+   "/usr/share/games/quiz.db/arith": "datfiles/arith",
+   "/usr/share/games/quiz.db/asia": "datfiles/asia",
+   "/usr/share/games/quiz.db/babies": "datfiles/babies",
+   "/usr/share/games/quiz.db/bard": "datfiles/bard",
+   "/usr/share/games/quiz.db/chinese": "datfiles/chinese",
+   "/usr/share/games/quiz.db/collectives": "datfiles/collectives",
+   "/usr/share/games/quiz.db/ed": "datfiles/ed",
+   "/usr/share/games/quiz.db/elements": "datfiles/elements",
+   "/usr/share/games/quiz.db/europe": "datfiles/europe",
+   "/usr/share/games/quiz.db/flowers": "datfiles/flowers",
+   "/usr/share/games/quiz.db/greek": "datfiles/greek",
+   "/usr/share/games/quiz.db/inca": "datfiles/inca",
+   "/usr/share/games/quiz.db/index": "datfiles/index",
+   "/usr/share/games/quiz.db/latin": "datfiles/latin",
+   "/usr/share/games/quiz.db/locomotive": "datfiles/locomotive",
+   "/usr/share/games/quiz.db/midearth": "datfiles/midearth",
+   "/usr/share/games/quiz.db/morse": "datfiles/morse",
+   "/usr/share/games/quiz.db/mult": "datfiles/mult",
+   "/usr/share/games/quiz.db/murders": "datfiles/murders",
+   "/usr/share/games/quiz.db/poetry": "datfiles/poetry",
+   "/usr/share/games/quiz.db/posneg": "datfiles/posneg",
+   "/usr/share/games/quiz.db/pres": "datfiles/pres",
+   "/usr/share/games/quiz.db/province": "datfiles/province",
+   "/usr/share/games/quiz.db/seq-easy": "datfiles/seq-easy",
+   "/usr/share/games/quiz.db/seq-hard": "datfiles/seq-hard",
+   "/usr/share/games/quiz.db/sexes": "datfiles/sexes",
+   "/usr/share/games/quiz.db/sov": "datfiles/sov",
+   "/usr/share/games/quiz.db/spell": "datfiles/spell",
+   "/usr/share/games/quiz.db/state": "datfiles/state",
+   "/usr/share/games/quiz.db/trek": "datfiles/trek",
+   "/usr/share/games/quiz.db/ucc": "datfiles/ucc"
+  },
+  "recipe": {
+   "main": "quiz.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "Europe",
+    "capital"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Show answer",
+     "keys": "{enter}"
+    },
+    {
+     "label": "End",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "do you know the capitals of Europe as they were around 1990?",
+   "how": "It names a country, you type its capital and press Enter. A small first letter is fine. If you are wrong, try again, or press Enter alone to see the answer. The map is an old one, so expect countries that are gone. To leave press Ctrl and D together: you see how many were right.",
+   "author": "Jim R. Oldroyd",
+   "year": 1991,
+   "proof": "Jim R. Oldroyd at The Instruction Set",
+   "story": "About its other subjects, such as murders and the sexes, the manual says: \"Quiz is pretty cynical about certain subjects.\"",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "Stockholm{enter}Copenhagen{enter}rome{enter}{enter}{ctrl-d}",
+    "shows": [
+     "Right!",
+     "Vienna",
+     "Rights 3, wrongs 1, score 75%"
+    ],
+    "says": "three right, one given up",
+    "seed": 1
+   },
+   {
+    "args": [
+     "star",
+     "trek"
+    ],
+    "keys": "hello{enter}{enter}{ctrl-d}",
+    "shows": [
+     "type of voice that the on-board computer has?",
+     "female"
+    ],
+    "says": "another subject: questions about Star Trek",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/robots",
+  "changes": [],
+  "place": {
+   "/var/games/robots_roll": ""
+  },
+  "recipe": {
+   "main": "main.c",
+   "define": {
+    "MAX_PER_UID": "5"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Up left",
+     "keys": "y"
+    },
+    {
+     "label": "Up",
+     "keys": "k"
+    },
+    {
+     "label": "Up right",
+     "keys": "u"
+    },
+    {
+     "label": "Left",
+     "keys": "h"
+    },
+    {
+     "label": "Right",
+     "keys": "l"
+    },
+    {
+     "label": "Down left",
+     "keys": "b"
+    },
+    {
+     "label": "Down",
+     "keys": "j"
+    },
+    {
+     "label": "Down right",
+     "keys": "n"
+    },
+    {
+     "label": "Teleport",
+     "keys": "t"
+    },
+    {
+     "label": "Wait",
+     "keys": "w"
+    },
+    {
+     "label": "Yes",
+     "keys": "y"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "trick evil but stupid robots into running into each other",
+   "how": "You are the @, the robots are +. They step towards you each time you move. Move with h j k l and, slantwise, y u b n: the picture on the right shows the directions. Let two robots collide, or lead them into a junk heap *. If you are cornered, t teleports you to a random place. w waits until all are dead or you are. q quits, and the program asks once more: y.",
+   "author": "Ken Arnold",
+   "year": 1980,
+   "proof": "Ken Arnold",
+   "story": "The manual says about mistakes in the program: \"Bugs? You crazy, man?!?\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "jjjj",
+    "shows": [
+     "Directions:",
+     "@:  you",
+     "Score: 0"
+    ],
+    "says": "four steps down, the robots follow",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 100}tw{wait 800}",
+    "shows": [
+     "Score: 60",
+     "AARRrrgghhhh"
+    ],
+    "says": "teleport, then wait: six robots die, and so do you",
+    "seed": 62
+   }
+  ]
+ },
+ {
+  "piece": "bsd/snake",
+  "changes": [],
+  "place": {
+   "/var/games/snake.log": "",
+   "/var/games/snakerawscores": ""
+  },
+  "recipe": {
+   "main": "snake/snake.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "To the $ sideways",
+     "keys": "H"
+    },
+    {
+     "label": "To the $ up or down",
+     "keys": "J"
+    },
+    {
+     "label": "Warp",
+     "keys": "w"
+    },
+    {
+     "label": "Quit",
+     "keys": "x"
+    }
+   ]
+  },
+  "about": {
+   "what": "grab the money and get out before the snake eats you",
+   "how": "You are the I, the snake is made of S. Go with the arrow keys or h j k l to the $ and pick up money. The richer you are, the hungrier the snake. Leave through the exit # to keep your money: who is eaten gets nothing. w is a space warp that costs money. x stops at any time.",
+   "author": "The Regents of the University of California",
+   "year": 1980,
+   "proof": "The Regents of the University of California",
+   "story": "The manual says that to see \"who wastes time playing snake\" you run a second program, snscore.",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 100}JH{wait 100}",
+    "shows": [
+     "$25"
+    ],
+    "says": "the first money",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 100}HJ{wait 100}jjjjjjjjjllllllllllll{wait 200}",
+    "shows": [
+     "You have won with $25.",
+     "You set a new record!"
+    ],
+    "says": "money, then out through the exit",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/tetris",
+  "changes": [],
+  "place": {
+   "/var/games/tetris.scores": ""
+  },
+  "recipe": {
+   "main": "tetris.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Left",
+     "keys": "j"
+    },
+    {
+     "label": "Turn",
+     "keys": "k"
+    },
+    {
+     "label": "Right",
+     "keys": "l"
+    },
+    {
+     "label": "Drop",
+     "keys": " "
+    },
+    {
+     "label": "Pause",
+     "keys": "p"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "the falling blocks, grown out of a winner of a contest for unreadable code",
+   "how": "The blocks start to fall at once. j moves left, l moves right, k turns, the space bar drops. Fill a whole row and it vanishes. The number in the upper left corner is your points. It gets faster and faster. p pauses, q quits. Press Enter at the end to see the table of scores.",
+   "author": "Chris Torek",
+   "year": 1992,
+   "proof": "Chris Torek and Darren F. Provine",
+   "story": "Adapted from a winner of the 1989 International Obfuscated C Code Contest. The text of the program begins: \"Tetris (or however it is spelled).\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 100}jjjj {wait 700}jjjj {wait 700}llll {wait 700}{wait 500}",
+    "shows": [
+     "j - left   k - rotate   l - right"
+    ],
+    "says": "three blocks dropped",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 100} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600} {wait 600}{enter}{wait 300}",
+    "shows": [
+     "Your score:  102 points  x  level 2  =  204",
+     "Tetris High Scores"
+    ],
+    "says": "a careless game to the end",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/worm",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "worm.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Left",
+     "keys": "h"
+    },
+    {
+     "label": "Down",
+     "keys": "j"
+    },
+    {
+     "label": "Up",
+     "keys": "k"
+    },
+    {
+     "label": "Right",
+     "keys": "l"
+    }
+   ]
+  },
+  "about": {
+   "what": "steer a growing worm to the numbers and do not bite yourself",
+   "how": "You are the @ at the head of the worm. Move with h (left), j (down), k (up) and l (right). The capital letters H, J, K and L go several steps at once. Without a key the worm creeps on by itself. Eat the digit: the worm grows, by more for a bigger digit. The wall or your own body ends the game.",
+   "author": "Michael Toy",
+   "year": 1980,
+   "proof": "Worm.  Written by Michael Toy",
+   "story": "The manual warns that with a first length below 1 or above 75 \"various strange things happen\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "jjllllllllllllllllllllll{wait 100}",
+    "shows": [
+     "Score:   6",
+     "ooooooooooooo@"
+    ],
+    "says": "the worm eats a 6 and grows",
+    "seed": 1
+   },
+   {
+    "keys": "jjllllllllllllllllllllllkkkkk{wait 50}J{wait 100}",
+    "shows": [
+     "Well, you ran into something and the game is over.",
+     "Your final score was 6"
+    ],
+    "says": "it eats, then bites itself",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/worms",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "worms.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-f"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "baud": 9600,
+   "buttons": [
+    {
+     "label": "Stop",
+     "keys": "{ctrl-c}"
+    }
+   ]
+  },
+  "about": {
+   "what": "worms crawl over your screen and eat the word WORM until nothing is left",
+   "how": "Just watch. Three worms start in the lower left corner and wander about, and what they touch disappears. There is no end: press Ctrl and C together to leave.",
+   "author": "Eric P. Scott",
+   "year": 1980,
+   "proof": "Eric P. Scott",
+   "story": "Written in October 1980 at Caltech High Energy Physics. The manual calls it a UNIX version of the DEC-2136 program \"worms\".",
+   "shelf": "toys"
+  },
+  "examples": [
+   {
+    "keys": "{wait 3000}",
+    "shows": [
+     "WORMWORMWORM"
+    ],
+    "says": "three worms eat a field of letters",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-n",
+     "6",
+     "-t"
+    ],
+    "keys": "{wait 3000}",
+    "shows": [
+     "....."
+    ],
+    "says": "six worms that leave a trail",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "bsd/wump",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "wump.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 60,
+   "buttons": [
+    {
+     "label": "Move",
+     "keys": "m"
+    },
+    {
+     "label": "Shoot",
+     "keys": "s"
+    },
+    {
+     "label": "Yes",
+     "keys": "y{enter}"
+    },
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "hunt the evil Wumpus in a dark cave, by smell",
+   "how": "Answer n and press Enter: the instructions cannot be shown here. Each room tells you which tunnels leave it. m11 and Enter walks to room 11. s11 and Enter shoots an arrow into room 11; s11 4 lets it fly on to room 4. If you smell the Wumpus, he is one or two rooms away. A draft means a pit, a rustle means bats that carry you off. You have five arrows. After the end, n leaves.",
+   "author": "Dave Taylor",
+   "year": 1989,
+   "proof": "Dave Taylor, of Intuitive Systems",
+   "story": "The manual says that the game is based on one first presented in the pages of \"People's Computer Company\" in 1973.",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "n{enter}s11{enter}n{enter}",
+    "shows": [
+     "*thwock!* *groan* *crash*",
+     "have slain the evil Wumpus and won the game!"
+    ],
+    "says": "one good shot",
+    "seed": 1
+   },
+   {
+    "keys": "n{enter}m11{enter}n{enter}",
+    "shows": [
+     "*ROAR* *chomp* *snurfle* *chomp*!"
+    ],
+    "says": "one bad step",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/bc",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "bc/main.c",
+   "with": [
+    "dc",
+    "lib"
+   ],
+   "include": [
+    "dc",
+    "h"
+   ]
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-l"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "^",
+     "keys": "^"
+    },
+    {
+     "label": "*",
+     "keys": "*"
+    },
+    {
+     "label": "/",
+     "keys": "/"
+    },
+    {
+     "label": "Quit",
+     "keys": "quit{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "a calculator that never runs out of digits",
+   "how": "Type 2^200 and press Enter. Then try 4*a(1), which is pi, or scale=50 and Enter and the same again for fifty digits. s(x) is the sine, l(x) the logarithm, sqrt(2) the root. Small programs work too: for (i=1;i<6;i++) i^2 writes the first squares. quit and Enter leaves.",
+   "author": "Phil Nelson",
+   "year": 1991,
+   "proof": "Phil Nelson <phil@cs.wwu.edu> wrote bc",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "keys": "2^200{enter}4*a(1){enter}for (i=1;i<6;i++) i^2{enter}quit{enter}",
+    "shows": [
+     "1606938044258990275541962092341162602522202993782792835301376",
+     "3.14159265358979323844"
+    ],
+    "says": "a big power, pi and five squares",
+    "seed": 1
+   },
+   {
+    "keys": "define f(n) {{}{enter}if (n<2) return (1);{enter}return (n*f(n-1));{enter}}{enter}f(30){enter}quit{enter}",
+    "shows": [
+     "265252859812191058636308480000000"
+    ],
+    "says": "a function of your own: 1 times 2 times 3 up to 30",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/blackjack",
+  "changes": [],
+  "place": {
+   "/home/you/.blackjackrc": ".blackjackrc"
+  },
+  "recipe": {
+   "main": "blackjack.c",
+   "first": [
+    {
+     "main": "blackjack.c",
+     "args": [],
+     "out": "start.txt"
+    }
+   ]
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Yes",
+     "keys": "y{enter}"
+    },
+    {
+     "label": "Hit",
+     "keys": "h{enter}"
+    },
+    {
+     "label": "Stay",
+     "keys": "s{enter}"
+    },
+    {
+     "label": "Punch",
+     "keys": "p{enter}"
+    },
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "twenty-one for 5 dollars a game, with a dealer you may punch",
+   "how": "Type y and Enter to play. You get two cards. h and Enter takes another card, s and Enter stops. Come as close to 21 as you can, but not over it. Then the dealer draws. A game costs 5 dollars of your 100. If the dealer makes you angry, try p. After a game, n and Enter leaves.",
+   "author": "Stevie Strickland",
+   "year": 1999,
+   "proof": "blackjack: (c) 1999 Stevie Strickland",
+   "story": "The author about the punch in the text of the program: \"I _had_ to do something weird... Just had to.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 1500}y{enter}s{enter}n{enter}",
+    "shows": [
+     "Sorry, the dealer won with 17! $95 left...",
+     "Too bad..."
+    ],
+    "says": "one game, lost",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 1500}y{enter}p{enter}",
+    "shows": [
+     "You just punched The Dealer right in the mouth!"
+    ],
+    "says": "the punch",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/cmatrix",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "cmatrix.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-b"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Red",
+     "keys": "!"
+    },
+    {
+     "label": "Green",
+     "keys": "@"
+    },
+    {
+     "label": "Yellow",
+     "keys": "#"
+    },
+    {
+     "label": "Blue",
+     "keys": "$"
+    },
+    {
+     "label": "Violet",
+     "keys": "%"
+    },
+    {
+     "label": "Cyan",
+     "keys": "^"
+    },
+    {
+     "label": "Fast",
+     "keys": "1"
+    },
+    {
+     "label": "Slow",
+     "keys": "8"
+    },
+    {
+     "label": "All bright",
+     "keys": "B"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "green letters rain down your screen as in the film The Matrix",
+   "how": "Just look. Change the colour with the signs ! @ # $ % ^ and &, and the speed with the digits: 0 is the fastest, 9 the slowest. B makes all letters bright, n none, a lets the columns fall at different speeds. q leaves.",
+   "author": "Chris Allegretta",
+   "year": 1999,
+   "proof": "Copyright (C) 1999 Chris Allegretta",
+   "story": "The author: \"I just got the urge to write this one evening, and decided to see how fast I could do it.\"",
+   "shelf": "toys"
+  },
+  "examples": [
+   {
+    "args": [
+     "-V"
+    ],
+    "keys": "",
+    "shows": [
+     "CMatrix version 1.1b by Chris Allegretta"
+    ],
+    "says": "who made it",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-h"
+    ],
+    "keys": "",
+    "shows": [
+     "Usage:",
+     "-b: Bold characters on"
+    ],
+    "says": "all its switches",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 1500}",
+    "shows": [
+     "y V   3 o + l Z k"
+    ],
+    "says": "the rain itself",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/dvorak7min",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "dvorak7min.c",
+   "define": {
+    "LIMIT_LENGTH": "1024",
+    "OLD_INCLUDES": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Back",
+     "keys": "{esc}"
+    },
+    {
+     "label": "Quit",
+     "keys": "q{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "teach your fingers the Dvorak keyboard, seven minutes at a time",
+   "how": "Dvorak is another order of the letters on the keyboard: the picture shows it. Type a lesson number such as 1, and Enter. Press a key to start, then type the grey lines below the picture. If your keyboard is a usual one, look for the letters where they are printed on yours. Esc ends the lesson and shows how many you got right; Esc once more goes back. q and Enter leaves.",
+   "author": "Ragnar Hojland Espinosa",
+   "year": 1998,
+   "proof": "Ragnar Hojland Espinosa",
+   "story": "The author signs with \"Thou shalt not follow the NULL pointer for chaos and madness await thee at its end.\"",
+   "shelf": "odd tools"
+  },
+  "examples": [
+   {
+    "keys": "1{enter}{wait 500}",
+    "shows": [
+     "Press a key to start",
+     "uuuu hhhh uuuu"
+    ],
+    "says": "the first lesson",
+    "seed": 1
+   },
+   {
+    "keys": "1{enter}{wait 300} uuuu hhhh uuuu{wait 1300}{esc}{wait 300}",
+    "shows": [
+     "Total: 14  Misses: 0  Ratio: 100.00%"
+    ],
+    "says": "fourteen keys, all right",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/ed",
+  "changes": [],
+  "place": {
+   "/home/you/README": "README"
+  },
+  "recipe": {
+   "main": "main.c",
+   "define": {
+    "HAVE_CONFIG_H": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "README"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 60,
+   "buttons": [
+    {
+     "label": "Show all",
+     "keys": ",p{enter}"
+    },
+    {
+     "label": "Done typing",
+     "keys": ".{enter}"
+    },
+    {
+     "label": "Undo",
+     "keys": "u{enter}"
+    },
+    {
+     "label": "Leave",
+     "keys": "Q{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the editor from the time when a computer printed on paper: one line at a time",
+   "how": "It opens a short text and only says how many letters it has. ,p and Enter shows the text, 3p only line 3. $a and Enter lets you write at the end: type lines, then a point alone on a line to stop. s/old/new/p changes a word in the line. If it does not understand you it says ? and nothing else. u undoes, w saves, Q leaves without saving.",
+   "author": "Andrew Moore",
+   "year": 1993,
+   "proof": "Copyright (C) 1993, 1994 Andrew Moore, Talke Studio",
+   "story": "The text that is opened is the readme of the program itself.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "1,3p{enter}$a{enter}I was here.{enter}.{enter}$p{enter}s/here/there/p{enter}Q{enter}",
+    "shows": [
+     "I was there.",
+     "GNU ed is an 8-bit clean, POSIX-compliant line editor."
+    ],
+    "says": "a line added and changed",
+    "seed": 1
+   },
+   {
+    "keys": ",n{enter}/POSIX/{enter}g/ed/p{enter}2d{enter}u{enter}w copy{enter}q{enter}",
+    "shows": [
+     "357"
+    ],
+    "says": "numbered, searched, deleted, undone, saved",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/ee",
+  "changes": [],
+  "place": {
+   "/home/you/README": "README.ee"
+  },
+  "recipe": {
+   "main": "ee.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "README"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Menu",
+     "keys": "{esc}"
+    },
+    {
+     "label": "Search",
+     "keys": "{ctrl-x}"
+    },
+    {
+     "label": "Delete line",
+     "keys": "{ctrl-y}"
+    },
+    {
+     "label": "Undelete line",
+     "keys": "{ctrl-z}"
+    },
+    {
+     "label": "Page down",
+     "keys": "{ctrl-n}"
+    },
+    {
+     "label": "Page up",
+     "keys": "{ctrl-p}"
+    }
+   ]
+  },
+  "about": {
+   "what": "an easy editor for people who are new to computers, with its keys on the screen",
+   "how": "A text is open: move with the arrow keys and just type. The keys are listed on top, where ^ means the Ctrl key: ^y deletes a line, ^z brings it back. Esc opens a menu; choose with the arrow keys and Enter, or press the letter in front. To leave press Esc, then Enter for \"leave editor\"; if you changed something it asks whether to save.",
+   "author": "Hugh Mahon",
+   "year": 1986,
+   "proof": "written by Hugh Mahon",
+   "story": "Its author made it for \"the user who is new to computers (especially UNIX)\" and left out what is complex on purpose.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "{wait 300}{esc}{wait 300}",
+    "shows": [
+     "main menu",
+     "a) leave editor"
+    ],
+    "says": "the menu",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 300}{down}{ctrl-y}{ctrl-z}{esc}{wait 200}b{wait 300}",
+    "shows": [
+     "Control keys:"
+    ],
+    "says": "the help page",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/filters",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "jethro.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "End",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "makes y'all talk like a hillbilly",
+   "how": "Type an English sentence and press Enter, for example: The girl is looking for the dog over there, you know. It comes back in another way of speaking. Go on with more lines. To leave press Ctrl and D together on an empty line.",
+   "author": "Duane Paulson",
+   "year": 1999,
+   "proof": "Duane Paulson",
+   "story": "The program is named jethro and dated 06/10/93. Its first lines end: \"Public domain. Use at your own risk. Y'all come back now, heah?\"",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "The girl is looking for the dog over there, you know.{enter}I think that is a good idea.{enter}{ctrl-d}",
+    "shows": [
+     "The girl is lookin fer duh dawg ovuh theuh, y'all know.",
+     "Ah think that is ah good idea."
+    ],
+    "says": "two sentences",
+    "seed": 1
+   },
+   {
+    "keys": "hello my friend{enter}{ctrl-d}",
+    "shows": [
+     "hello mah friend"
+    ],
+    "says": "a greeting",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/geekcode",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "geekcode.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "1",
+     "keys": "1{enter}"
+    },
+    {
+     "label": "2",
+     "keys": "2{enter}"
+    },
+    {
+     "label": "3",
+     "keys": "3{enter}"
+    },
+    {
+     "label": "4",
+     "keys": "4{enter}"
+    },
+    {
+     "label": "5",
+     "keys": "5{enter}"
+    },
+    {
+     "label": "6",
+     "keys": "6{enter}"
+    },
+    {
+     "label": "7",
+     "keys": "7{enter}"
+    },
+    {
+     "label": "8",
+     "keys": "8{enter}"
+    },
+    {
+     "label": "9",
+     "keys": "9{enter}"
+    },
+    {
+     "label": "Stop",
+     "keys": "0{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "answer 35 silly questions and get a secret code that says what a geek you are",
+   "how": "Each page asks about one thing: your clothes, your age, your computer, Star Trek. Type the number of the line that fits you and press Enter. Some pages ask twice. At the end you get your Geek Code, a block of signs that people put under their letters. 0 and Enter stops.",
+   "author": "Chris Gushue",
+   "year": 1999,
+   "proof": "Copyright (C) 1999 Chris Gushue",
+   "story": "The author began it in Visual Basic but changed, \"partially because Visual Basic sucks :)\".",
+   "shelf": "toys"
+  },
+  "examples": [
+   {
+    "keys": "5{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}2{enter}{wait 200}",
+    "shows": [
+     "-----BEGIN GEEK CODE BLOCK-----",
+     "GCS d+ s++:++ a++"
+    ],
+    "says": "a whole code",
+    "seed": 1
+   },
+   {
+    "keys": "1{enter}{wait 100}",
+    "shows": [
+     "Page 2 of 35",
+     "No clothing. Quite a fashion statement"
+    ],
+    "says": "the page about clothes",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/gnugo",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Enter only",
+     "keys": "{enter}"
+    },
+    {
+     "label": "Pass",
+     "keys": "pass{enter}"
+    },
+    {
+     "label": "Stop",
+     "keys": "stop{enter}"
+    },
+    {
+     "label": "No",
+     "keys": "n{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the game of Go against an early, not very clever GNU program",
+   "how": "Press Enter, then 0 and Enter for no handicap, then b and Enter to play black. Type where to put your stone, such as d4 or q16, and Enter. The letters go from A to T, without I. Surround areas of the board and the stones of the other side. pass skips a turn; two passes end the game. stop and Enter ends it at once; then answer n if you do not want to count.",
+   "author": "Man L. Li",
+   "year": 1989,
+   "proof": "written by Man L. Li",
+   "story": "Based on an article in the magazine Byte, \"Programming the Game of Go\". The text admits that the program \"doesn't have the concept of eye although it will try to form one\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{enter}0{enter}{wait 100}b{enter}d4{enter}q16{enter}k10{enter}{wait 500}",
+    "shows": [
+     "my move: R5",
+     "Your color: Black X"
+    ],
+    "says": "the first three moves",
+    "seed": 1
+   },
+   {
+    "keys": "{enter}0{enter}{wait 100}1{enter}d4{enter}{wait 500}",
+    "shows": [
+     "my move: D17",
+     "Your color: White O"
+    ],
+    "says": "the computer begins",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/hodie",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "hodie.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-d",
+    "ymd"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "ask": {
+    "label": "A date (year-month-day)",
+    "value": "1969-07-20"
+   }
+  },
+  "about": {
+   "what": "tells any date the way an old Roman would have said it",
+   "how": "Type a date as year-month-day, such as your birthday, and start. The Romans counted the days that are left until the next main day: Kal. (the first of the month), Non. and Id. So 20 July is XIII Kal. Aug. It ends by itself; change the date and start again.",
+   "author": "Mikael Johansson",
+   "year": 2000,
+   "proof": "Copyright (c) 2000 Mikael Johansson",
+   "story": "Written in a summer job in Nuremberg, when the author \"was idling around on the Internet\". The manual says that the program \"returns zero. Always. If it doesn't, then something is really bad with the code.\"",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "args": [
+     "-d",
+     "ymd",
+     "1969-07-20"
+    ],
+    "keys": "",
+    "shows": [
+     "Hodie XIII Kal. Aug. MCMLXIX est"
+    ],
+    "says": "20 July 1969",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-d",
+     "ymd",
+     "2000-03-15"
+    ],
+    "keys": "",
+    "shows": [
+     "Hodie Id. Mar. MM est"
+    ],
+    "says": "the Ides of March",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-c",
+     "-x"
+    ],
+    "keys": "",
+    "shows": [
+     "MMDCCXLIV AUC"
+    ],
+    "says": "today, counted from the founding of Rome",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/lua40",
+  "changes": [],
+  "place": {
+   "/home/you/life.lua": "test/life.lua",
+   "/home/you/lisp.lua": "test/lisp.lua"
+  },
+  "recipe": {
+   "main": "src/lua/lua.c",
+   "with": [
+    "src",
+    "src/lib"
+   ],
+   "include": [
+    "include",
+    "src"
+   ]
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "life.lua"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "baud": 38400,
+   "buttons": [
+    {
+     "label": "Stop",
+     "keys": "{ctrl-c}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the Game of Life: small creatures of O are born, move and die by two rules",
+   "how": "Just watch. Each O is alive. It lives on with two or three neighbours, and a new one is born where there are exactly three. At the start you see a glider that walks, a fish and something that explodes; after about a thousand generations only a glider is left. The number below counts them. Press Ctrl and C together to leave.",
+   "author": "Waldemar Celes",
+   "year": 1994,
+   "proof": "W. Celes, R. Ierusalimschy & L. H. de Figueiredo",
+   "story": "A program in the language Lua, by Dave Bollinger, run by Lua 4.0. Its text promises \"about 1000 generations of fun, then a glider steady-state\".",
+   "shelf": "toys"
+  },
+  "examples": [
+   {
+    "keys": "{wait 3000}",
+    "shows": [
+     "Generation: "
+    ],
+    "says": "the first generations",
+    "seed": 1
+   },
+   {
+    "args": [
+     "lisp.lua"
+    ],
+    "keys": "",
+    "shows": [
+     "0.8660254037844386"
+    ],
+    "says": "another program: a tiny LISP works out the sine of 60 degrees",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/lua50",
+  "changes": [],
+  "place": {
+   "/home/you/life.lua": "test/life.lua",
+   "/home/you/sieve.lua": "test/sieve.lua"
+  },
+  "recipe": {
+   "main": "src/lua/lua.c",
+   "with": [
+    "src",
+    "src/lib"
+   ],
+   "include": [
+    "include",
+    "src"
+   ]
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-i"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Leave",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the small language Lua, ready for your first line",
+   "how": "Type print(\"hello\") and press Enter. Then for i=1,5 do print(i*i) end , which writes five squares. A line that begins with = shows a value: =2^10 . string.rep(\"ho \",3) repeats a word. dofile(\"sieve.lua\") runs a program that lies here and writes prime numbers. To leave press Ctrl and D together on an empty line.",
+   "author": "Roberto Ierusalimschy",
+   "year": 1994,
+   "proof": "R. Ierusalimschy, L. H. de Figueiredo & W. Celes",
+   "shelf": "languages"
+  },
+  "examples": [
+   {
+    "keys": "for i=1,5 do print(i*i) end{enter}=string.rep(\"ho \",3){enter}{ctrl-d}",
+    "shows": [
+     "ho ho ho"
+    ],
+    "says": "squares and laughter",
+    "seed": 1
+   },
+   {
+    "keys": "dofile(\"sieve.lua\"){enter}{wait 100}{ctrl-d}",
+    "shows": [
+     "991",
+     "997"
+    ],
+    "says": "the prime numbers up to 1000",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/ninvaders",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "nInvaders.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Fire",
+     "keys": "{space}"
+    },
+    {
+     "label": "Quit",
+     "keys": "{esc}"
+    }
+   ]
+  },
+  "about": {
+   "what": "shoot the invaders from space before they land, drawn in letters",
+   "how": "Press the space bar to start. Move your ship at the bottom with the arrow keys left and right, and fire with the space bar. One shot flies at a time. Hide behind the four walls, but both sides shoot holes into them. The invaders come faster the fewer they are. You have three ships. Esc leaves.",
+   "author": "Dettus",
+   "year": 2002,
+   "proof": "Copyright (C) 2002-2003 Dettus",
+   "story": "The text greets \"hello mom, hello dad\" and many more, up to \"hello god, hello world\", and says: \"Right now you are earth's only hope\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 500}",
+    "shows": [
+     "Press SPACE to start",
+     "= 500"
+    ],
+    "says": "the title page",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 500} {wait 500}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{wait 100} {wait 900} {wait 900} {wait 900} {wait 900} {wait 900} {wait 900}",
+    "shows": [
+     "Score: 0000300"
+    ],
+    "says": "three invaders shot",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/robotfindskitten",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "src/robotfindskitten.c",
+   "define": {
+    "HAVE_CONFIG_H": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Start",
+     "keys": "{enter}"
+    },
+    {
+     "label": "Give up",
+     "keys": "{esc}"
+    }
+   ]
+  },
+  "about": {
+   "what": "you are robot, and somewhere among these things is kitten",
+   "how": "Press a key to start. You are the #. Walk with the arrow keys and bump into the letters and signs, one after the other. Each tells you in the top line what it is. Only one of them is kitten, and then you are done. Nothing can hurt you and there is no clock. Esc leaves.",
+   "author": "Leonard Richardson",
+   "year": 1997,
+   "proof": "Copyright (C) 1997,2000 Leonard Richardson",
+   "story": "Winner \"(by default)\" of a contest of the webzine Nerth Pork for a work of art named robotfindskitten. The author calls it a Zen simulation.",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "args": [
+     "8"
+    ],
+    "keys": "{enter}{wait 200}{down}{down}{down}{down}{down}{down}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{wait 6000}",
+    "shows": [
+     "You found kitten! Way to go, robot!"
+    ],
+    "says": "robot finds kitten",
+    "seed": 1
+   },
+   {
+    "args": [
+     "8"
+    ],
+    "keys": "{enter}{wait 200}{down}{down}{down}{down}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{right}{wait 1000}",
+    "shows": [
+     "This is a large brown bear. Oddly enough, it's currently peeing in the woods."
+    ],
+    "says": "not kitten",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/rotix",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "rotix.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-a",
+    "-t"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "ask": {
+    "label": "Text with moved letters",
+    "value": "Uryyb jbeyq"
+   }
+  },
+  "about": {
+   "what": "moves the letters of a text along the alphabet, in all 25 ways at once",
+   "how": "Type a text and start. You get it 25 times, each time with every letter moved one place further. If your text was such a secret, one of the lines can be read: look for it. With ROT-13 the same step hides and shows again. It ends by itself.",
+   "author": "Sjoerd Hemminga",
+   "year": 2001,
+   "proof": "Copyright (C) 2001  Sjoerd Hemminga",
+   "story": "The manual warns that this makes \"obfuscations and not encryptions\": use it only for a \"public secret\".",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "-a",
+     "-t",
+     "Uryyb jbeyq"
+    ],
+    "keys": "",
+    "shows": [
+     "ROT-13: Hello world"
+    ],
+    "says": "find the line that makes sense",
+    "seed": 1
+   },
+   {
+    "args": [],
+    "keys": "see you at noon{enter}{ctrl-d}",
+    "shows": [
+     "frr lbh ng abba"
+    ],
+    "says": "typed by hand, moved by 13",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/typist",
+  "changes": [],
+  "place": {
+   "/home/you/d.typ": "d.typ",
+   "/home/you/m.typ": "m.typ",
+   "/home/you/n.typ": "n.typ",
+   "/home/you/q.typ": "q.typ",
+   "/home/you/r.typ": "r.typ",
+   "/home/you/s.typ": "s.typ",
+   "/home/you/t.typ": "t.typ",
+   "/home/you/u.typ": "u.typ",
+   "/home/you/v.typ": "v.typ"
+  },
+  "recipe": {
+   "main": "typist.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Next",
+     "keys": "{enter}"
+    },
+    {
+     "label": "Stop exercise",
+     "keys": "{esc}"
+    }
+   ]
+  },
+  "about": {
+   "what": "learn to type with ten fingers, from a patient teacher who tells nobody",
+   "how": "Type q1 and Enter for the first lesson. Read three pages, each time with Enter for the next. Then a line such as asdf ;lkj appears: type the same without looking at your fingers, and Enter at its end. An X marks each wrong letter. At the end of a line you see your speed. Esc breaks off an exercise. In the list of lessons, Enter alone leaves. The letters q, r, t, v and u are for usual keyboards, n is for the block of digits.",
+   "author": "D. Jason Penney",
+   "year": 1990,
+   "proof": "D. Jason Penney",
+   "story": "Somebody at Harris Corp. wrote it for VAX/VMS BASIC. D. Jason Penney carried it over to a PC and then \"one day in a fit of pique\" to Unix. He forgot the name of the first author, \"sorry\".",
+   "shelf": "odd tools"
+  },
+  "examples": [
+   {
+    "keys": "q1{enter}{wait 300}{enter}{wait 300}{enter}{wait 300}{enter}{wait 300}asdf ;lkj asdf ;lkj asdf ;lkj asdf ;lkj asdf ;lkj asdf ;lkj{wait 9000}{enter}{wait 500}",
+    "shows": [
+     "raw speed"
+    ],
+    "says": "one line without a mistake",
+    "seed": 1
+   },
+   {
+    "keys": "q1{enter}{wait 300}",
+    "shows": [
+     "Welcome to lesson Q1."
+    ],
+    "says": "the first page",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "debian/unlambda",
+  "changes": [],
+  "place": {
+   "/home/you/Hello.unl": "CUAN/Hello.unl",
+   "/home/you/Square.unl": "CUAN/Square.unl"
+  },
+  "recipe": {
+   "main": "c-refcnt/unlambda.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Run",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "a programming language with no variables, no numbers and no mercy",
+   "how": "Type this and press Enter, then Ctrl and D together: `.!`.i`.Hi . It writes Hi! The sign ` means \"apply\", and .H means \"write H\": it is read from the inside, so the last letter comes first. Now change the letters. Everything else, even counting, must be built from such small pieces. The program runs what you typed and ends.",
+   "author": "David A. Madore",
+   "year": 1999,
+   "proof": "Copyright (C) 1999 by David A. Madore",
+   "story": "A note in one of its example programs: \"If you're going to understand this program, then good luck. You're going to need it...\"",
+   "shelf": "languages"
+  },
+  "examples": [
+   {
+    "keys": "`.!`.i`.Hi{enter}",
+    "shows": [
+     "Hi!"
+    ],
+    "says": "a tiny program",
+    "seed": 1
+   },
+   {
+    "args": [
+     "Square.unl"
+    ],
+    "keys": "",
+    "shows": [
+     "*******",
+     "********"
+    ],
+    "says": "a program from its archive that draws the squares of the numbers",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/cgames",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "cmines/cmines.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-e"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Open",
+     "keys": "{space}"
+    },
+    {
+     "label": "Flag",
+     "keys": "."
+    },
+    {
+     "label": "Open around",
+     "keys": "{enter}"
+    },
+    {
+     "label": "New",
+     "keys": "n"
+    },
+    {
+     "label": "Quit",
+     "keys": "Q"
+    }
+   ]
+  },
+  "about": {
+   "what": "find the mines without stepping on one, with a small face that worries",
+   "how": "Move with the arrow keys. The space bar opens a field, and a number tells how many of its neighbours are mines. The point key puts a flag where you expect a mine. Enter opens all the neighbours that have no flag. n starts again after the end. Before the first move, b, i or e chooses an easy, middle or large field. Q with a capital letter leaves.",
+   "author": "Brian Raiter",
+   "year": 2000,
+   "proof": "Copyright (C) 2000 by Brian Raiter",
+   "story": "The key p peeks at a field. The manual says it is there \"to help relieve frustration when one is truly stuck\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 100} {wait 100}{up}{up} {wait 100}{left}{left} {left} {left} {down} {down} {wait 2500}",
+    "shows": [
+     "1 2 1 1 1",
+     ":-)"
+    ],
+    "says": "a good start",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 100}{up} {up} {up} {up} {left} {left} {left} {down} {down} {down} {wait 1200}",
+    "shows": [
+     "8-|",
+     "* 3 1"
+    ],
+    "says": "one step too far",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/fofx",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-axes"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "ask": {
+    "label": "Draw the function",
+    "value": "sin(x)*5"
+   }
+  },
+  "about": {
+   "what": "draws the curve of any function of x with dashes and strokes",
+   "how": "Type a formula with x, such as sin(x)*5 or x*x/3-4, and start. The picture is turned by a quarter: x runs down the screen from -7 to 7, and the value goes from left to right, so lay your head on your right shoulder. It ends by itself; change the formula and start again.",
+   "author": "Tom Stepleton",
+   "year": 1997,
+   "proof": "Copyright (C) 1997 Tom Stepleton",
+   "story": "The text explains how to say the name: \"eff-uhv-ecks\", and lists the wrong ways: \"fohfix, fuvix, foffix, etc...\"",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "args": [
+     "-axes",
+     "x*x/3-4"
+    ],
+    "keys": "",
+    "shows": [
+     "----------------|-----------------|----------------------------------"
+    ],
+    "says": "a parabola",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-axes",
+     "-tlx",
+     "-10",
+     "-brx",
+     "10",
+     "sin(x)*5"
+    ],
+    "keys": "",
+    "shows": [
+     "----------------------------------|\\---------------------------------"
+    ],
+    "says": "a high wave, from -10 to 10",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/galaxis",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "galaxis.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Probe",
+     "keys": "p"
+    },
+    {
+     "label": "Mark empty",
+     "keys": "{space}"
+    },
+    {
+     "label": "Lines",
+     "keys": "o"
+    },
+    {
+     "label": "Help",
+     "keys": "?"
+    },
+    {
+     "label": "Yes",
+     "keys": "y"
+    },
+    {
+     "label": "No",
+     "keys": "n"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "four lifeboats are lost among the stars, and the air is running out",
+   "how": "Move over the stars with the arrow keys. p drops a probe: the number it shows is how many lifeboats it sees along its eight lines, across, up and down and slantwise. A probe right on a boat finds it. Fields that must be empty are marked for you. The space bar marks one yourself. Find all four with few tries. q shows where they were, then n leaves.",
+   "author": "Eric S. Raymond",
+   "year": 1994,
+   "proof": "by Eric S. Raymond <esr@snark.thyrsus.com>, Sun Oct 23 1994",
+   "story": "A copy of a Macintosh game by Christian Franz. On doing it with windows the author says: \"that would have been too much like work.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 100}llljjjphhhhhhhkkphhhhhhkkplkkkp{wait 200}",
+    "shows": [
+     "Found: 4",
+     "Want to play again [yn]?"
+    ],
+    "says": "all four found, with much luck",
+    "seed": 1
+   },
+   {
+    "keys": "phhhhpjjjjpllllllllpkkkkkkp{wait 100}",
+    "shows": [
+     "Tries: 5",
+     "Found: 0"
+    ],
+    "says": "five probes that narrow it down",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/letterize",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "letterize.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 40,
+   "ask": {
+    "label": "A phone number without 0 and 1",
+    "value": "2255"
+   }
+  },
+  "about": {
+   "what": "finds the words that hide in your phone number",
+   "how": "Type a phone number, digits only, and start. On old telephones each digit had letters: 2 is ABC, 3 DEF, up to 9 WXYZ. The program lists what can be spoken aloud in English. 2255 gives ball, balk and call. Seven digits can give hundreds of lines, or sadly none. It ends by itself.",
+   "author": "Eric S. Raymond",
+   "year": 1994,
+   "proof": "by Eric S. Raymond <esr@snark.thyrsus.com>, Oct 24 1994",
+   "story": "The author made it from \"a code fragment I found on the net\" with a table made from 24511 words.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "2255"
+    ],
+    "keys": "",
+    "shows": [
+     "ball",
+     "call"
+    ],
+    "says": "four digits",
+    "seed": 1
+   },
+   {
+    "args": [
+     "3528368"
+    ],
+    "keys": "",
+    "shows": [
+     "flavent",
+     "flaufou"
+    ],
+    "says": "seven digits",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/miscom",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Left",
+     "keys": "h"
+    },
+    {
+     "label": "Down",
+     "keys": "j"
+    },
+    {
+     "label": "Up",
+     "keys": "k"
+    },
+    {
+     "label": "Right",
+     "keys": "l"
+    },
+    {
+     "label": "Fire",
+     "keys": "{space}"
+    },
+    {
+     "label": "Pause",
+     "keys": "p"
+    },
+    {
+     "label": "Quit",
+     "keys": "{esc}"
+    }
+   ]
+  },
+  "about": {
+   "what": "missiles rain down on six cities, and only you can shoot them out of the sky",
+   "how": "Press Enter to start. Move the sign >< with h (left), j (down), k (up) and l (right), and fire with the space bar. Your shot bursts where the sign stands: put it in front of a missile, not on it. One explosion can take several missiles. The dots under your three bases are your ammunition. p pauses. On the title page Esc leaves.",
+   "author": "Graham Richards",
+   "year": 1995,
+   "proof": "Copyright (C) 1995-6 Graham Richards.",
+   "story": "Russell Marks half jokingly suggested this game to a friend and \"was more than a little surprised that he'd actually gone and done it\". He then lost contact with him and sent the game out \"in true share-and-enjoy spirit\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 1500}{enter}{wait 2500}hhhhkkkkkkkk {wait 1200}",
+    "shows": [
+     "///."
+    ],
+    "says": "a shot high in the sky",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 1500}{enter}{wait 60000}",
+    "shows": [
+     "GAME",
+     "SCORE:"
+    ],
+    "says": "nobody defends the cities",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/nano",
+  "changes": [],
+  "place": {
+   "/home/you/README": "README"
+  },
+  "recipe": {
+   "main": "nano.c",
+   "define": {
+    "HAVE_CONFIG_H": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "README"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Help",
+     "keys": "{ctrl-g}"
+    },
+    {
+     "label": "Search",
+     "keys": "{ctrl-w}"
+    },
+    {
+     "label": "Cut line",
+     "keys": "{ctrl-k}"
+    },
+    {
+     "label": "Put back",
+     "keys": "{ctrl-u}"
+    },
+    {
+     "label": "Page down",
+     "keys": "{ctrl-v}"
+    },
+    {
+     "label": "Page up",
+     "keys": "{ctrl-y}"
+    },
+    {
+     "label": "Leave",
+     "keys": "{ctrl-x}"
+    },
+    {
+     "label": "No",
+     "keys": "n"
+    }
+   ]
+  },
+  "about": {
+   "what": "write a text; the two lines at the bottom tell you every key you need",
+   "how": "A text is open: move with the arrow keys and just type. ^ means the Ctrl key. Ctrl and K cuts a line, Ctrl and U puts it back, Ctrl and W searches for a word. Ctrl and G shows help, Ctrl and X leaves; if you changed something, answer n to throw it away or y to keep it.",
+   "author": "Chris Allegretta",
+   "year": 1999,
+   "proof": "Copyright (C) 1999 Chris Allegretta",
+   "story": "Made because of \"a few problems\" with the editor Pico: its licence was not free, and it lacked things such as search and replace. The text you see tells the story.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "keys": "{wait 300}hello {ctrl-w}Pico{enter}{wait 200}{ctrl-k}{ctrl-u}{wait 200}",
+    "shows": [
+     "Modified",
+     "hello"
+    ],
+    "says": "type, search, cut and put back",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 300}{ctrl-g}{wait 300}",
+    "shows": [
+     "nano help text"
+    ],
+    "says": "the help page",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/nppt",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "nppt.c",
+   "define": {
+    "HAVE_GETC_UNLOCKED": "1",
+    "HAVE_GETOPT_LONG": "1",
+    "HAVE_PUTC_UNLOCKED": "1"
+   }
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "--tape-type=horiz8",
+    "--show-text"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "ask": {
+    "label": "Punch on paper tape",
+    "value": "hello world"
+   }
+  },
+  "about": {
+   "what": "draws a strip of paper tape with your words punched into it",
+   "how": "Type a few words and start. The tape lies flat and seen from the side, with your text below it. Each letter is one column of holes O; the row of points holds the tape in the machine. The program ends by itself; change the words and start again.",
+   "author": "Joseph Myers",
+   "year": 1996,
+   "proof": "was written by Joseph Myers",
+   "story": "The author first drew such tapes in 1996 for the Cambridge University Computer Preservation Society.",
+   "shelf": "words"
+  },
+  "examples": [
+   {
+    "args": [
+     "--tape-type=horiz8",
+     "--show-text",
+     "hello world"
+    ],
+    "keys": "",
+    "shows": [
+     "OOOOOOOOOOO",
+     "hello world",
+     "<...................<"
+    ],
+    "says": "a tape with its text",
+    "seed": 1
+   },
+   {
+    "args": [],
+    "keys": "hello{enter}{ctrl-d}",
+    "shows": [
+     "| oo o.   |",
+     "| oo o.ooo|"
+    ],
+    "says": "the old way, from top to bottom",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/popclk",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "popclk.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "72898133",
+    "People on Earth"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Help",
+     "keys": "h"
+    },
+    {
+     "label": "Time",
+     "keys": "t"
+    },
+    {
+     "label": "Zero",
+     "keys": "r"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "counts how many more people live on Earth since you opened it",
+   "how": "Just wait: about two more people each second, at the growth of the year 2003. Below is the time that has passed. t shows the time in other ways, r starts again from zero, h shows all keys. With n you can type another number for a year, and with c another title. q leaves.",
+   "author": "Dondalah",
+   "year": 2001,
+   "proof": "Copyright (C) 2001-2004  dondalah@ripco.com (Dondalah)",
+   "story": "The text says that it can count any increase or decrease, such as the national debt.",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "keys": "{wait 5000}",
+    "shows": [
+     "People on Earth",
+     "00:00:0"
+    ],
+    "says": "some seconds, some people",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 1000}h{wait 300}",
+    "shows": [
+     "Reset population count",
+     "Change Annual Rate"
+    ],
+    "says": "the list of keys",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/regres",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "regres.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 44,
+   "buttons": [
+    {
+     "label": "Done",
+     "keys": "{ctrl-d}"
+    }
+   ]
+  },
+  "about": {
+   "what": "finds the straight line that fits your points best",
+   "how": "Type two numbers on a line, x and y, with a space between, and Enter: for example 1 2, then 2 4, then 3 7. When all points are in, press Ctrl and D together on an empty line. You get the averages, the slope of the line and where it begins (intercept).",
+   "author": "Paul Boekholt",
+   "year": 2001,
+   "proof": "Paul Boekholt",
+   "story": "Made for homework. The author takes \"comments, money, job offers\".",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "keys": "1 2{enter}2 4{enter}3 7{enter}{ctrl-d}",
+    "shows": [
+     "slope = 2.5",
+     "No. of cases: 3"
+    ],
+    "says": "three points",
+    "seed": 1
+   },
+   {
+    "keys": "1 10{enter}2 20{enter}3 30{enter}4 40{enter}{ctrl-d}",
+    "shows": [
+     "slope = 10"
+    ],
+    "says": "four points on one line",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/roman",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "roman.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "-d"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "narrow": 40,
+   "ask": {
+    "label": "A number from 1 to 999999",
+    "value": "1991"
+   }
+  },
+  "about": {
+   "what": "turns a number into Roman numerals",
+   "how": "Type a number and start. From 5000 on it needs signs that no keyboard has, so it uses small letters and others: v is 5000, x is 10000, A is 100000. It ends by itself; change the number and start again.",
+   "author": "Simon Kittle",
+   "year": 1997,
+   "proof": "Copyright (c) 1997 Simon Kittle",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "args": [
+     "-d",
+     "1991"
+    ],
+    "keys": "",
+    "shows": [
+     "MCMXCI"
+    ],
+    "says": "a year",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-r",
+     "MCMXCI"
+    ],
+    "keys": "",
+    "shows": [
+     "1991"
+    ],
+    "says": "and back again",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/roulette",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "roulette.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Spin",
+     "keys": "{enter}"
+    },
+    {
+     "label": "Bet 1 more",
+     "keys": "{f1}"
+    },
+    {
+     "label": "Bet 1 less",
+     "keys": "{f2}"
+    },
+    {
+     "label": "Bet all",
+     "keys": "{end}"
+    },
+    {
+     "label": "Bet 1",
+     "keys": "{home}"
+    },
+    {
+     "label": "Start over",
+     "keys": "r"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "a casino with 10000 to lose, made to show that you will lose it",
+   "how": "Press Enter to spin the wheel. With the arrow keys right and left you choose what to bet on: one number, a street, a column, even and more. Up and down change the number. F1 and F2 raise and lower the bet, the End key bets everything. Bal is your money, Spin is the last number. r starts over, q leaves.",
+   "author": "Dondalah",
+   "year": 2005,
+   "proof": "Copyright (C) 2005  dondalah@ripco.com (Dondalah)",
+   "story": "The text beside it: \"This game of roulette shows you, that if you keep on betting, you will eventually lose all your money.\"",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 200}{left}{wait 300}{enter}{wait 500}",
+    "shows": [
+     "Type even",
+     "10000.00",
+     "Spin      38"
+    ],
+    "says": "a bet on even: the money comes back",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 200}{left}{wait 300}{enter}{wait 500}{enter}{wait 500}{enter}{wait 500}",
+    "shows": [
+     "9998.00",
+     "Net       -2.00"
+    ],
+    "says": "and then loses twice",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/starlanes",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "starlanes.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "1",
+     "keys": "1"
+    },
+    {
+     "label": "2",
+     "keys": "2"
+    },
+    {
+     "label": "3",
+     "keys": "3"
+    },
+    {
+     "label": "4",
+     "keys": "4"
+    },
+    {
+     "label": "5",
+     "keys": "5"
+    },
+    {
+     "label": "Done trading",
+     "keys": "{esc}"
+    },
+    {
+     "label": "Most",
+     "keys": "m"
+    },
+    {
+     "label": "Standings",
+     "keys": "s"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "found space companies, buy their shares and get richer than your friends",
+   "how": "Type how many play, 1 to 4, then each name and Enter. In your turn five places on the map are numbered: press one of the numbers. Next to a star * a new company is founded and you get five shares. Next to a company it grows. Then choose a company with the arrow keys, press Enter, type how many shares (m for as many as you can pay), and press Esc to end your turn. Growing companies are worth more. s shows who leads. q and y leave.",
+   "author": "Brian \"Beej\" Hall",
+   "year": 1997,
+   "proof": "Copyright (C) 1997  Brian \"Beej\" Hall",
+   "story": "The author got his first copy around 1982 on a disk for the Osborne 1 and \"used to spend endless hours playing against my friends\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 200}1A{enter}{wait 300}1{wait 300}1{wait 300}2{wait 300}1{wait 300}1{wait 300}3{wait 300}1{wait 300}2{wait 300}1{wait 300}1{wait 300}4{wait 300}1{wait 300}",
+    "shows": [
+     "$600    5",
+     "Cash:"
+    ],
+    "says": "the company Altair Starways is founded",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 200}1Ann{enter}{wait 300}2{wait 300}1{wait 300}s{wait 200}",
+    "shows": [
+     "Available company sectors remaining"
+    ],
+    "says": "who leads?",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/sudoku",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "sudoku.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "1",
+     "keys": "1"
+    },
+    {
+     "label": "2",
+     "keys": "2"
+    },
+    {
+     "label": "3",
+     "keys": "3"
+    },
+    {
+     "label": "4",
+     "keys": "4"
+    },
+    {
+     "label": "5",
+     "keys": "5"
+    },
+    {
+     "label": "6",
+     "keys": "6"
+    },
+    {
+     "label": "7",
+     "keys": "7"
+    },
+    {
+     "label": "8",
+     "keys": "8"
+    },
+    {
+     "label": "9",
+     "keys": "9"
+    },
+    {
+     "label": "New",
+     "keys": "r"
+    },
+    {
+     "label": "Again",
+     "keys": "b"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "an endless pile of number puzzles, with a clock that counts your mistakes too",
+   "how": "Move with the arrow keys to a line - and type a digit from 1 to 9. In each row, each column and each square a digit may stand only once. If it does not fit, the program says why: type another. Not every card can be filled to the end; it is played like a patience, as many numbers as you can. r deals a new card, b starts the same one again, q leaves.",
+   "author": "Dondalah",
+   "year": 2005,
+   "proof": "Copyright (C) 2005  dondalah@ripco.com (Dondalah)",
+   "shelf": "numbers"
+  },
+  "examples": [
+   {
+    "keys": "{wait 200}1{wait 100}{right}{wait 300}",
+    "shows": [
+     "| 1  7",
+     "Errors:            0"
+    ],
+    "says": "a 1 that fits",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 200}{right}{wait 100}7{wait 300}",
+    "shows": [
+     "Duplicate number in row",
+     "Change number to continue"
+    ],
+    "says": "a 7 that does not",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/tascii",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "tascii.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24
+  },
+  "about": {
+   "what": "the table of all 128 signs that computers agreed on, with their numbers",
+   "how": "Nothing to press: it writes the table and ends. A is 65, a is 97, and the first 32 are not letters but orders for the machine: BEL rings the bell, CR sends the carriage back.",
+   "author": "Robert A. Biersack",
+   "year": 1996,
+   "proof": "Robert A. Biersack",
+   "shelf": "odd tools"
+  },
+  "examples": [
+   {
+    "keys": "",
+    "shows": [
+     "ASCII Character Table",
+     "065 A",
+     "007 BEL"
+    ],
+    "says": "in our usual numbers",
+    "seed": 1
+   },
+   {
+    "args": [
+     "-x"
+    ],
+    "keys": "",
+    "shows": [
+     "41 A",
+     "07 BEL"
+    ],
+    "says": "in numbers with sixteen digits",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/tetrix",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "tet.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [
+    "15000"
+   ],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Play",
+     "keys": "p"
+    },
+    {
+     "label": "Left",
+     "keys": "j"
+    },
+    {
+     "label": "Turn",
+     "keys": "k"
+    },
+    {
+     "label": "Right",
+     "keys": "l"
+    },
+    {
+     "label": "Drop",
+     "keys": "{space}"
+    },
+    {
+     "label": "Menu",
+     "keys": "m"
+    },
+    {
+     "label": "Quit",
+     "keys": "q"
+    }
+   ]
+  },
+  "about": {
+   "what": "falling blocks in colour, copied from a game that somebody saw on an Amiga at work",
+   "how": "Press p to play. j moves left, l moves right, k turns, the space bar drops the piece. Fill a whole row and it vanishes; rows higher up count more. The next piece is shown in the small box. Esc pauses. After the end m shows the menu again and q quits.",
+   "author": "Quentin Neill",
+   "year": 1994,
+   "proof": "Originally written by Quentin Neill.",
+   "story": "From the text beside it: \"We became enthralled with the game on an Amiga, almost to the point of addiction.\" Eric S. Raymond added the colours and said good bye to the program twice, in 1994 and in 2002.",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 300}p{wait 1000} {wait 3000}jj {wait 3000}ll {wait 3000}",
+    "shows": [
+     "VVVV",
+     "RRR",
+     "Next"
+    ],
+    "says": "some pieces dropped",
+    "seed": 1
+   },
+   {
+    "args": [
+     "1"
+    ],
+    "keys": "{wait 300}p{wait 1000}",
+    "shows": [
+     "HIGH SCORES"
+    ],
+    "says": "without a pause it is over in a moment",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/tictac",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "0",
+     "keys": "0"
+    },
+    {
+     "label": "1",
+     "keys": "1"
+    },
+    {
+     "label": "2",
+     "keys": "2"
+    },
+    {
+     "label": "3",
+     "keys": "3"
+    },
+    {
+     "label": "4",
+     "keys": "4"
+    },
+    {
+     "label": "5",
+     "keys": "5"
+    },
+    {
+     "label": "6",
+     "keys": "6"
+    },
+    {
+     "label": "7",
+     "keys": "7"
+    },
+    {
+     "label": "8",
+     "keys": "8"
+    },
+    {
+     "label": "9",
+     "keys": "9"
+    },
+    {
+     "label": "Quit",
+     "keys": "q{enter}"
+    }
+   ]
+  },
+  "about": {
+   "what": "tic tac toe with sixteen fields, for two people at one keyboard",
+   "how": "You need a second person: x begins, then o. Type the number of your field with two digits and no Enter: 01 for the first, 06, 12, up to 16. (The screen says you need Enter; here you do not.) Four in a row win, across, down or slantwise. So do the short slanted lines of three and a block of four. q and Enter leave.",
+   "author": "Niklas Olmes",
+   "year": 1999,
+   "proof": "Copyright (C) 1999 Niklas Olmes",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 500}01050206030704",
+    "shows": [
+     "PLAYER",
+     "'x'",
+     "WON."
+    ],
+    "says": "x fills the first row",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 500}0105020603",
+    "shows": [
+     "|▒▒x▒▒|▒▒x▒▒|▒▒x▒▒|",
+     "turn"
+    ],
+    "says": "o must stop that",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/yahtzee_sbi",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "main.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 30,
+   "buttons": [
+    {
+     "label": "0",
+     "keys": "0"
+    },
+    {
+     "label": "1",
+     "keys": "1"
+    },
+    {
+     "label": "2",
+     "keys": "2"
+    },
+    {
+     "label": "3",
+     "keys": "3"
+    },
+    {
+     "label": "4",
+     "keys": "4"
+    },
+    {
+     "label": "5",
+     "keys": "5"
+    },
+    {
+     "label": "?",
+     "keys": "?"
+    },
+    {
+     "label": "Quit",
+     "keys": "{ctrl-c}"
+    }
+   ]
+  },
+  "about": {
+   "what": "the dice game with drawn dice, against friends or up to five computers",
+   "how": "Type how many people play, a name, and how many computers, each with Enter. The five dice stand on the left with their numbers. Type the numbers of those you want to roll again, such as 25, and Enter; 0 and Enter keeps all. You may do that twice. Then type the letter from a to m where the roll shall count: three of a kind is g, a full house i, chance m. Most points win. Ctrl and C together leave.",
+   "author": "Orest Zborowski",
+   "year": 1992,
+   "proof": "(c)1992 by orest zborowski",
+   "story": "A chain of repairs: made by \"zorst\" in 1992, put in colour by a man named Alan because \"its the game play that counts not the flash graphics\", then changed again to suit a family, in English and French.",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "1{enter}Ann{enter}1{enter}{wait 200}1{enter}{wait 200}1{enter}{wait 200}m{wait 1000}{enter}{wait 3000}",
+    "shows": [
+     "Mr.",
+     "(▒▒23)",
+     "(▒▒30)"
+    ],
+    "says": "one round against a computer",
+    "seed": 1
+   },
+   {
+    "keys": "1{enter}Ann{enter}0{enter}{wait 200}123{enter}{wait 200}0{enter}{wait 200}",
+    "shows": [
+     "Where",
+     "Grand"
+    ],
+    "says": "three dice rolled again",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "piece": "ibiblio/ztrack",
+  "changes": [],
+  "place": {},
+  "recipe": {
+   "main": "ztrack.c"
+  },
+  "parts": [],
+  "run": {
+   "args": [],
+   "cols": 80,
+   "rows": 24,
+   "buttons": [
+    {
+     "label": "Start, steady",
+     "keys": "{space}"
+    },
+    {
+     "label": "Faster",
+     "keys": "q"
+    },
+    {
+     "label": "Slower",
+     "keys": "a"
+    },
+    {
+     "label": "Left lane",
+     "keys": "o"
+    },
+    {
+     "label": "Right lane",
+     "keys": "p"
+    },
+    {
+     "label": "Quit",
+     "keys": "{esc}"
+    }
+   ]
+  },
+  "about": {
+   "what": "race at 150 miles per hour down a road without end, drawn in letters",
+   "how": "Press the space bar to start. q speeds up, a slows down, the space bar keeps the speed. o changes to the lane on the left, p to the right. Do not hit the cars in front of you. A blob in one of your two mirrors [ ] means that a car is beside you: do not go there now. You have three cars. Esc leaves.",
+   "author": "Russell Marks",
+   "year": 1995,
+   "proof": "public domain by Russell Marks 951025",
+   "story": "Loosely based on an old LCD game, perhaps Casio's \"Turbo Drive\", that the author \"used to spend far too long playing\".",
+   "shelf": "games"
+  },
+  "examples": [
+   {
+    "keys": "{wait 500} {wait 1000}q{wait 3000}",
+    "shows": [
+     "accel",
+     "100",
+     "score:"
+    ],
+    "says": "speeding up behind a car",
+    "seed": 1
+   },
+   {
+    "keys": "{wait 500} {wait 500}q{wait 60000}",
+    "shows": [
+     "00000684",
+     "const"
+    ],
+    "says": "a crash: two cars left",
+    "seed": 1
+   }
+  ]
+ }
+]

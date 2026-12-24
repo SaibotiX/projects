@@ -1,0 +1,18 @@
+# kind|company|words that stand in the sentence|note, stating only what these reports or a named source show
+gone|boeing|Cash dividends have been paid on common stock every year since 1942|
+gone|costco|have not experienced any difficulty in obtaining sufficient quantities of merchandise|
+gone|homedepot|has never experienced a strike|
+gone|netflix|We rely exclusively on the U.S. Postal Service|
+gone|amazon|We have incurred significant losses since we began doing business|
+gone|radioshack|common stock cash dividends for 20 consecutive years|
+could|boeing|Technical, quality and production issues have in the past|
+could|tesla|We have experienced and we expect to continue to face claims related to misuse|
+could|svb|and in certain cases, have dropped, in a meaningful manner|Filed on 24 February 2023. The bank was closed by regulators on 10 March.
+could|target|sustained high rates of inventory shrink at certain stores have contributed|
+could|uber|relating to the classification of Drivers have been|
+could|facebook|We have experienced unfavorable outcomes in such disputes|
+first|starbucks|A regional or global health pandemic could severely affect Starbucks business|Fifteen years before Covid-19.
+first|countrywide|CLUES, a proprietary artificial intelligence system|A mortgage lender, in its oldest report here. Bought by Bank of America in 2008.
+first|borders|"expert" system that uses artificial intelligence|A chain of bookshops, in its oldest report here.
+first|fedex|rapidly spreading ransomware described as WannaCry|
+first|chegg|This issue impacts education technology companies broadly, where students see generative AI products like ChatGPT|

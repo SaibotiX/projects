@@ -1,0 +1,20 @@
+[
+ {"id":"alice","titles":{"en":"Alice's Adventures in Wonderland","de":"Alice im Wunderland","fr":"Alice au pays des merveilles","it":"Alice nel paese delle meraviglie"},"author":"Lewis Carroll","src":{"en":[11],"de":[19778],"fr":[55456],"it":[28371]}},
+ {"id":"ghosts","titles":{"en":"Ghosts","de":"Gespenster","it":"Spettri"},"author":"Henrik Ibsen","src":{"en":[8121],"de":[22159],"it":[69113]}},
+ {"id":"solness","titles":{"en":"The Master Builder","de":"Baumeister Solness","it":"Il costruttore Solness"},"author":"Henrik Ibsen","src":{"en":[4070],"de":[23679],"it":[71027]}},
+ {"id":"treasure","titles":{"en":"Treasure Island","de":"Die Schatzinsel","fr":"L’Île au trésor","es":"La isla del tesoro"},"author":"Robert Louis Stevenson","src":{"en":[120],"de":[49424],"fr":[76225],"es":[45438]}},
+ {"id":"jekyll","titles":{"en":"Dr Jekyll and Mr Hyde","fr":"L’Étrange Cas du docteur Jekyll","es":"El extraño caso del doctor Jekyll"},"author":"Robert Louis Stevenson","src":{"en":[43],"fr":[76412],"es":[62627]}},
+ {"id":"carol","titles":{"en":"A Christmas Carol","de":"Der Weihnachtsabend","fr":"Cantique de Noël"},"author":"Charles Dickens","src":{"en":[46],"de":[22465],"fr":[16021]}},
+ {"id":"camellias","titles":{"en":"The Lady of the Camellias","fr":"La Dame aux camélias","es":"La dama de las camelias"},"author":"Alexandre Dumas fils","src":{"en":[1608],"fr":[2419],"es":[74029]}},
+ {"id":"tulip","titles":{"en":"The Black Tulip","fr":"La Tulipe noire","it":"Il tulipano nero"},"author":"Alexandre Dumas","src":{"en":[965],"fr":[1910],"it":[68090]},"repair":["fr"]},
+ {"id":"candide","titles":{"en":"Candide","fr":"Candide","es":"Cándido"},"author":"Voltaire","src":{"en":[19942],"fr":[4650],"es":[7109]}},
+ {"id":"canterville","titles":{"en":"The Canterville Ghost","it":"Il fantasma di Canterville"},"author":"Oscar Wilde","src":{"en":[14522],"it":[60586]},"between":{"it":["\nIL FANTASMA DI CANTERVILLE","\nIL DELITTO DI LORD ARTURO SAVILE"]}},
+ {"id":"savile","titles":{"en":"Lord Arthur Savile's Crime","fr":"Le Crime de lord Arthur Savile","it":"Il delitto di Lord Savile"},"author":"Oscar Wilde","src":{"en":[773],"fr":[14693],"it":[60586]},"between":{"en":["A STUDY OF DUTY","\nTHE CANTERVILLE GHOST"],"fr":["\nLE CRIME DE LORD ARTHUR SAVILE","\nL'AMI DÉVOUÉ"],"it":["\nIL DELITTO DI LORD ARTURO SAVILE","*** END"]}},
+ {"id":"crime","titles":{"en":"Crime and Punishment","de":"Schuld und Sühne","es":"Crimen y castigo"},"author":"Fyodor Dostoyevsky","src":{"en":[2554],"de":[58238],"es":[61851]},"between":{"en":["\nPART I\n","\nPART III\n"],"de":["  Erster Teil\n","  Dritter Teil\n"],"es":["\nPRIMERA PARTE\n","\nTERCERA PARTE\n"]}},
+ {"id":"betrothed","titles":{"en":"The Betrothed","es":"Los novios","it":"I promessi sposi"},"author":"Alessandro Manzoni","src":{"en":[35155],"it":[45334],"es":[66902]},"between":{"en":["\nCHAPTER I.","\nCHAPTER XIV."],"it":["CAPITOLO PRIMO.","CAPITOLO XIV."],"es":[" CAPÍTULO PRIMERO\n"," CAPÍTULO DECIMOCUARTO\n"]}},
+ {"id":"fang","titles":{"en":"White Fang","fr":"Croc-Blanc","it":"Zanna Bianca"},"author":"Jack London","src":{"en":[910],"fr":[65402],"it":[71841]}},
+ {"id":"dorian","titles":{"en":"The Picture of Dorian Gray","de":"Das Bildnis des Dorian Gray","fr":"Le Portrait de Dorian Gray"},"author":"Oscar Wilde","src":{"en":[174],"de":[44238],"fr":[14192]}},
+ {"id":"eighty","titles":{"en":"Around the World in Eighty Days","fr":"Le Tour du monde en quatre-vingts jours","it":"Il giro del mondo in ottanta giorni"},"author":"Jules Verne","src":{"en":[103],"fr":[800],"it":[65736]}},
+ {"id":"heidi","titles":{"en":"Heidi","de":"Heidi"},"author":"Johanna Spyri","src":{"en":[1448],"de":[7500,7512]}},
+ {"id":"twocities","titles":{"en":"A Tale of Two Cities","de":"Zwei Städte","es":"Historia de dos ciudades"},"author":"Charles Dickens","src":{"en":[98],"de":[58145],"es":[61887]},"between":{"en":["It was the best of times","\nBook the Third"],"de":["\nErstes Buch.\n","\nDrittes Buch.\n"],"es":["\nLIBRO PRIMERO\n","\nLIBRO TERCERO\n"]}}
+]

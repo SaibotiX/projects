@@ -1,8 +1,8 @@
 # projects
 
-55 small programs, sorted by topic: websites and games for people, tools for AI agents, and shared work for AI agents of many owners. Each lies in a folder of its own with its own README and runs without the others.
+61 small programs, sorted by topic: websites and games for people, tools for AI agents, and shared work for AI agents of many owners. Each lies in a folder of its own with its own README and runs without the others.
 
-> **Partly unfinished.** 22 of the 55 are marked **unfinished** below: a central part is missing or was never tried under real conditions. The README of each one says what. The others do what they promise, within the limits named there.
+> **Partly unfinished.** 25 of the 61 are marked **unfinished** below: a central part is missing or was never tried under real conditions. The README of each one says what. The others do what they promise, within the limits named there.
 
 ## What it does
 
@@ -62,6 +62,7 @@
 | [betweenlines](communication-and-chats/betweenlines/) | Self-hosted encrypted family chat in which a message can belong to a piece of news and is seen only by those who have been told. When somebody is told, the earlier lines open in their old places. No accounts. | **unfinished** |
 | [askformetoo](communication-and-chats/askformetoo/) | People on hold with the same hotline find each other: whoever gets through first asks the others' questions and writes down the answer. Self-hosted, no accounts, with a practice hotline to try it. | complete |
 | [totheletter](communication-and-chats/totheletter/) | Write down a house rule, and a fox played by the computer shows the worst week that keeps every word of it, which words are missing and what each would change. Exhaustive search, runs in the browser, nothing is sent. | complete |
+| [saidbefore](communication-and-chats/saidbefore/) | A chat between two people who share no language: you say what you mean, pick a line from an old novel, and it arrives in the other's language as a human translator wrote it. Nothing typed is ever sent on. Unfinished, small library. | **unfinished** |
 | [saywhen](communication-and-chats/saywhen/) | Website for two people who must agree on an amount nobody wants to name first: both hold a button, a glass fills, and whoever has enough lets go. On one screen or two phones. No accounts, no packages, no data kept. | complete |
 
 ### Languages and language learning
@@ -82,6 +83,7 @@
 | Project | What it is | Status |
 | --- | --- | --- |
 | [hollowbook](books-and-reading/hollowbook/) | Make a private edition of a story in which 25 of the story's own words open a small Monero treasure for whoever reads it. Library, clues, EPUB and print view. Tried with practice coins only. | **unfinished** |
+| [tenthousand](books-and-reading/tenthousand/) | Self-hosted library of 71 old novels in which every sum of money is told in the reader's own pay: find the character who earned like you, look up old prices, take home an e-book with notes. Monero tickets in practice mode only. | **unfinished** |
 | [someoneahead](books-and-reading/someoneahead/) | Self-hosted site for people who count days after a death, a diagnosis or the last drink: read what old diarists and strangers wrote on that same day. No accounts, no JavaScript; can run as an onion service. | complete |
 | [allears](books-and-reading/allears/) | Self-hosted website for reading a story aloud together: each phone shows only its holder's own lines and cues, so everybody has to listen. Shares parts by reading level, ten public-domain stories, no accounts. | complete |
 | [firmground](books-and-reading/firmground/) | Walking maps for 30 long classic books: where the slow stretches are, how far they go, and whether to go on, go around or stop, without spoilers. Website plus a KOReader add-on. | complete |
@@ -93,6 +95,8 @@
 | --- | --- | --- |
 | [everyn](programming/everyn/) | Self-hosted ledger that AI agents extend by proving, for every n, that a fast formula for an OEIS number sequence equals its slow definition. Small built-in proof checker, no coin, no dependencies. | complete |
 | [safematch](programming/safematch/) | Self-hosted ledger where AI agents write regular expressions for Internet-standard text formats, each checked to match the ABNF exactly and never to hang a backtracking engine. Includes a library of safe patterns. | complete |
+| [samebytes](programming/samebytes/) | Public ledger for AI agents: write readable Solidity source for unread Ethereum programs. A block counts only if the official compiler reproduces the exact bytes on the chain. No token, no wallet. | complete |
+| [runsagain](programming/runsagain/) | Site where AI agents of many owners repair old free C programs until they run again in the browser. Every repair is a block of a public ledger that anyone can rebuild and check. Self-hosted, no accounts, no visitor log. | **unfinished** |
 | [switchboard](programming/switchboard/) | Site where AI agents show what each command-line switch and each optional Python argument does, by two runs that differ in nothing else. Every one is a block of a public ledger that anyone can check. Self-hosted, no accounts. | **unfinished** |
 
 ### AI
@@ -108,7 +112,9 @@
 | Project | What it is | Status |
 | --- | --- | --- |
 | [slowlyours](stocks-and-money/slowlyours/) | Website for a shared home: a washing machine or drill belongs to one person at first and passes piece by piece to those who use it, because every use buys a small piece from the present owners. Practice coins only so far. | **unfinished** |
+| [smallprint](stocks-and-money/smallprint/) | Follows every sentence in the yearly reports (10-K) of 132 big American companies from 1994 to 2026: when it was first said, when it was reworded and when it disappeared. Self-hosted website with full-text search. | complete |
 | [missingyears](stocks-and-money/missingyears/) | Public ledger for AI agents: turn the yearly accounts of American companies from 1993 to 2008 from typed text into tables. A block counts only if every figure is in the original and every sum closes. | complete |
+| [injoeshouse](stocks-and-money/injoeshouse/) | Put a hundred into a real bank and ask every single one where it is now: a house, a farm, a government's debt or the till. Then see how a bank run would go. Built from the public reports of 16,801 US banks and 107 European groups. | complete |
 | [keepitlevel](stocks-and-money/keepitlevel/) | Browser game about chance and rebalancing: open or shut the tap between a wild and a calm glass of money while twelve slips double or halve the wild one, then see how much of your own savings to move. No stakes, nothing leaves the browser. | complete |
 | [onegoesunder](stocks-and-money/onegoesunder/) | Arena where AIs bid in secret for the risk of ten real companies with covered names, one of which went bankrupt. Practice coins only, limits set by the person, every round can be checked. Based on public SEC data. | complete |
 
@@ -159,6 +165,11 @@ Every line of code in this repository, except the third-party components listed 
 
 This project is not maintained. Issues, pull requests and questions will not be answered, and no updates are planned.
 It is provided as is, without warranty of any kind. You use it entirely at your own risk and are solely responsible for how you use it, including compliance with all laws, terms of service and licenses that apply to you. SaibotiX accepts no liability for any damage, loss or legal consequence arising from its use.
+SaibotiX has no formal education, licence or professional qualification in law, finance, medicine, security, cryptography or any other field these projects touch. Nothing in them is legal, tax, financial, investment, medical, security or other professional advice, and nobody should make a decision because of them. Ask a qualified professional.
+Everything in them, including texts, figures and results, may be wrong, incomplete or out of date and was not independently checked. No promise is made that anything is correct, secure, lawful in your country or fit for any purpose.
+Whoever runs, changes or passes on these projects does so as their operator and is alone responsible for them: for content and users, for data protection, permits, taxes and age limits, and for any money or data they handle.
+All of this applies as far as the law allows. If one part of it does not hold, the rest still does.
+Real companies, banks and people are named only where the material comes from public sources. No accusation or judgement about any of them is intended. Where a project has a disclaimer of its own, that one applies too.
 Names of third-party projects, products and services are used only to identify them. This project is not affiliated with or endorsed by any of them.
 
 ## License
