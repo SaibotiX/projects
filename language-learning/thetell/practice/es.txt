@@ -1,0 +1,63 @@
+# Lines for the players the computer plays, written by an AI for practice. Format: ? question,
+# = somebody who grew up with it, ~ a learner: [the word that tells] | what a local says | why.
+
+? Has perdido el último autobús. ¿Qué le escribes al amigo que te espera?
+= Tío, se me ha escapado en las narices. Pillo un taxi y voy.
+= Perdona, lo he perdido por los pelos. Id empezando sin mí.
+= ¿Te importaría venir a buscarme? Ya no pasa ninguno más.
+~ Perdón, he [faltado] el autobús. Vengo en un taxi. | perdido | El autobús se pierde.
+~ [Estoy] tarde porque el autobús ha salido antes. | llego | En español se llega tarde.
+? Llueve todo el domingo. ¿Qué haces?
+= Sofá, mantita y peli, no hay más.
+= Me digo que voy a ordenar el armario y al final no ordeno nada.
+= Hago unas lentejas, que con este tiempo apetecen.
+~ Me quedo en casa y escucho [a] la música todo el día. | escucho música | Se escucha música, sin a la.
+~ Me [gusto] leer un libro y beber té. | gusta | It is the reading that pleases: gusta.
+? El vecino taladra a las siete de la mañana un domingo. ¿Qué le dices?
+= Perdona, ¿tú has visto la hora que es?
+= Hombre, que es domingo, ¿no puede esperar un poquito?
+= Nada, me pongo los tapones y me acuerdo de toda su familia.
+~ Buenos días, ¿puede [parar] con el ruido, por favor? | dejar de hacer ruido | Se deja de hacer ruido.
+~ Perdón, es domingo y [soy] cansado, por favor haga esto más tarde. | estoy | Tired for now: estar.
+? ¿Qué comías de pequeño que todavía te encanta?
+= Pan con chocolate. Y a mucha honra.
+= Las croquetas de mi abuela, no hay otras.
+= Macarrones con tomate y chorizo, eso no falla nunca.
+~ La sopa de mi abuela, [él] cocinaba cada sábado. | ella | La abuela es ella.
+~ Cuando [fui] un niño me gustaba las tortitas. | era | A lasting state in the past: era.
+? Un invitado alaba tu cena. ¿Qué contestas?
+= Qué va, si no tiene ningún misterio. Anda, ponte más.
+= Menos mal, porque casi se me quema todo.
+= Ay, qué majo. Pues ha sobrado un montón, eh.
+~ Gracias, soy [feliz] que te gusta. | me alegro de que te guste | Feliz is a big word for a dinner.
+~ Gracias, he aprendido esto [desde] mi madre. | de | Se aprende de alguien.
+? Te despiertas enfermo. ¿Qué le escribes al jefe?
+= Buenos días, he pasado una noche malísima, hoy no voy a poder ir.
+= Hola, estoy fatal, tengo fiebre. Me quedo en casa.
+= Buenas, creo que he pillado un virus. Luego te mando el parte.
+~ Buenos días, [soy] enfermo y no puedo venir al trabajo. | estoy | Ill for now: estar.
+~ Hola, no me siento [bueno] hoy y tengo que quedar en la cama. | no me siento bien | Sentirse goes with bien.
+? ¿Qué es lo que más te molesta en el tren?
+= La gente que pone la mochila en el asiento y se hace la loca.
+= Los que hablan por el móvil a grito pelado.
+= Que pongan el aire a tope y te bajes con tortícolis.
+~ La gente [hablan] muy alto en el teléfono. | habla | La gente es singular.
+~ Me molesta cuando el tren [es] tarde treinta minutos. | llega | Los trenes llegan tarde.
+? Una amiga ha aprobado un examen difícil. ¿Qué le escribes?
+= ¡Toma ya! ¡Si es que lo sabía! Esta noche lo celebramos.
+= ¡Enhorabuena, guapa! Te lo has currado un montón.
+= ¿Ves? Y tú comiéndote la cabeza.
+~ Felicidades [para] tu examen, estoy muy orgulloso de ti. | por | Se felicita por algo.
+~ ¡Muy bien! He cruzado [mis] dedos para ti. | los dedos por ti | Los dedos, not mis dedos.
+? Alguien te pregunta cómo se va a la estación. ¿Qué le dices?
+= Todo recto y en el semáforo a la izquierda, no tiene pérdida.
+= Uy, pues vas justo al revés.
+= Andando son diez minutitos, tú sigue las vías del tranvía.
+~ Va derecho hasta la iglesia y después [en] la izquierda. | a la izquierda | A la izquierda, not en.
+~ Tiene que tomar [el] segundo calle a la izquierda. | la segunda calle | La calle.
+? ¿Qué hay en tu nevera que ya no debería estar ahí?
+= Medio limón de, pongamos, octubre.
+= Un yogur que ya anda solo.
+= El pesto. Del pesto mejor no hablamos.
+~ Un queso que huele muy fuerte [desde] una semana. | desde hace | Desde hace una semana.
+~ [Están] dos tomates viejos y un pan. | hay | What exists: hay.

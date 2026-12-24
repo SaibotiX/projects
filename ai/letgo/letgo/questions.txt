@@ -1,0 +1,43 @@
+# topic | question | first answer | second answer. An evening takes one from each topic. Order is fixed: add at the end.
+reading | Reading the last page of a novel first: | fine | a crime
+reading | A book bores you on page 60. What now? | I stop | I finish it
+reading | A folded page corner in a borrowed book is | normal | an insult
+reading | Where do you rather read? | on paper | on a screen
+reading | How many books have you begun and not finished? | one or two | a small pile
+reading | The film or the book first? | the book | the film
+reading | Do you write in your books? | yes | never
+chats | Somebody sends you a voice message of four minutes. | I listen | I wait for text
+chats | A friend answers only "ok." with the full stop. | just an ok | a bad sign
+chats | In a group chat you mostly | write | read along
+chats | A mistake in a message you have just sent: | I correct it | I leave it
+chats | A message you can answer only tomorrow. Do you say so? | yes, at once | no, I answer tomorrow
+chats | An unknown number is calling. | I answer | I let it ring
+chats | Would you rather settle a quarrel | by voice | in writing
+languages | In a foreign country you order | in their language, badly | in English
+languages | Somebody corrects your grammar in a foreign language. | I am glad | it stings a little
+languages | A film in a language you half know: | with subtitles | without
+languages | What would you rather have? | one language perfectly | five of them badly
+languages | A foreign word you do not know in the middle of a page: | I look it up | I read on
+languages | Would you dream of living in another language? | yes | no, only visiting
+languages | You learn a language best | with a plan | by plunging in
+online | A page asks about cookies. | I press yes | I look for the no
+online | How many tabs are open in your browser? | under ten | I stopped counting
+online | A website wants to send you notifications. | go ahead | never
+online | A page is asking for your opinion of it. | I answer | I close it
+online | Free wifi in a café: | I use it | I stay on my own
+online | Do you read the terms before you agree? | a glance at least | never once
+online | Do you post pictures of yourself for everybody? | yes | no
+luck | A sure 50, or a coin toss for 120? | the sure 50 | the coin toss
+luck | You win ten on a scratch card. | I keep it | I buy two more
+luck | At cards, what do you go by? | what is gone | my feeling
+luck | The queue beside yours moves faster. | I stay | I change over
+luck | A share you own has lost a third. | I sell | I wait
+luck | You are losing a long board game. | I fight on | I want it over
+luck | Would you rather bet | on the favourite | on the outsider
+machines | Something new needs setting up. | I read how | I just begin
+machines | An update wants to restart the computer. | I let it | later, again
+machines | When was your last backup? | this month | what backup?
+machines | A program does not work. First you | search for the reason | press everything
+machines | How do you talk to your AI? | politely | in commands
+machines | Your AI makes a small mistake. | I tell it | I mend it myself
+machines | Your AI says something surely, and you doubt it. | I check | I go with it

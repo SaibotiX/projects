@@ -1,0 +1,234 @@
+{
+ "welcome": "A poor student in a hot summer has an idea that he cannot get rid of. The title tells you what is coming, and you are never in doubt about who. The question is what it does to him. It reads faster than its name, and most of it is people talking in small rooms.",
+ "carries": "Fever. You are so close to him that you want to know what he will do next, even when he does not know it himself.",
+ "stretches": [
+  {
+   "id": "the-man-in-the-tavern",
+   "ground": "valley",
+   "name": "The man in the tavern",
+   "advice": "on",
+   "from": {
+    "no": 1,
+    "words": "Honoured sir he began almost with solemnity"
+   },
+   "to": {
+    "no": 1,
+    "words": "she will understand Lord Thy kingdom come"
+   },
+   "text": "The student sits down in a tavern, and a drunken clerk begins to speak and does not stop for some fifteen pages. You came for the student, and now you hear about a stranger’s wife, daughter and debts. Hold on to your chair. He is not a stranger for long.",
+   "miss": "A family that the whole book will need. Here you are introduced to them, at length.",
+   "detour": {
+    "title": "Four names for your pocket",
+    "text": "If it is too much, read the beginning and then the speech “Why am I to be pitied, you say?” near the end. You need: Marmeladov, the clerk who drinks; his proud, sick wife Katerina Ivanovna with three small children; his daughter Sonia, who earns money for them in the one way open to her. The path goes on when the two men get up and he is taken home."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "Why am I to be pitied you say",
+     "note": "A man in a tavern preaches about the last day, and for a moment nobody laughs."
+    }
+   ]
+  },
+  {
+   "id": "mothers-letter",
+   "ground": "thicket",
+   "name": "The mother’s letter",
+   "advice": "on",
+   "from": {
+    "no": 2,
+    "words": "My dear Rodya wrote his mother"
+   },
+   "to": {
+    "no": 2,
+    "words": "PULCHERIA RASKOLNIKOV"
+   },
+   "text": "A letter, printed in full, with hardly a paragraph in it. A mother explains everything, forgives everybody, and mentions people you have never seen. It is written so that you grow uneasy between the lines. That is hard work when you are tired, and it is hard work for her son too.",
+   "miss": "How much a loving person can say without noticing it. Her son understands every word.",
+   "detour": {
+    "title": "Who is who in the letter",
+    "text": "Read the first page and the last, and keep these names. Dounia is his sister. She was a governess with the Svidrigaïlovs, where the husband pursued her; his wife Marfa Petrovna first blamed her and then made it good. Pyotr Petrovitch Luzhin, a careful man of business, now wants to marry Dounia. Mother and sister are coming to Petersburg. The path goes on where he puts the letter down."
+   },
+   "stones": []
+  },
+  {
+   "id": "talk-over-the-sofa",
+   "ground": "mud",
+   "name": "Talk over the sofa",
+   "advice": "on",
+   "from": {
+    "no": 10
+   },
+   "to": {
+    "no": 11
+   },
+   "text": "The student lies with his face to the wall, and over his head friends and visitors discuss doors, ear-rings, a house-painter, and in the end progress. You know more than all of them, and still you must listen. The slowness is a trap, laid for him and not for you.",
+   "miss": "His friend Razumihin, loud and warm-hearted, playing detective with all his might.",
+   "detour": {
+    "title": "Part Two, Chapters 4 and 5",
+    "text": "Read the first pages of Chapter 5, where a gentleman in lavender gloves comes in and nobody offers him respect. You need to know: the police hold a house-painter who found some ear-rings; Razumihin believes that he is innocent; and Luzhin, from the mother’s letter, has made a bad impression. The path goes on in Chapter 6, and then it runs."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "he picked out one clumsy white flower",
+     "note": "A flower on the wallpaper, looked at very hard."
+    }
+   ]
+  },
+  {
+   "id": "the-article",
+   "ground": "fog",
+   "name": "The article",
+   "advice": "on",
+   "from": {
+    "no": 18,
+    "words": "It began with the socialist doctrine"
+   },
+   "to": {
+    "no": 18,
+    "words": "But there certainly is and must be a definite law"
+   },
+   "text": "A visit to the examiner turns into a seminar. First they dispute whether society is to blame for crime, then Raskolnikov must explain an article he once wrote about ordinary and extraordinary people. The sentences get long and the names get ancient. It is a debate, and it is also a hunt.",
+   "miss": "The idea on which the whole book stands. In four pages you hear it from the man himself.",
+   "detour": {
+    "title": "In the middle of Part Three, Chapter 5",
+    "text": "Leave out the dispute about socialists and phalansteries. Begin where Raskolnikov says “That wasn’t quite my contention” and read his answer slowly, once. You need to know: he divides people into those who must obey and a very few who may step over the law. Then watch the examiner’s friendly little questions. The path goes on in the same room."
+   },
+   "stones": [
+    {
+     "no": 18,
+     "words": "That wasn’t quite my contention",
+     "note": "The idea, in his own words and very calm."
+    },
+    {
+     "no": 18,
+     "words": "couldn’t they adopt a special uniform",
+     "note": "The examiner would like the extraordinary people to wear a uniform."
+    }
+   ]
+  },
+  {
+   "id": "lodger-and-dinner",
+   "ground": "mud",
+   "name": "A lodger and a long dinner",
+   "advice": "on",
+   "from": {
+    "no": 26,
+    "words": "Though Lebeziatnikov was so good natured"
+   },
+   "to": {
+    "no": 27
+   },
+   "text": "At a moment when you want to get on, a silly young man explains the marriage of the future, and then a dinner begins at which everybody is offended by everybody. Both are meant to be funny. They are also long, and the laughing hurts a little.",
+   "miss": "The author’s joke about people with ideas from third hand, and a proud woman defending her table with nothing in her hands.",
+   "detour": {
+    "title": "Part Five, Chapters 1 and 2",
+    "text": "Do not leave everything out. Read the middle of Chapter 1, from where Sonia is called into the room to where she goes out again, and look closely. Of Chapter 2 the first page and the last are enough. You need to know: Luzhin gave Sonia a ten-rouble note while the young man stood at the window. The path goes on in Chapter 3, and you will be glad of that scene."
+   },
+   "stones": [
+    {
+     "no": 26,
+     "words": "Five minutes later Lebeziatnikov came in with Sonia",
+     "note": "Sonia is called in. Watch the hands, and who is standing at the window."
+    },
+    {
+     "no": 27,
+     "words": "her Vater aus Berlin was a very very important man",
+     "note": "Two ladies compare their fathers."
+    }
+   ]
+  },
+  {
+   "id": "a-man-without-shame",
+   "ground": "valley",
+   "name": "A man without shame",
+   "advice": "around",
+   "from": {
+    "no": 33
+   },
+   "to": {
+    "no": 34
+   },
+   "text": "Another tavern, another man who talks. This one is sober enough to know what he is doing. He tells of his marriage, his pleasures and a very young betrothed, and enjoys your disgust. The story waits outside the door. If you find him repulsive, you have understood him.",
+   "miss": "The strangest figure in the book in his own words, with a sad sort of wit. What he does later is easier to follow.",
+   "detour": {
+    "title": "Part Six, Chapters 3 and 4",
+    "text": "Read Chapter 3, and of Chapter 4 only the last page. You need to know: Svidrigaïlov talks about everything except his plans, and Raskolnikov is sure that he has not given up Dounia. So he follows him out into the street. The path goes on right there, in Chapter 5, and it is one of the tightest chapters of the book."
+   },
+   "stones": [
+    {
+     "no": 33,
+     "words": "This is a town of crazy people",
+     "note": "Petersburg as a town of people who talk to themselves in the street."
+    }
+   ]
+  },
+  {
+   "id": "after-the-ending",
+   "ground": "heath",
+   "name": "After the ending",
+   "advice": "stop",
+   "from": {
+    "no": 39
+   },
+   "to": {
+    "no": 40
+   },
+   "text": "The story closes with the last line of Part Six. The epilogue comes from far away: a wide river, a report on what became of everyone, a calm voice after all that fever. Some readers need it, others feel it was added. You may stop before it with a good conscience, or walk on; it is short.",
+   "miss": "An answer to the question that the book has left open, and a dream about a sickness that sounds as if written today.",
+   "detour": {
+    "title": "Close the book after Part Six, Chapter 8",
+    "text": "If you want only a piece of it, take the second half of Chapter 2, from the dream in the hospital to the last line. Chapter 1 is mostly a report on what became of everyone."
+   },
+   "stones": [
+    {
+     "no": 40,
+     "words": "He dreamt that the whole world was condemned",
+     "note": "A fever dream: everybody is infected with being right."
+    },
+    {
+     "no": 40,
+     "words": "From the high bank a broad landscape opened",
+     "note": "Early morning on a river bank, and a view over the steppe."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Behind the door",
+   "at": {
+    "no": 6
+   },
+   "text": "Part One, Chapter 7. You know that it is coming, and you will still hold your breath. Do not begin it late at night."
+  },
+  {
+   "name": "Tea and newspapers",
+   "at": {
+    "no": 12
+   },
+   "text": "Part Two, Chapter 6. A man in a restaurant cannot stop himself from playing with fire. You will want to pull his sleeve."
+  },
+  {
+   "name": "Reading by candlelight",
+   "at": {
+    "no": 23
+   },
+   "text": "Part Four, Chapter 4. A poor, crooked room, two people, one old book. Here the story finds its heart."
+  },
+  {
+   "name": "The friendly examiner",
+   "at": {
+    "no": 24
+   },
+   "text": "Part Four, Chapter 5. Porfiry talks, laughs, runs about the room and asks nothing. It is the most dangerous conversation in the book."
+  },
+  {
+   "name": "What cannot be said",
+   "at": {
+    "no": 29
+   },
+   "text": "Part Five, Chapter 4. Somebody has come to say something and cannot begin. The quietest chapter, and the hardest to put down."
+  }
+ ]
+}

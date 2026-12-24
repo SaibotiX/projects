@@ -1,0 +1,231 @@
+{
+ "welcome": "A dreadful father, three grown sons who hardly know each other, and a small Russian town that watches. There is a court case in it, but above all people who talk for their lives. They get excited quickly; you may take your time.",
+ "carries": "Scenes. Whenever several people are in one room, something embarrassing or splendid is about to happen, often both.",
+ "stretches": [
+  {
+   "id": "family-history",
+   "ground": "mud",
+   "name": "The family history",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 4
+   },
+   "text": "The whole first book is a report: who married whom, who forgot which child where, who inherited what, and what an elder in a monastery is. Its very first sentence gives something away. The narrator himself calls it an introduction, and it is a long one.",
+   "miss": "Two portraits, of the father and of the youngest son, which make what follows clearer.",
+   "detour": {
+    "title": "Begin at Book II, Chapter 1",
+    "text": "Know this: Fyodor Karamazov, rich and shameless, has three sons and brought up none of them. Dmitri, called Mitya, by his first wife, is a former officer and quarrels with him about money. Ivan, the scholar, and Alyosha, twenty, are by his second. Alyosha lives in the monastery with the elder Zossima, where they are all to meet."
+   },
+   "stones": [
+    {
+     "no": 3,
+     "note": "Book I, Chapter 4: Alyosha, whom everybody likes, and why that is no weakness."
+    }
+   ]
+  },
+  {
+   "id": "church-and-state",
+   "ground": "fog",
+   "name": "Church, state and courts",
+   "advice": "around",
+   "from": {
+    "no": 9
+   },
+   "to": {
+    "no": 9
+   },
+   "text": "The family is waiting in the elder’s cell for the son who is late. To pass the time, the monks and Ivan discuss an article about church courts. One wants the Church to become the State, another the State to become the Church, and they are very polite about it.",
+   "miss": "A first look at how Ivan thinks: one can never quite tell whether he means it.",
+   "detour": {
+    "title": "Book II, Chapter 5",
+    "text": "Read the first page and the last two. All you need: Ivan has written an article that believers and unbelievers both take for their own, and nobody knows what he believes himself. In Chapter 6 the late guest walks in and the peace is over; watch there for what Ivan is said to think about immortality. It comes back again and again."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-grand-inquisitor",
+   "ground": "fog",
+   "name": "The Grand Inquisitor",
+   "advice": "on",
+   "from": {
+    "no": 35
+   },
+   "to": {
+    "no": 35,
+    "words": "The kiss glows in his heart, but the old man adheres to his idea"
+   },
+   "text": "In a tavern, over tea, Ivan tells his brother a poem he has made up: an old cardinal in Seville speaks to a prisoner who does not answer. It is almost one long speech about freedom, bread and miracles. Many people love it more than all the rest, and many have got lost in it.",
+   "miss": "The most famous pages of the book, and one of the strongest cases ever made against its author’s own faith.",
+   "detour": {
+    "title": "Book V, Chapter 5",
+    "text": "It is a story, so read it as one: skip the literary preface and begin where he comes softly and unobserved. When the old man’s speech gets too thick, hold on to one question, whether people want to be free or to be fed, and go to the end, which is short and still. You can come back; the story does not depend on it."
+   },
+   "stones": [
+    {
+     "no": 35,
+     "words": "He came softly, unobserved",
+     "note": "Seville, a hot day, a crowd. From here it is a story."
+    },
+    {
+     "no": 35,
+     "words": "When the Inquisitor ceased speaking he waited some time",
+     "note": "How it ends: one page, almost without words."
+    }
+   ]
+  },
+  {
+   "id": "the-elders-teachings",
+   "ground": "valley",
+   "name": "The elder’s life and teachings",
+   "advice": "around",
+   "from": {
+    "no": 38,
+    "words": "Notes of the Life of the deceased Priest and Monk"
+   },
+   "to": {
+    "no": 40,
+    "words": "But they will not attain to death"
+   },
+   "text": "The story is at its most tense, and you are handed a saint’s life, written down by Alyosha: a childhood, a duel, a strange visitor, and then sermons about monks, servants, prayer and hell. It is the author’s answer to Ivan. An answer is quieter than an attack.",
+   "miss": "“Every one is really responsible to all men for all men.” The book turns on this sentence.",
+   "detour": {
+    "title": "Take Book VI, Chapter 2",
+    "text": "Read Chapter 2, “The Duel”, which is a story, and a good one, with a second one inside it. In Chapter 1 read the pages about the brother, if you like. Of Chapter 3 take one page about loving animals and children, or leave it. You need no facts from here. Book VII begins in the monastery, and Alyosha is having a hard day."
+   },
+   "stones": [
+    {
+     "no": 38,
+     "words": "It was the beginning of Lent, and Markel would not fast",
+     "note": "The elder’s brother, seventeen and cross, begins to be glad about everything."
+    },
+    {
+     "no": 39,
+     "note": "A young officer on the morning of his duel."
+    },
+    {
+     "no": 39,
+     "words": "He had long been an official in the town",
+     "note": "A respected man comes to see him every evening and wants to say something."
+    },
+    {
+     "no": 40,
+     "words": "Brothers, have no fear of men’s sin",
+     "note": "One page: love the animals, love the plants, love the children."
+    }
+   ]
+  },
+  {
+   "id": "whispering-monks",
+   "ground": "mud",
+   "name": "Whispering in the monastery",
+   "advice": "on",
+   "from": {
+    "no": 41
+   },
+   "to": {
+    "no": 41
+   },
+   "text": "A long chapter in which a monastery gossips. Something quite natural has happened that pious people did not expect, and they are ashamed, and pleased, and they quote old cases to each other. It is meant to be petty, and it lasts as long as such a day lasts.",
+   "miss": "Why Alyosha, of all people, is close to giving up. Without it the next chapters hang in the air.",
+   "detour": {
+    "title": "Book VII, Chapter 1",
+    "text": "Read until you know what has happened; it is said plainly in the first third. Then let the monks talk and come back for the last page, where Alyosha walks to the gate. After two more chapters you are at “An Onion”, and there you will be glad you came along."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-boys",
+   "ground": "valley",
+   "name": "The boys",
+   "advice": "on",
+   "from": {
+    "no": 62
+   },
+   "to": {
+    "no": 65
+   },
+   "text": "It was getting exciting, and now you are to be interested in a clever schoolboy, his dog, his mother, his Latin and his opinions. The brothers are away for a whole book. Whoever reads for the crime feels cheated here.",
+   "miss": "The youngest people in the book, who get its last word. Do not go around them altogether.",
+   "detour": {
+    "title": "Book X: come in at Chapter 4",
+    "text": "Chapters 1 to 3 can be skimmed. Know this: Kolya Krassotkin is brave, vain and very clever. Ilusha, the boy who once threw stones and bit a finger, is ill, and Alyosha has been bringing his schoolfellows to his bedside. In Chapter 4 Kolya meets Alyosha, and in Chapter 5 he goes in. Do not skip that one."
+   },
+   "stones": [
+    {
+     "no": 62,
+     "words": "And so it was resolved to go in the evening",
+     "note": "Kolya and the railway line: what one does at that age to be taken seriously."
+    }
+   ]
+  },
+  {
+   "id": "the-speeches",
+   "ground": "fog",
+   "name": "Two speeches in court",
+   "advice": "around",
+   "from": {
+    "no": 84
+   },
+   "to": {
+    "no": 91
+   },
+   "text": "Two lawyers speak, one after the other, for eight chapters. You know the facts already, better than they do, and must hear them again twice, once arranged to look black and once white. Both are vain, both are clever, and both quote Gospel and novels.",
+   "miss": "It is a satire: two good novels are made from the same facts, and the public enjoys both.",
+   "detour": {
+    "title": "Go to Book XII, Chapter 14",
+    "text": "Read Chapter 6 until you have the prosecutor’s tone, and then Chapter 10, where the famous man from Petersburg shows that the same argument cuts both ways. The rest you can believe unread. If you want one more, take Chapter 13, on what a father is. The story goes on in Chapter 14."
+   },
+   "stones": [
+    {
+     "no": 88,
+     "note": "Book XII, Chapter 10: psychology as a stick with two ends."
+    },
+    {
+     "no": 91,
+     "words": "I asked just now what does ‘father’ mean",
+     "note": "What makes a father. The hall applauds, and one is not sure that it should."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The old buffoon",
+   "at": {
+    "no": 6
+   },
+   "text": "Book II, Chapter 2. The father behaves so badly in the holy man’s room that you want to sink through the floor. From here the book moves."
+  },
+  {
+   "name": "The brothers make friends",
+   "at": {
+    "no": 33
+   },
+   "text": "Book V, Chapter 3. Two brothers in a tavern, fish soup, cherry jam, and the little sticky leaves of spring. Perhaps their happiest hour."
+  },
+  {
+   "name": "An onion",
+   "at": {
+    "no": 43
+   },
+   "text": "Book VII, Chapter 3. Two people intend to harm somebody, and it turns out otherwise. There is a fairy tale in it, about an onion."
+  },
+  {
+   "name": "The gentleman on the sofa",
+   "at": {
+    "no": 77
+   },
+   "text": "Book XI, Chapter 9. Ivan has a visitor in checked trousers, who is polite, a little shabby and will not leave. Funny, and not at all harmless."
+  },
+  {
+   "name": "The boys at the stone",
+   "at": {
+    "no": 95
+   },
+   "text": "Epilogue, Chapter 3. The last pages. Somebody makes a speech to a few schoolboys, and then there are pancakes."
+  }
+ ]
+}

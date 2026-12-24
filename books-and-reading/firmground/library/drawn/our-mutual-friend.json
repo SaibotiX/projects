@@ -1,0 +1,225 @@
+{
+ "welcome": "London lives on its river and on its rubbish: some people pull things out of the Thames, others grow rich on heaps of dust. A fortune changes hands, and it is shown what this does to people. The good parts are dark and fast; between them sits a dinner party.",
+ "carries": "The river at night, and a doll’s dressmaker with a sharp tongue.",
+ "stretches": [
+  {
+   "id": "first-dinner",
+   "ground": "thicket",
+   "name": "Dinner with new people",
+   "advice": "on",
+   "from": {
+    "no": 1
+   },
+   "to": {
+    "no": 1
+   },
+   "text": "You were on the dark river, and one page later you sit at a table with a dozen guests who are described like furniture. They have silly names and nothing to say. That is the joke, and one does not notice it at once. In the middle somebody tells the story on which the whole book rests.",
+   "miss": "The reason for everything: an old man, his dust heaps, his will and his son.",
+   "detour": {
+    "title": "Book the First, Chapter 2",
+    "text": "Read the first page and then start where Mortimer Lightwood gives in and tells of the man from Somewhere. To the end from there. Of the guests keep Mortimer, his silent friend Eugene, and little Mr Twemlow, who never knows whose friend he is. The others are varnish."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "I find it immensely embarrassing to have the eyes of Europe upon me",
+     "note": "Here the story begins, told by a man who does not want to tell it."
+    }
+   ]
+  },
+  {
+   "id": "podsnappery",
+   "ground": "mud",
+   "name": "Podsnappery",
+   "advice": "around",
+   "from": {
+    "no": 9
+   },
+   "to": {
+    "no": 10
+   },
+   "text": "Two chapters of society: a wedding breakfast at the Veneerings’, then a birthday party at Mr Podsnap’s. He puts things he does not like behind him with a wave of the arm. It is sharp and it is long, and the people you care for are all somewhere else.",
+   "miss": "Mr Podsnap explains English to a foreigner. If you know somebody like him, it is worth it.",
+   "detour": {
+    "title": "Book the First, Chapters 10 and 11",
+    "text": "In 10 go to the sands at Shanklin, where two people walk and talk plainly. In 11 read the first three pages and the talk with the foreign gentleman. Afterwards you should know Mr and Mrs Lammle, who live by their wits, and Georgiana Podsnap, a shy girl in whom they take an interest. In Chapter 12 you are back among the river people."
+   },
+   "stones": [
+    {
+     "no": 9,
+     "words": "on the sands at Shanklin",
+     "note": "Two people on a beach, not arm in arm."
+    },
+    {
+     "no": 10,
+     "words": "as if he were administering something in the nature of a powder",
+     "note": "“How Do You Like London?”"
+    }
+   ]
+  },
+  {
+   "id": "begging-letters",
+   "ground": "marsh",
+   "name": "Begging letters and a school",
+   "advice": "around",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 17,
+    "words": "been received from the jumble into a better school"
+   },
+   "text": "Everybody writes to a rich man, and the letters are sorted by kind. Then the second Book opens with a school for the poor, in very long and very angry sentences. No scene, hardly a voice. It is over sooner than it looks.",
+   "miss": "An exact list of begging letters. Only the postage has changed.",
+   "detour": {
+    "title": "From the swamp to the schoolmaster",
+    "text": "Read the last paragraph of Book the First, about the man with the wooden leg. In Book the Second, Chapter 1, start with the question “So you want to go and see your sister, Hexam?” To know: the Boffins now live in a grand house, Bella Wilfer lives with them, and young Charley Hexam goes to a better school."
+   },
+   "stones": []
+  },
+  {
+   "id": "veneering-for-parliament",
+   "ground": "mud",
+   "name": "Veneering for Parliament",
+   "advice": "around",
+   "from": {
+    "no": 19
+   },
+   "to": {
+    "no": 19
+   },
+   "text": "Mr Veneering buys a seat in Parliament, and for a day his friends drive about in cabs so that it looks like work. One joke, told very well and for fifteen pages. Nothing of it touches the river.",
+   "miss": "How an election looks when it has been paid for beforehand.",
+   "detour": {
+    "title": "Leave out Book the Second, Chapter 3",
+    "text": "All you need: Veneering is now a Member of Parliament. The author will call him M.P. from now on and enjoy it each time. Go on at Chapter 4, with the Lammles and Miss Podsnap."
+   },
+   "stones": []
+  },
+  {
+   "id": "anniversary",
+   "ground": "mud",
+   "name": "An anniversary breakfast",
+   "advice": "on",
+   "from": {
+    "no": 32
+   },
+   "to": {
+    "no": 32
+   },
+   "text": "The same people at the same kind of table, a year later, and you have just come from one of the strongest chapters of the book. The fall is steep. But under the talk something is going on this time: a lady wants to say something and is being watched.",
+   "miss": "The first moment in which one of these varnished people looks human.",
+   "detour": {
+    "title": "Book the Second, Chapter 16, the second half",
+    "text": "Skip the breakfast if you are impatient. Begin when the ladies have gone upstairs and Mrs Lammle shows Mr Twemlow a book of portraits. Six pages, and they count."
+   },
+   "stones": [
+    {
+     "no": 32,
+     "words": "invites Mr Twemlow’s attention to a book of portraits",
+     "note": "A conversation about portraits that is not about portraits."
+    }
+   ]
+  },
+  {
+   "id": "social-chorus",
+   "ground": "mud",
+   "name": "A social chorus",
+   "advice": "around",
+   "from": {
+    "no": 49
+   },
+   "to": {
+    "no": 49
+   },
+   "text": "Society gives a dinner in order to be amazed at somebody else’s misfortune. You have sat at this table before, and the third Book, which has been good for a long while, ends with it. The camels on the table are the same.",
+   "miss": "Mrs Lammle’s call on Mr Twemlow, honest and bitter.",
+   "detour": {
+    "title": "Book the Third, Chapter 17",
+    "text": "Read the visit of the lady to Mr Twemlow in the first half, and then the last page, where Eugene is called out from dinner to a cab and is handed an address. That is the thread to hold; the fourth Book takes it up."
+   },
+   "stones": [
+    {
+     "no": 49,
+     "words": "a servant enters with the announcement that a lady wishes to speak with him",
+     "note": "A lady without a card calls on a poor gentleman."
+    }
+   ]
+  },
+  {
+   "id": "putting-in-order",
+   "ground": "mud",
+   "name": "Putting things in order",
+   "advice": "on",
+   "from": {
+    "no": 65
+   },
+   "to": {
+    "no": 66
+   },
+   "text": "The story has ended, and now everybody is visited once more and put on the right shelf, as Dickens’ readers expected. After that, a last dinner at the Veneerings’. One would like to go home, and is asked to stay for coffee.",
+   "miss": "Little Mr Twemlow, who says one brave thing in eight hundred pages, and says it here.",
+   "detour": {
+    "title": "The last page is worth staying for",
+    "text": "Skim Chapter 16; the meeting of the dolls’ dressmaker with Sloppy in its middle is lovely. In Chapter 17, “The Voice of Society”, go to the end, where Mr Twemlow is asked for his opinion."
+   },
+   "stones": [
+    {
+     "no": 65,
+     "words": "this tickled Mr Sloppy as an extraordinarily good joke",
+     "note": "Two young people laugh until they are tired."
+    },
+    {
+     "no": 66,
+     "words": "I use it in the sense in which the degree may be attained by any man",
+     "note": "Mr Twemlow explains what a gentleman is."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The boat",
+   "at": {
+    "no": 0
+   },
+   "text": "Book the First, Chapter 1. Evening on the Thames, a man, a girl at the oars, and something in tow. Six pages."
+  },
+  {
+   "name": "The night on the river",
+   "at": {
+    "no": 12
+   },
+   "text": "Book the First, Chapters 13 and 14. Gentlemen play at being detectives, wait by a warm fire, and then have to go out into the cold."
+  },
+  {
+   "name": "The person of the house",
+   "at": {
+    "no": 17,
+    "words": "But I’m the person of the house"
+   },
+   "text": "Book the Second, Chapter 1. The dolls’ dressmaker opens her door. She is small and sharp, and you will be glad each time she comes back."
+  },
+  {
+   "name": "A hand on the stone",
+   "at": {
+    "no": 31
+   },
+   "text": "Book the Second, Chapter 15. A schoolmaster has prepared what he wants to say, and then he says it."
+  },
+  {
+   "name": "The spark",
+   "at": {
+    "no": 35
+   },
+   "text": "Book the Third, Chapter 3. A room full of people try to bring back a man whom none of them likes. A few pages, and you will not forget them."
+  },
+  {
+   "name": "An old woman on the road",
+   "at": {
+    "no": 40
+   },
+   "text": "Book the Third, Chapter 8. Betty Higden walks up the Thames and wants only one thing: to owe nobody anything."
+  }
+ ]
+}

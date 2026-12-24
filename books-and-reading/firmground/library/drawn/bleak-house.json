@@ -1,0 +1,192 @@
+{
+ "welcome": "A lawsuit has lasted so long that nobody understands it any more, and half of London hangs on it somehow. Two voices take turns: one sees everything and is angry, the other is a young woman called Esther who says “I”. And there is a detective.",
+ "carries": "Everybody is connected with everybody. Whoever looks like a joke in Chapter 5 is needed later.",
+ "stretches": [
+  {
+   "id": "fog-and-fashion",
+   "ground": "heath",
+   "name": "Fog and fashion",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 1
+   },
+   "text": "Mud, smoke and fog, then a court of law in the fog, then rain on a great house. There is hardly a person to hold on to, and many sentences have no verb. Read it like weather, not like information. Many people think the whole book is like this. It is not.",
+   "miss": "The fog itself. People who have forgotten everything else in this book remember it.",
+   "detour": {
+    "title": "Begin with Chapter 3 if you like",
+    "text": "Esther begins to tell in Chapter 3, and she is easy to follow. Take with you: there is a lawsuit called Jarndyce and Jarndyce that never ends. And at the end of Chapter 2 bored Lady Dedlock sees a handwriting and faints. The family lawyer, Mr Tulkinghorn, has noticed. Read that last page in any case."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "My Lady, changing her position, sees the papers on the table",
+     "note": "The last page: a lady looks at a piece of paper."
+    }
+   ]
+  },
+  {
+   "id": "from-door-to-door",
+   "ground": "thicket",
+   "name": "From door to door",
+   "advice": "on",
+   "from": {
+    "no": 3
+   },
+   "to": {
+    "no": 5
+   },
+   "text": "Behind every door stands somebody strange: a lady who cares only for Africa, a man who buys everything and sells nothing, an old woman with caged birds, a gentleman who calls himself a child. You lose count, and so does Esther. You do not have to sort them; the book brings them back when it needs them.",
+   "miss": "Nearly everybody. These are the people of the book, and most of them are funny.",
+   "detour": {
+    "title": "Chapters 4 to 6, with a list",
+    "text": "If you want to be quicker, read 5 and skim the others. The list: Ada and Richard, two young people in the lawsuit. Mr Jarndyce, their kind guardian, who blames the east wind. Mrs Jellyby and her daughter Caddy. Krook, who keeps the rag shop and has a cat. His lodger, the little old lady with the birds. Mr Skimpole, who lets others pay."
+   },
+   "stones": [
+    {
+     "no": 4,
+     "note": "The rag and bottle shop, and the room with the birds above it."
+    },
+    {
+     "no": 5,
+     "words": "The butterflies are free",
+     "note": "Somebody comes to arrest the gentleman who is only a child."
+    }
+   ]
+  },
+  {
+   "id": "fashionable-intelligence",
+   "ground": "mud",
+   "name": "The fashionable intelligence",
+   "advice": "around",
+   "from": {
+    "no": 11
+   },
+   "to": {
+    "no": 11,
+    "words": "Only one room is empty"
+   },
+   "text": "Back to the great house and its guests: what they wear, what they believe, and how Lord Boodle and Mr Buffy, with Coodle, Doodle and Foodle, divide the country among themselves. Dickens is angry here and hides it in a list of silly names. The names mean nobody; let them roll past.",
+   "miss": "Politics as a counting rhyme. It has not aged as much as one would like.",
+   "detour": {
+    "title": "Start at the empty room",
+    "text": "In Chapter 12 go to the sentence “Only one room is empty.” Somebody arrives, and the end of the chapter is a duel between two very polite people. From the pages before you need only Rosa, the pretty new maid, and Hortense, the French maid, who does not forgive her."
+   },
+   "stones": []
+  },
+  {
+   "id": "long-vacation",
+   "ground": "valley",
+   "name": "The long vacation",
+   "advice": "around",
+   "from": {
+    "no": 18
+   },
+   "to": {
+    "no": 20
+   },
+   "text": "The courts are closed, London is hot, and the book is on holiday too. Esther is away. You sit with a preacher who cannot stop, with clerks at lunch, and with a family of moneylenders who throw cushions. Three chapters, each good for a laugh, together very long.",
+   "miss": "The preacher Mr Chadband, and George the trooper, an upright man whom one is glad to know.",
+   "detour": {
+    "title": "Chapters 19 to 21",
+    "text": "Read the last two pages of 19 and the second half of 21, where the trooper visits the moneylender. Skip 20. To know: Jo the crossing sweeper has told of a veiled lady who gave him gold. The clerk Mr Guppy is curious and has put a friend into the empty room at Krook’s. George owes money to old Smallweed. Go on at 22."
+   },
+   "stones": [
+    {
+     "no": 18,
+     "words": "And there he sits, munching and gnawing",
+     "note": "The last lines: a boy eats his supper and looks up at a golden cross."
+    },
+    {
+     "no": 20,
+     "words": "glass of cold brandy-and-water for Mr. George",
+     "note": "Mr George comes to pay his interest, and sits down with his pipe."
+    }
+   ]
+  },
+  {
+   "id": "vholes-and-coodle",
+   "ground": "marsh",
+   "name": "The law and the elections",
+   "advice": "around",
+   "from": {
+    "no": 38
+   },
+   "to": {
+    "no": 39,
+    "words": "with news that Coodle man was floored"
+   },
+   "text": "A lawyer called Vholes is respectable for several pages. Then a shop is cleared out, then England has no government because Coodle and Doodle cannot agree. You are past the middle, you want to know how it goes on, and the author is settling accounts with Parliament.",
+   "miss": "The argument that a bad law must stay because Mr Vholes lives by it, and an evening light in the great house that is beautiful.",
+   "detour": {
+    "title": "Go to the end of Chapter 40",
+    "text": "To know: Richard now has a lawyer of his own, Mr Vholes, and trusts him instead of his guardian. In Chapter 40 begin where the servant brings the coffee and announces Mr Tulkinghorn. He tells the company a story in the dusk, and that you must not miss; 41 follows directly."
+   },
+   "stones": [
+    {
+     "no": 39,
+     "words": "Through some of the fiery windows beautiful from without",
+     "note": "The sun goes down in the long gallery, and the portraits seem to move."
+    }
+   ]
+  },
+  {
+   "id": "after-the-end",
+   "ground": "mud",
+   "name": "After the end",
+   "advice": "on",
+   "from": {
+    "no": 65
+   },
+   "to": {
+    "no": 66
+   },
+   "text": "The story is over, and now the author goes once more from house to house and says how everybody is. Two short chapters, one dark, one light. You may be tired of saying goodbye, and Esther is so modest here that one could shake her.",
+   "miss": "Chapter 66, a great house growing quiet. It answers the rain of the beginning.",
+   "detour": {
+    "title": "Read them on another evening",
+    "text": "Stop after Chapter 65 and close the book for a day. Then take the last two chapters like news of people you once knew. Hardly anything happens in them, and nothing is asked of you."
+   },
+   "stones": []
+  }
+ ],
+ "hills": [
+  {
+   "name": "Mr Bucket goes for a walk",
+   "at": {
+    "no": 21
+   },
+   "text": "Chapter 22. A friendly man with a fat forefinger, a lantern, and a part of London where one does not go alone. The detective has arrived."
+  },
+  {
+   "name": "The appointed time",
+   "at": {
+    "no": 31
+   },
+   "text": "Chapter 32. Two clerks wait for midnight, and there is a strange smell in the air. Do not read it while eating."
+  },
+  {
+   "name": "The seat in the wood",
+   "at": {
+    "no": 35
+   },
+   "text": "Chapter 36. Somebody comes toward Esther through the trees, faster than usual."
+  },
+  {
+   "name": "Jo’s Will",
+   "at": {
+    "no": 46
+   },
+   "text": "Chapter 47. A boy who has always been told to move on. Here Dickens speaks to you directly."
+  },
+  {
+   "name": "Snow",
+   "at": {
+    "no": 56
+   },
+   "text": "Chapter 57. A carriage, a detective on the box, a winter night. From here you will not put the book down."
+  }
+ ]
+}

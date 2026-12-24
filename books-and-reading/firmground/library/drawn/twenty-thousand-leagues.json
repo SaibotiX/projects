@@ -1,0 +1,247 @@
+{
+ "welcome": "In 1866 something large and fast frightens the ships of the world. A professor, his servant and a harpooner go out to look for it. Then they travel round the globe under water, with a host who never explains himself. In between, the professor counts fish. He is a professor.",
+ "carries": "The captain. Whenever he comes into the room you want to know what he will do, and you never quite find out why.",
+ "stretches": [
+  {
+   "id": "reports-of-a-monster",
+   "ground": "marsh",
+   "name": "Reports of a monster",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 1
+   },
+   "text": "The book begins like a file: names of ships, dates, positions, opinions of learned societies. Is it a reef, a whale, a machine? You know the answer from the cover, which does not make the file more exciting.",
+   "miss": "How newspapers and scholars behave when nobody knows anything. That has not aged at all.",
+   "detour": {
+    "title": "Part One, Chapter 3",
+    "text": "Read the last page of Chapter 2, with the letter, and begin properly at Chapter 3. You need: the narrator is Professor Aronnax from the museum in Paris; ships have been struck by something unknown; he believes in a giant narwhal; and an American frigate, the Abraham Lincoln, is about to leave New York to hunt it down."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "The Scotia had not struck, but she had been struck",
+     "note": "The one real scene: a liner in mid-ocean, lunch, a slight shock."
+    },
+    {
+     "no": 1,
+     "words": "Three hours before the Abraham Lincoln left",
+     "note": "A letter arrives, and somebody has three hours to change his life."
+    }
+   ]
+  },
+  {
+   "id": "the-engine-room",
+   "ground": "marsh",
+   "name": "How the ship works",
+   "advice": "around",
+   "from": {
+    "no": 10
+   },
+   "to": {
+    "no": 12,
+    "words": "appeared at the door of the saloon"
+   },
+   "text": "The captain explains his ship: instruments, batteries, tons, atmospheres, the price in pounds. The professor asks exactly the questions you would not have asked. After that comes the size of the ocean in cubic miles.",
+   "miss": "The joy of an inventor who can at last show somebody everything. He is proud of every bolt, and he has a right to be.",
+   "detour": {
+    "title": "The second half of Part One, Chapter 13",
+    "text": "All you need: the ship runs on electricity made from the sea itself, it can dive as deep as it likes, and it was built in secret on a desert island. The captain is immensely rich. Go on in Chapter 13, where Ned Land and Conseil come into the saloon; a moment later the lights go out, and then you see why the ship has windows."
+   },
+   "stones": [
+    {
+     "no": 11,
+     "words": "You are rich?",
+     "note": "The last lines of Chapter 12: a short question and a very large answer."
+    }
+   ]
+  },
+  {
+   "id": "across-the-pacific",
+   "ground": "marsh",
+   "name": "Across the Pacific",
+   "advice": "around",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 17
+   },
+   "text": "Islands go by with their degrees of longitude, corals are divided into five sections, and an old shipwreck is told with every captain who ever looked for it. The voyage is under way, but it is a voyage on a map.",
+   "miss": "The riddle of La Pérouse, who sailed away for a French king and did not come back.",
+   "detour": {
+    "title": "The end of Part One, Chapter 17",
+    "text": "Take two short pieces: the last page of Chapter 17, and the last page of Chapter 18, where the captain opens a tin box. The corals and the search expeditions you may believe. At Chapter 19 the ship comes into dangerous water, and for three chapters there is nothing to skip."
+   },
+   "stones": [
+    {
+     "no": 16,
+     "words": "During the daytime of the 11th of December",
+     "note": "Something dark hangs in the water before the window. One page, and it stays with you."
+    },
+    {
+     "no": 17,
+     "words": "The Nautilus sank several yards below the waves, and the panels were opened",
+     "note": "The captain knows how an old story ended, and shows it."
+    }
+   ]
+  },
+  {
+   "id": "the-indian-ocean",
+   "ground": "marsh",
+   "name": "The fish of the Indian Ocean",
+   "advice": "around",
+   "from": {
+    "no": 23
+   },
+   "to": {
+    "no": 23
+   },
+   "text": "Part Two begins with a few thoughts about the captain, and then the lists come: fish with spikes, fish with horns, fish by genus and sub-class, some of them out of the servant’s notebook. If the names mean nothing to you, you are in the company of nearly everyone.",
+   "miss": "The professor’s suspicion that the captain is not only hiding from the world. It stands on the first page.",
+   "detour": {
+    "title": "The first page of Part Two, Chapter 1",
+    "text": "Read that first page, then look for two small wonders near the end: a fleet of shells with sails, and a night on which the sea is white. The rest is catalogue. In Chapter 2 the captain makes a proposal, off the island of Ceylon, and the story goes on."
+   },
+   "stones": [
+    {
+     "no": 23,
+     "words": "It was a shoal of argonauts",
+     "note": "Hundreds of little living boats, which strike their sails all at once."
+    },
+    {
+     "no": 23,
+     "words": "was sailing in a sea of milk",
+     "note": "The sea turns white in the night, as far as one can see."
+    }
+   ]
+  },
+  {
+   "id": "the-red-sea",
+   "ground": "marsh",
+   "name": "A cigar on the Red Sea",
+   "advice": "around",
+   "from": {
+    "no": 26
+   },
+   "to": {
+    "no": 26
+   },
+   "text": "Coasts, towns and sponges, and then the captain and the professor sit on deck, smoke and talk: why the sea is called red, who dug which canal, what Strabo says. They enjoy it very much.",
+   "miss": "Captain Nemo in good humour. It does not happen often.",
+   "detour": {
+    "title": "The last page of Part Two, Chapter 4",
+    "text": "The question under all the learning is simple: the Red Sea is closed at the top, there is no canal yet, so where is he going? The answer comes on the last page of the chapter. Read that, and go on with Chapter 5, which has a hunt in it and then a very narrow passage."
+   },
+   "stones": [
+    {
+     "no": 26,
+     "words": "unless the Nautilus sails on dry land",
+     "note": "The professor makes a little joke, and the captain does not laugh."
+    }
+   ]
+  },
+  {
+   "id": "inside-the-volcano",
+   "ground": "heath",
+   "name": "Volcano and seaweed",
+   "advice": "on",
+   "from": {
+    "no": 32
+   },
+   "to": {
+    "no": 33
+   },
+   "text": "After a night you will not forget come two calm chapters: a walk round a lake inside a mountain, with every kind of rock and plant, and a sea full of weed. Then nineteen days pass in which, as the professor says himself, nothing happens.",
+   "miss": "A harbour that nobody on earth could find, and how the ship gets its coal.",
+   "detour": {
+    "title": "The end of Part Two, Chapter 11",
+    "text": "Read the first pages of Chapter 10, until you know where the ship has surfaced, and leave the geology. In Chapter 11 leave the weed and the currents and go to the dive on the last pages: the captain wants to touch the bottom of the ocean. Then the course is south, and it gets colder and better."
+   },
+   "stones": [
+    {
+     "no": 32,
+     "words": "Ah! sir, a hive! a hive!",
+     "note": "The harpooner finds honey inside a volcano."
+    },
+    {
+     "no": 33,
+     "words": "Captain Nemo intended seeking the bottom",
+     "note": "Down, four leagues, until the bolts tremble. And up again, faster than that."
+    }
+   ]
+  },
+  {
+   "id": "up-the-american-coast",
+   "ground": "marsh",
+   "name": "Up the coast of America",
+   "advice": "around",
+   "from": {
+    "no": 39,
+    "words": "I could not answer that question, and I feared"
+   },
+   "to": {
+    "no": 39
+   },
+   "text": "You have just been in great danger, you are still breathing hard, and now the professor unpacks his nets. Two full pages of fish follow, and he himself calls the catalogue “somewhat dry perhaps”.",
+   "miss": "Very little. The harpooner’s bad temper is growing, but you will notice that anyway.",
+   "detour": {
+    "title": "Part Two, Chapter 18",
+    "text": "Read the first page of Chapter 17 and then go to Chapter 18, “The Poulps”. What you need: the ship has left the ice and is sailing north along America, the captain has hardly been seen since, and Ned Land thinks of nothing but getting away."
+   },
+   "stones": [
+    {
+     "no": 39,
+     "words": "Notwithstanding this “et cetera”",
+     "note": "The patient servant picks up the wrong fish and for once forgets his manners."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Full steam",
+   "at": {
+    "no": 5
+   },
+   "text": "Part One, Chapter 6. A frigate chases something that is faster, and that seems to be playing."
+  },
+  {
+   "name": "A walk on the sea floor",
+   "at": {
+    "no": 14
+   },
+   "text": "Part One, Chapter 15. They put on helmets and go for a walk. The plants have hard names, but look at the light."
+  },
+  {
+   "name": "The pearl fishers",
+   "at": {
+    "no": 25
+   },
+   "text": "Part Two, Chapter 3. A dive off Ceylon, an enormous shell, and a moment in which the captain shows who he is."
+  },
+  {
+   "name": "A night walk",
+   "at": {
+    "no": 31
+   },
+   "text": "Part Two, Chapter 9. A fire in the distance, under the sea, and no explanation until the very end."
+  },
+  {
+   "name": "Want of air",
+   "at": {
+    "no": 38
+   },
+   "text": "Part Two, Chapter 16. You will catch yourself taking deep breaths."
+  },
+  {
+   "name": "The poulps",
+   "at": {
+    "no": 40
+   },
+   "text": "Part Two, Chapter 18. It begins as a friendly argument whether such animals exist."
+  }
+ ]
+}

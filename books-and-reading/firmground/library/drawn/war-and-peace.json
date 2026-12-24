@@ -1,0 +1,301 @@
+{
+ "welcome": "A few families, fifteen years, and a war that walks through their houses. Most chapters are short, and most of them are scenes: a dance, a quarrel, a hunt, a night by a fire. Between them the author stops and argues about history. Those pages you can see coming, and you may step around them.",
+ "carries": "The people. After about two hundred pages you know them like relatives, and you go on because you want to know how they are.",
+ "stretches": [
+  {
+   "id": "first-party",
+   "ground": "thicket",
+   "name": "The first evening party",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 4
+   },
+   "text": "You come in at the door and everybody is a prince. They talk about Bonaparte, about an abbé’s plan for peace and about the murder of a duke, and nobody tells you who matters. You are not slow. You have been sent to a party where you know no one, and so has one of the guests.",
+   "miss": "The first look at people you will know for a thousand pages, and a hostess who runs her drawing room like a spinning mill.",
+   "detour": {
+    "title": "A list for your pocket",
+    "text": "Keep Pierre, stout and in spectacles, who says the wrong things; his friend Prince Andrew, who is bored, and Andrew’s little wife Lise; Prince Vasíli, who wants something, with his beautiful daughter Hélène and foolish son Hippolyte; and a poor princess who begs for her son Borís. The vicomte, the abbé and the aunt you may forget. The path goes on in Chapter 6, when the guests go home."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "As a clever maître d’hôtel serves up",
+     "note": "The hostess serves her guests a vicomte, like a well-garnished joint of roast beef."
+    }
+   ]
+  },
+  {
+   "id": "the-lodge",
+   "ground": "fog",
+   "name": "The lodge",
+   "advice": "around",
+   "from": {
+    "no": 85
+   },
+   "to": {
+    "no": 87
+   },
+   "text": "At a post station an old man talks to Pierre about God and wisdom. Then come a blindfold, a skull, a slipper, seven virtues and long solemn speeches. The freemasons take their time, and the author lets them. If you do not know whether to be moved or to laugh: Pierre does not know either.",
+   "miss": "Pierre with one boot and one slipper, wishing with all his heart to be good. It is comic and touching at once.",
+   "detour": {
+    "title": "Book Five, Chapters 2 to 4",
+    "text": "Read Chapter 2 until the old man says that he is a freemason, then the end of Chapter 4. All you need: Pierre is unhappy, believes the old man, and is received into the brotherhood, with great hopes. The path goes on in Chapter 5, which is very short and where Pierre surprises himself."
+   },
+   "stones": [
+    {
+     "no": 86,
+     "words": "And now in token of candor",
+     "note": "He is asked for his chief passion and goes through his vices, unable to choose."
+    }
+   ]
+  },
+  {
+   "id": "offices-and-diaries",
+   "ground": "fog",
+   "name": "Offices and diaries",
+   "advice": "around",
+   "from": {
+    "no": 109
+   },
+   "to": {
+    "no": 115
+   },
+   "text": "Prince Andrew goes to Petersburg, where a famous minister is remaking the state on paper. Then Pierre quarrels with his freemasons and keeps a pious diary full of numbers and dreams. Two men think about how to live, in offices and in notebooks, and for seven chapters hardly anything happens.",
+   "miss": "How a clever man falls for another clever man, and how a good one scolds himself in writing.",
+   "detour": {
+    "title": "Book Six, Chapters 4 to 10",
+    "text": "Take Chapter 5, where the minister appears, and leave the rest. You need to know: Andrew admires the minister Speránski and works for him on new laws. Pierre is disappointed in the lodge, and he and his wife live under one roof again. The path goes on in Chapter 11 with the Rostóvs, and a few pages later everybody gets dressed for a ball."
+   },
+   "stones": [
+    {
+     "no": 112,
+     "words": "confidently steps onto the smooth surface of a bog",
+     "note": "Pierre’s feelings about the lodge: a man who steps on a bog and puts down the other foot to make sure."
+    },
+    {
+     "no": 114,
+     "note": "How one becomes a famous wit without saying anything clever."
+    }
+   ]
+  },
+  {
+   "id": "why-war",
+   "ground": "fog",
+   "name": "Why there was a war",
+   "advice": "around",
+   "from": {
+    "no": 167
+   },
+   "to": {
+    "no": 173
+   },
+   "text": "Book Nine opens the war of 1812, and it opens with an essay: did anybody cause it, or did it just have to happen? Then an envoy rides from one emperor to the other, and you wait with him in rooms. The people you care about are nowhere to be seen. They come back.",
+   "miss": "The author’s great question, put here for the first time at length. If it catches you, you will enjoy the later essays too.",
+   "detour": {
+    "title": "Book Nine, Chapters 1 to 7",
+    "text": "Read the first page and the page about the apple in Chapter 1, then go to Chapter 8 and Prince Andrew. You need to know: Napoleon has crossed the river into Russia, and a last letter changed nothing. This voice returns when Books Ten, Eleven, Thirteen and Fourteen open. The same rule holds: take a page, and when it tires you, go to the next chapter with a person in it."
+   },
+   "stones": [
+    {
+     "no": 168,
+     "words": "and galloped into the river",
+     "note": "The river Niemen: cavalry show their devotion to a man who is hardly looking."
+    },
+    {
+     "no": 172,
+     "note": "Napoleon talks, walks about and takes snuff, and the envoy never finishes a sentence."
+    }
+   ]
+  },
+  {
+   "id": "nine-parties",
+   "ground": "thicket",
+   "name": "The camp of nine parties",
+   "advice": "around",
+   "from": {
+    "no": 175
+   },
+   "to": {
+    "no": 177
+   },
+   "text": "A camp on the river Drissa, a dozen generals with foreign names, and nine parties with nine opinions, numbered and explained one by one. The confusion is the point: the author wants you to feel how nobody leads. You have understood that after two pages.",
+   "miss": "A very funny list for anybody who has ever worked in a large office, above all the eighth party.",
+   "detour": {
+    "title": "Book Nine, Chapters 9 to 11",
+    "text": "Read about the eighth party in Chapter 9: those who want nothing but their own advantage. Then the last page of Chapter 11, where Prince Andrew thinks his own thoughts during the meeting. You need to know only that he would rather serve with the soldiers than near the Emperor. The path goes on in Chapter 12, with Nicholas Rostóv and a thunderstorm."
+   },
+   "stones": [
+    {
+     "no": 175,
+     "words": "The eighth and largest group",
+     "note": "The eighth party, ninety-nine times as large as the others."
+    },
+    {
+     "no": 177,
+     "words": "Is a man a genius who can order bread",
+     "note": "What a good general needs, and what he had better not have."
+    }
+   ]
+  },
+  {
+   "id": "flank-march",
+   "ground": "marsh",
+   "name": "The flank march",
+   "advice": "around",
+   "from": {
+    "no": 279
+   },
+   "to": {
+    "no": 288
+   },
+   "text": "Who had the idea of marching from this road to that one? Nobody, says the author, and proves it. Then a small battle in which all columns get lost, and then the orders and proclamations Napoleon issued in Moscow. Ten chapters at the pace of an army with its baggage. Everybody walks slowly here.",
+   "miss": "A comic battle, and an emperor who governs a town that does not listen.",
+   "detour": {
+    "title": "Book Thirteen, Chapters 1 to 10",
+    "text": "Leave them all, except Chapter 4 if you want to laugh. You need to know: the Russian army has rested and grown stronger south of Moscow; after a badly led fight at Tarútino the French leave the city with everything they can carry. The path goes on in Chapter 11, where Pierre plays with a small blue-gray dog."
+   },
+   "stones": [
+    {
+     "no": 282,
+     "note": "An officer rides about all day with an urgent order and finds the generals dancing."
+    },
+    {
+     "no": 288,
+     "words": "Robbery and pillaging continue",
+     "note": "The army in Moscow, day by day, in its own reports."
+    }
+   ]
+  },
+  {
+   "id": "the-retreat-explained",
+   "ground": "fog",
+   "name": "The retreat, explained",
+   "advice": "around",
+   "from": {
+    "no": 313
+   },
+   "to": {
+    "no": 316
+   },
+   "text": "The French are walking home through the frost, and instead of walking with them you are told why the historians have understood nothing. Four short chapters of anger, well founded, and repeated. If you are tired here, it is because you have already been convinced.",
+   "miss": "One of his best angry pages, about what people will forgive as soon as it is called great.",
+   "detour": {
+    "title": "Book Fourteen, Chapters 16 to 19",
+    "text": "Read Chapter 18, which is two pages long, and leave the other three. You need to know: the French army is falling apart by itself, and old Kutúzov follows and sees no need to fight. The path goes on in Book Fifteen, Chapter 1, among people you know. In Chapters 4 and 5 there the same voice comes back to defend old Kutúzov."
+   },
+   "stones": [
+    {
+     "no": 315,
+     "words": "And there is no greatness where simplicity",
+     "note": "The sentence to keep: where there is no greatness."
+    }
+   ]
+  },
+  {
+   "id": "sea-of-history",
+   "ground": "fog",
+   "name": "The sea of history",
+   "advice": "around",
+   "from": {
+    "no": 337
+   },
+   "to": {
+    "no": 340
+   },
+   "text": "Seven years have passed, says the first line, and you want to know what has become of everybody. First you get four chapters on chance, genius, Napoleon and the Emperor Alexander. It is a long wait at a door, and it comes when you are most impatient.",
+   "miss": "A fat ram who takes himself for a genius, and a bee that everybody explains differently. Both are quickly read.",
+   "detour": {
+    "title": "First Epilogue, Chapters 1 to 4",
+    "text": "Go straight to Chapter 5. You need nothing from these four chapters. From there on you are among people again, and the story comes to its real end in Chapter 16."
+   },
+   "stones": [
+    {
+     "no": 338,
+     "words": "To a herd of rams",
+     "note": "The ram who was fed better than the others and drew the wrong conclusions."
+    },
+    {
+     "no": 340,
+     "words": "A bee settling on a flower has stung a child",
+     "note": "Five people explain what a bee is for."
+    }
+   ]
+  },
+  {
+   "id": "second-epilogue",
+   "ground": "fog",
+   "name": "What moves the nations",
+   "advice": "stop",
+   "from": {
+    "no": 353
+   },
+   "to": {
+    "no": 364
+   },
+   "text": "The story is over. What follows is a treatise in twelve chapters: what power is, what history can know, whether we are free. There is not one person in it whom you have met. You can close the book before this page and say with a good conscience that you have read War and Peace.",
+   "miss": "The argument behind all the essays, for once in order. Some people come back for it years later.",
+   "detour": {
+    "title": "Close the book after the First Epilogue",
+    "text": "The last scene is Chapter 16 of the First Epilogue. If you want a taste of the rest, read Chapter 3, which begins with a locomotive, and the first page of Chapter 8, about free will. If you like those two, the other ten are for you."
+   },
+   "stones": [
+    {
+     "no": 355,
+     "note": "A peasant, a devil and a locomotive: three wrong explanations."
+    },
+    {
+     "no": 360,
+     "words": "But I have lifted my hand and let it fall",
+     "note": "The shortest proof of freedom, with one hand."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Dancing at the Rostóvs’",
+   "at": {
+    "no": 19
+   },
+   "text": "Book One, Chapter 20. Songs, whispers in the passage, and an old count who dances better than anyone expects. If you got lost at the first party, this one lets you in."
+  },
+  {
+   "name": "The great ball",
+   "at": {
+    "no": 119
+   },
+   "text": "Book Six, Chapters 14 to 17. A girl goes to her first great ball. First there are the ribbons and pins, then the waiting."
+  },
+  {
+   "name": "The hunt",
+   "at": {
+    "no": 134
+   },
+   "text": "Book Seven, Chapters 3 to 7. Dogs, frost, a wolf, and in the evening a guitar in a small wooden house. Nothing here is needed for the story, and nobody would give it away."
+  },
+  {
+   "name": "Sleighs in the moonlight",
+   "at": {
+    "no": 141
+   },
+   "text": "Book Seven, Chapters 10 to 12. Christmas, disguises, and a race across the snow in which nobody knows any more where they are."
+  },
+  {
+   "name": "A white hat on the battlefield",
+   "at": {
+    "no": 219
+   },
+   "text": "Book Ten, Chapters 30 to 32. Pierre goes to look at a battle as one goes to look at a view. Everybody asks him what he is doing there."
+  },
+  {
+   "name": "The night in the forest",
+   "at": {
+    "no": 307
+   },
+   "text": "Book Fourteen, Chapter 10. A boy cannot sleep, a saber is being sharpened, and he begins to hear music."
+  }
+ ]
+}

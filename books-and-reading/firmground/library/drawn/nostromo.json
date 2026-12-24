@@ -1,0 +1,185 @@
+{
+ "welcome": "A silver mine, a harbour and a revolution in a South American country that exists on no map. For a long while the book tells you everything except what is happening now, in the wrong order, with twenty names. Then a boat puts out into a dark gulf, and it does not let you go so easily any more.",
+ "carries": "The feeling that everybody here is watched by the silver. And single pictures, sharp as a photograph, that stay when the politics are long forgotten.",
+ "stretches": [
+  {
+   "id": "the-empty-bay",
+   "ground": "heath",
+   "name": "The empty bay",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 1,
+    "words": "brought about by revolutions of the military type"
+   },
+   "text": "No people, only a coast: a cape, a gulf without wind, a wall of clouds, three small islands. Then a steamship company introduces itself. You are waiting for somebody to come in, and nobody does. The author is building the stage, and he takes his time.",
+   "miss": "The map in your head. The dark gulf and the three islands matter later, more than any of the ministers.",
+   "detour": {
+    "title": "Part First, Chapter 1",
+    "text": "Read the treasure hunters in the third paragraph and the last page with the three islands, the Isabels. Remember: a gulf that is pitch dark at night and has no wind, and one bigger island with a little water. Then go on in Chapter 2, where Captain Mitchell starts to talk about a riot."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "The impious adventurers gave no other sign",
+     "note": "A ghost story about people who looked for gold. It is a quarter of a page."
+    }
+   ]
+  },
+  {
+   "id": "fathers-and-governments",
+   "ground": "thicket",
+   "name": "Fathers and governments",
+   "advice": "around",
+   "from": {
+    "no": 4
+   },
+   "to": {
+    "no": 5,
+    "words": "found a pinnacle from which to soar up into the skies"
+   },
+   "text": "You have just been in the middle of a riot, and now it is a dinner on a ship a good while before it, and then the story of a mine, a father and an uncle, long before that. Presidents come and go in half sentences. You did not miss a page; it really jumps like that.",
+   "miss": "Why the silver mine lies on the Gould family like a curse. The author will come back to it often enough.",
+   "detour": {
+    "title": "Part First, Chapters 5 and 6",
+    "text": "Meet Mrs. Gould at the dinner in Chapter 5, then go to the place in Chapter 6 where two young people meet in Italy. Three names are enough: Guzman Bento, the tyrant of old times; Ribiera, the president of now, a decent man; General Montero, his minister, who sulks. The mine ruined Charles Gould’s father, and the son wants to make it work."
+   }
+  },
+  {
+   "id": "the-mine-at-work",
+   "ground": "marsh",
+   "name": "The mine at work",
+   "advice": "around",
+   "from": {
+    "no": 6
+   },
+   "to": {
+    "no": 7,
+    "words": "the distinguished foreign guests in his train"
+   },
+   "text": "How the mine is set going: journeys, bribes, villages, watchmen, the colours of the miners’ clothes. Years go by in a paragraph, and nobody has a scene for long. It is a report by somebody who has seen it all and leaves nothing out.",
+   "miss": "How a mine turns into a kind of state. And Don Pepe, a dry old soldier, whom you will be glad to meet again.",
+   "detour": {
+    "title": "Part First, Chapters 7 and 8",
+    "text": "Leave out Chapter 7, and in Chapter 8 read only the two stones. You need to know: the mine is rich now and pays everybody, Don Pepe rules on the mountain, and a robber called Hernandez lives in the plain. The path goes on late in Chapter 8, at the lunch on board the ship, which you know already from Chapter 5."
+   },
+   "stones": [
+    {
+     "no": 7,
+     "words": "The waterfall existed no longer",
+     "note": "What was there before the mine, and where one can still see it."
+    },
+    {
+     "no": 7,
+     "words": "The sleepy people in the little clusters of huts",
+     "note": "The silver is driven to the harbour at a gallop, early in the morning."
+    }
+   ]
+  },
+  {
+   "id": "speeches-and-parties",
+   "ground": "thicket",
+   "name": "Speeches and parties",
+   "advice": "around",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 10,
+    "words": "the death of the mother"
+   },
+   "text": "The second part opens with politics: who is for whom, who suffered under whom, which general marches where, what is in the newspaper. It is told in long backward glances, and the people you know stand at the edge. Everybody’s head swims here.",
+   "miss": "What old Don José has gone through, and why he goes on believing in this country all the same.",
+   "detour": {
+    "title": "Part Second, Chapters 1 to 3",
+    "text": "Go to Chapter 3 and meet Martin Decoud, who thinks that all this is a comic opera; he is the best company in the book. You need to know: General Montero has risen against the president, Sulaco sends its troops off by ship, and Don José’s daughter Antonia is the reason why Decoud has come home from Paris."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "The shirt collar, cut low in the neck",
+     "note": "Enter Martin Decoud, dressed as in Paris, with an opinion on everything."
+    }
+   ]
+  },
+  {
+   "id": "waiting-for-soldiers",
+   "ground": "mud",
+   "name": "The great man on the square",
+   "advice": "on",
+   "from": {
+    "no": 20
+   },
+   "to": {
+    "no": 21
+   },
+   "text": "The story is tense at last, and then the author stops for two chapters: first a would-be statesman enters the town and gives a speech that hardly anybody can hear, then two old men sit on the mountain and talk. It is slow, bitter and not badly placed. But you want to be somewhere else.",
+   "miss": "A very exact portrait of a man who has read too much about palaces and now has one without chairs.",
+   "detour": {
+    "title": "Part Third, Chapters 5 and 6",
+    "text": "Chapter 5 you may leave out: Pedrito Montero, the general’s brother, has taken the town and wants the mine. Chapter 6 is short and better: Don Pepe and the priest consider what to do with it if somebody comes. Then Chapter 7 leads you back to the people you worry about."
+   },
+   "stones": [
+    {
+     "no": 21,
+     "words": "Don Pepe sat down in the chair and lighted a cigar",
+     "note": "Two old friends with a cigar and a snuff-box discuss the end of the world, politely."
+    }
+   ]
+  },
+  {
+   "id": "the-captains-tour",
+   "ground": "mud",
+   "name": "The captain shows the town",
+   "advice": "on",
+   "from": {
+    "no": 25
+   },
+   "to": {
+    "no": 25,
+    "words": "announcing that the gig was ready, closed the cycle"
+   },
+   "text": "In the middle of the greatest suspense Captain Mitchell shows a visitor round the town, years later, and talks from morning till midnight. What you expected to see as great scenes he mentions in passing, between lunch and coffee. You have not skipped anything. The author does this to you on purpose.",
+   "miss": "A good, cruel joke: this is how it sounds when history is told by somebody who was there and understood nothing.",
+   "detour": {
+    "title": "Part Third, Chapter 10, first half",
+    "text": "If you want to keep the suspense, jump over the captain and start where his visitor goes on board and the story returns to Nostromo at sea. You need to know only that the captain speaks from a time years later and that the story then goes back. Come back for the tour when you have finished; then it is funny."
+   }
+  }
+ ],
+ "hills": [
+  {
+   "name": "The silver buttons",
+   "at": {
+    "no": 7,
+    "words": "Twenty blades flashed out together in the circle"
+   },
+   "text": "Part First, end of Chapter 8. A feast, a girl, a man on a grey horse and a knife. In two pages you know what Nostromo lives on: being looked at."
+  },
+  {
+   "name": "The dark gulf",
+   "at": {
+    "no": 14,
+    "words": "passed out between almost invisible headlands"
+   },
+   "text": "Part Second, end of Chapter 7, and all of Chapter 8. Two men in a boat, a night without a single light, and a load they must not lose. Here the book has you."
+  },
+  {
+   "name": "Asleep in the old fort",
+   "at": {
+    "no": 23
+   },
+   "text": "Part Third, Chapter 8. A man wakes up in the grass, with a vulture beside him, and has to think about who he is. The first page alone is worth the way."
+  },
+  {
+   "name": "Alone on the island",
+   "at": {
+    "no": 25,
+    "words": "the sea-birds of the gulf shun the Isabels"
+   },
+   "text": "Part Third, Chapter 10, second half. Somebody is alone with the silence for some days. There are few pages like these about it; do not read them on a bad day."
+  }
+ ]
+}

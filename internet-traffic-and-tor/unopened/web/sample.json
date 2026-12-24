@@ -1,0 +1,22 @@
+{
+ "id": "e93c0319f4995269cbfa1526891b5f4f118e39f66558a29d36086c9661220b80",
+ "waiting": false,
+ "bytes": 2166,
+ "fee": 2599200000,
+ "ring": [
+  16,
+  16
+ ],
+ "spends": [
+  "8de5c7ac13688f3f94dda13e53d48c9fba5ac1f8f85c7141945e9a467b112f11",
+  "2888d8449a868350322c42c379b119749c4f01ba69a63c8a9af7a71aaac96b60"
+ ],
+ "amounts": [
+  0,
+  0
+ ],
+ "to": [
+  "6b3e604701badeb2549abfee7073d6a55cb4fc9542a4e9c258ac3d7e6f6190bb",
+  "8d9f16ca9e20b87d2d10d49ef7a4d22fd2ae9e509f65b431d65d227bfaf97e50"
+ ]
+}

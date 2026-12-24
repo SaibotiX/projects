@@ -1,0 +1,179 @@
+{
+ "welcome": "A forest in the year 1757, a war between England and France, two sisters on their way to their father, and three men who can read the ground like a newspaper. It is an adventure story with chases and hiding places. Its sentences wear a heavy coat, and it opens with a history lesson.",
+ "carries": "The next danger. Whenever somebody whispers “Hugh!”, sit up. The talk between the dangers you may take lightly.",
+ "stretches": [
+  {
+   "id": "before-the-forest",
+   "ground": "marsh",
+   "name": "A lesson in history",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0,
+    "words": "the living mass which had slowly entered its bosom"
+   },
+   "text": "Lakes, forts, armies, generals and the mood in the colonies, in sentences that take a deep breath and do not let it go. Nobody whom you will follow has appeared yet. If you are lost here, you are where everybody is.",
+   "miss": "The size of the forest, and why people in it were afraid.",
+   "detour": {
+    "title": "Chapter 1, from the horses on",
+    "text": "Begin where the marching soldiers have gone and horses stand ready before a log cabin. You need this: the English hold two forts, Edward and, at a lake a day’s march away, William Henry. The French general Montcalm is moving against the second. Munro commands it, and his two daughters want to go to him through the woods."
+   },
+   "stones": []
+  },
+  {
+   "id": "polite-war",
+   "ground": "mud",
+   "name": "The polite siege",
+   "advice": "on",
+   "from": {
+    "no": 14
+   },
+   "to": {
+    "no": 15
+   },
+   "text": "A fort is under attack, but what you get is conversation: compliments under a white flag, a father’s long explanations, bows, letters. Officers talk like that here even when they mean the opposite. After the fog of Chapter 14 it feels like sitting in a waiting room.",
+   "miss": "What the old commander tells about his family. It explains a good deal about the sisters, and about the time.",
+   "detour": {
+    "title": "Chapters 15 and 16, the two talks",
+    "text": "In Chapter 15 pass over the opening remarks on hills and cannon and begin with the quiet afternoon on the wall. In Chapter 16 read Munro’s story, then the last page, which says how the talks end. You need that for Chapter 17, where the waiting is over."
+   },
+   "stones": [
+    {
+     "no": 14,
+     "words": "It was in the afternoon of the fifth day of the siege",
+     "note": "The guns are silent, and the French soldiers go fishing."
+    },
+    {
+     "no": 15,
+     "words": "You’ll know, already, Major Heyward, that my family",
+     "note": "An old soldier tells his life. Listen to what the young man does not say."
+    }
+   ]
+  },
+  {
+   "id": "reading-the-ground",
+   "ground": "mud",
+   "name": "Reading the ground",
+   "advice": "on",
+   "from": {
+    "no": 17
+   },
+   "to": {
+    "no": 18
+   },
+   "text": "Five men look for a trail. They bend over leaves and footprints, discuss each of them, go back, light a fire and hold a council. Hawkeye explains everything, and then once more. The pace is that of people who may not make a mistake, and you feel it.",
+   "miss": "How somebody can tell from a moccasin who has passed. If you like detective stories, you know the pleasure.",
+   "detour": {
+    "title": "Chapters 18 and 19 at half speed",
+    "text": "In Chapter 18 read until they find the trail, and let the rest of the talk run by. In Chapter 19 a shot falls in the dark; after it you may go to the council fire near the end. What you need to know: they have found the way north and will take it by canoe. Chapter 20 is on the water, and fast."
+   },
+   "stones": [
+    {
+     "no": 17,
+     "words": "One moccasin is so much like another",
+     "note": "A careless remark, and the answer of an expert."
+    },
+    {
+     "no": 18,
+     "words": "After a short and impressive pause, Chingachgook lighted a pipe",
+     "note": "A council in which nobody interrupts. The young officer follows it by the gestures alone."
+    }
+   ]
+  },
+  {
+   "id": "councils",
+   "ground": "fog",
+   "name": "Speeches and councils",
+   "advice": "on",
+   "from": {
+    "no": 26
+   },
+   "to": {
+    "no": 27
+   },
+   "text": "After the disguises and narrow escapes, two camps sit down and deliberate. Magua is a politician here, and you hear how he works, sentence by sentence. The names of the peoples do not help: Hurons, Delawares, Lenape and Mingos, and some of them are two names for one.",
+   "miss": "How a clever man moves a crowd without raising his voice. It could be a meeting of last week.",
+   "detour": {
+    "title": "Chapters 27 and 28, on two stones",
+    "text": "In Chapter 27 read the first pages and then the visit to the beavers. In Chapter 28 begin with the arrival of the very old man. It is enough to know that Lenape is another name for the Delawares, and that Magua has come to ask them for their prisoners. Chapter 29 starts with rifles."
+   },
+   "stones": [
+    {
+     "no": 26,
+     "words": "Instead of taking the path which led directly towards the camp",
+     "note": "A warrior stops to pay his respects to the beavers, his cousins."
+    },
+    {
+     "no": 27,
+     "words": "At length, one of those low murmurs",
+     "note": "The oldest man in the book comes out of his lodge."
+    }
+   ]
+  },
+  {
+   "id": "last-morning",
+   "ground": "mud",
+   "name": "The last morning",
+   "advice": "on",
+   "from": {
+    "no": 32
+   },
+   "to": {
+    "no": 32,
+    "words": "the last warrior of the wise race of the Mohicans"
+   },
+   "text": "The chase is over, and the last chapter stands still. A whole people has gathered, there are songs and speeches, and the author reports them at length and with great solemnity. After the speed of Chapter 32 it is hard to slow down so much.",
+   "miss": "The tone in which the book wants to be remembered. Without it the title is only a title.",
+   "detour": {
+    "title": "Chapter 33: the opening and the last pages",
+    "text": "Read the opening until you have seen who is there. You may pass over the songs. Then go to the last pages, where Chingachgook speaks for the first time that day. In many editions the author’s notes follow; they explain words and places, and you can close the book before them."
+   },
+   "stones": [
+    {
+     "no": 32,
+     "words": "Chingachgook became once more the object of the common attention",
+     "note": "From here to the end. A few lines between two friends."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The cave at the falls",
+   "at": {
+    "no": 5
+   },
+   "text": "Chapters 6 to 8. A hiding place behind falling water, a song, and a sound that even the scout does not know."
+  },
+  {
+   "name": "Into the fog",
+   "at": {
+    "no": 13
+   },
+   "text": "Chapter 14. A pond at night, a sentry who asks a question in French, and then a morning when nobody can see his own hand."
+  },
+  {
+   "name": "The canoes",
+   "at": {
+    "no": 19
+   },
+   "text": "Chapter 20. A race on the lake, early in the day. Here the book does what it does best."
+  },
+  {
+   "name": "A runner by firelight",
+   "at": {
+    "no": 22
+   },
+   "text": "Chapter 23. A village at dusk, two rows of people with weapons, and somebody has to pass."
+  },
+  {
+   "name": "The better shot",
+   "at": {
+    "no": 28
+   },
+   "text": "Chapter 29. Two men claim the same name, and a rifle has to decide. Hawkeye cannot bear to be modest."
+  }
+ ]
+}

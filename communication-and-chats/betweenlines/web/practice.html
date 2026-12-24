@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The practice family · Between the Lines</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/practice.js"></script>
+</head>
+<body class="practice" data-phone="Sam">
+<aside>
+  <p class="mark"><a href="/">Between the Lines</a></p>
+  <h1>You are Sam</h1>
+  <p>Dad, Mum and Nora are played by the computer. They have a few fixed answers and do not understand what you write. The chat itself is real.</p>
+  <details open id="guide"><summary>Things to try</summary>
+  <ol id="steps">
+    <li id="step-slip">In your chat, write to everybody: <q>When do I fetch the cake?</q></li>
+    <li id="step-told">Wait for Nora, who has something to tell you. Then read upwards.</li>
+    <li id="step-other">Look at another phone and compare. Dad's holds something you have not been told.</li>
+    <li id="step-mum">Open <b>News</b> and tell Mum about the party. Watch Mum's phone.</li>
+    <li>Open <b>At the table</b> and tick who comes for lunch.</li>
+  </ol></details>
+  <p><button type="button" id="again" class="small">Start this family again</button></p>
+</aside>
+<div id="which" class="picks" role="group" aria-label="Whose phone"></div>
+<p id="state" role="status">The family is waking up…</p>
+<div id="phones" hidden>
+  <figure class="phone mine"><figcaption>Your phone</figcaption><iframe id="own" title="Your phone"></iframe></figure>
+  <figure class="phone other"><figcaption id="other-name"></figcaption><iframe id="other" title="Another phone"></iframe></figure>
+</div>
+</body>
+</html>

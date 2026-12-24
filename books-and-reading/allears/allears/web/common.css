@@ -1,0 +1,51 @@
+@font-face { font-family: Fell; src: url(/web/fell-roman.woff2); font-display: swap; }
+@font-face { font-family: Fell; src: url(/web/fell-italic.woff2); font-style: italic; font-display: swap; }
+@font-face { font-family: Literata; src: url(/web/literata.woff2); font-weight: 300 800; font-display: swap; }
+@font-face { font-family: Andika; src: url(/web/Andika-Regular.woff2); font-display: swap; }
+@font-face { font-family: Andika; src: url(/web/Andika-Bold.woff2); font-weight: 700; font-display: swap; }
+:root {
+  --cloth: #1f4a40; --night: #0c1412; --paper: #fbf5e2; --edge: #e2d8ba;
+  --ink: #1d1a16; --soft: #5d5647; --red: #a92f1b; --flame: #f4bd57; --pale: #d9e4dc;
+}
+* { box-sizing: border-box; }
+html { font: 17px/1.5 Andika, sans-serif; color: var(--ink); background: var(--cloth); }
+body { margin: 0; min-height: 100vh; }
+h1, h2, h3 { font-family: Fell, serif; font-weight: 400; line-height: 1.08; margin: 0; text-wrap: balance; }
+p { margin: 0 0 .8em; }
+a { color: inherit; text-underline-offset: .18em; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button, .button {
+  display: inline-block; border: 0; border-radius: 3px; padding: .6em 1.1em; min-height: 44px; cursor: pointer; text-decoration: none;
+  background: var(--red); color: #fff8ea; font-weight: 700; line-height: 1.35;
+}
+button:hover, .button:hover { background: #8d2413; }
+button.plain { background: none; color: inherit; text-decoration: underline; text-underline-offset: .2em; font-weight: 400; padding: .5em .4em; }
+button.plain:hover { background: rgb(128 128 128 / .15); }
+button.quiet { background: none; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; font-weight: 400; }
+button.quiet:hover { background: rgb(128 128 128 / .15); }
+button.quiet[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--flame); outline-offset: 3px; }
+input, select, textarea { background: #fffdf4; color: var(--ink); border: 1.5px solid var(--soft); border-radius: 3px; padding: .55em .7em; min-height: 44px; width: 100%; }
+label { display: block; font-weight: 700; margin: 0 0 .9em; }
+label > input:not([type=checkbox]), label > textarea { font-weight: 400; margin-top: .25em; }
+.check { display: flex; gap: .6em; align-items: flex-start; font-weight: 400; }
+.check input { width: 22px; height: 22px; min-height: 0; flex: none; margin: 2px 0 0; accent-color: var(--red); }
+.cloth { background: var(--cloth) repeating-linear-gradient(0deg, transparent 0 3px, rgb(255 255 255 / .03) 3px 4px); color: #f6f1df; }
+/* A part, as actors had it: a strip cut from a roll of paper. */
+.strip { background: var(--paper); color: var(--ink); box-shadow: 0 10px 24px rgb(0 0 0 / .28); position: relative; }
+.strip::before, .strip::after { content: ""; position: absolute; left: 0; right: 0; height: 7px; background:
+  linear-gradient(135deg, var(--paper) 50%, transparent 50%) 0 0 / 9px 7px, linear-gradient(225deg, var(--paper) 50%, transparent 50%) 0 0 / 9px 7px; }
+.strip::before { top: -7px; transform: scaleY(-1); }
+.strip::after { bottom: -7px; }
+.text { font-family: Literata, serif; }
+.text p { margin: 0 0 .7em; white-space: pre-line; text-wrap: pretty; }
+.text p:last-child { margin: 0; }
+.text.first { font-family: Andika, sans-serif; word-spacing: .14em; line-height: 1.6; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.trouble { background: #fff1c9; color: #45200f; border-left: 5px solid var(--red); padding: .7em 1em; margin: 0 0 1em; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise .35s ease-out; }
+  @keyframes rise { from { transform: translateY(26px); opacity: 0; } }
+}

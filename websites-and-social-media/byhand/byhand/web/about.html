@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How By Hand works</title>
+<link rel="stylesheet" href="/desk.css">
+<link rel="icon" href="data:,">
+<header>
+  <a class="mark" href="/">By Hand</a>
+  <nav aria-label="Main">
+    <a href="/">Practice desk</a>
+    <a href="/house">A house of your own</a>
+    <a href="/about" aria-current="page">How it works</a>
+  </nav>
+</header>
+<main class="prose">
+<h1>How it works</h1>
+<p>A web server is a program that waits, reads a short text when somebody asks for a page, and writes a text
+back. By Hand takes the program away and gives you its chair. The connections are real, and so are the
+browsers. Only the one who answers is you.</p>
+
+<h2>The practice desk</h2>
+<p>What you type is sent as it stands. The desk changes one thing: it ends the lines of the head with the two
+characters that the standard asks for, since a keyboard makes only one. If you tick "Count for me", it also
+adds the length.</p>
+<p>In the book, a tick means that it happened. For most entries the desk saw it in the traffic. For a few,
+only you can see what the browser did, and there you say so yourself. The guests are played by this computer.
+Most of them are the ordinary program curl, sent on an errand, and they judge your reply by what they could
+do with it.</p>
+<p>The desk speaks HTTP/1.1, which can be read and typed. Most of the web today carries the same requests and
+replies in packed form, as HTTP/2 or HTTP/3, inside encryption. The words mean the same there.</p>
+<p>The practice desk is free. It answers only your own computer, and only while you have it open.</p>
+
+<h2>A house</h2>
+<p>Visitors first see a page that says nobody has written this yet, with a button to ring. Only then does
+the question reach you, so the programs that wander the internet do not ring your bell. The visitor's
+browser waits up to two minutes. If you are away, they are told so, the question stays on your desk, and their
+page asks again by itself.</p>
+<p>Your answer is kept at that address. Large and small letters make no difference. You can change it, take it
+away, or save all of them as one file and run your site somewhere else, without us.</p>
+
+<h2>Paying</h2>
+<ul>
+<li>A day has a price. Any amount you send buys the days it is worth: too little is fewer days, too much is
+more, and late is simply later.</li>
+<li>It counts once it is in a block of the Monero chain, usually within a few minutes.</li>
+<li>If you close the house, the days that are left are paid back to an address you name, less the network's
+fee. Coins that have just arrived rest for about twenty minutes before they can move.</li>
+<li>Your key opens the desk. There is no name or e-mail address, and so no way to get a lost key back.</li>
+</ul>
+
+<h2>What is stored</h2>
+<p>Kept answers, open questions with the time they were asked, your ticks, a fingerprint of your key, and the
+payments. Letters of visitors, with everything their browsers say about themselves, stay in memory and are gone
+when the program stops. The owner of a house sees the whole letter while it waits. No visitor's network address is
+shown to the owner or written down.</p>
+
+<h2>Be careful</h2>
+<p>Practice over plain http is not secret. Do not type a real password anywhere here, least of all into a grey
+box that you brought up yourself.</p>
+
+<h2>Sources</h2>
+<p>Every entry of the book and nearly every note in the margin names its standard; most are RFC 9110, 9111 and
+9112 of June 2022. The typefaces are Barlow and Courier Prime, both under the SIL Open Font License
+(<a href="/FONTS-LICENSE.txt">text</a>). The payment code is drawn by segno, under the BSD licence.</p>
+</main>
+</html>

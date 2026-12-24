@@ -1,0 +1,191 @@
+{
+ "welcome": "Paris in January 1482: a feast day, a beggars’ kingdom, a dancer with a goat, and a bell-ringer who lives in the cathedral like a snail in its shell. Hugo loved old buildings at least as much as his people, so twice the story stands aside and lets a building speak.",
+ "carries": "The nights. Whenever it gets dark in this book, somebody runs, climbs or hides, and you go with them.",
+ "stretches": [
+  {
+   "id": "the-play",
+   "ground": "thicket",
+   "name": "The play that cannot begin",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "A huge hall, a huge crowd, and a play that is stopped every time it starts. Names fall like hail: guilds, bishops, ambassadors, students. You think that you must remember them. You need not; it is a crowd, and Hugo wants you to be pushed about in it.",
+   "miss": "The joke of the whole scene, a poet who listens to his own play while nobody else does.",
+   "detour": {
+    "title": "Book First, Chapter 2",
+    "text": "Look into Chapter 1 for a page or two, for the noise. In Chapter 2 you meet the poet, Pierre Gringoire; he is the one to remember. Chapter 3, about the cardinal, can be left out. With Chapters 4 and 5 the crowd finds something better to do than watch the play, and the book wakes up."
+   }
+  },
+  {
+   "id": "the-view-from-the-towers",
+   "ground": "heath",
+   "name": "The view from the towers",
+   "advice": "around",
+   "from": {
+    "no": 13
+   },
+   "to": {
+    "no": 14
+   },
+   "text": "The story ends a chapter and is gone. First you go round the cathedral and hear what each century has broken on it, then you stand on top and are shown the Paris of 1482, roof by roof, for forty pages. Hardly a living soul in it. Many people leave the book here.",
+   "miss": "The Paris that has gone, seen by somebody who is angry about every tower they pulled down. It is what Hugo cared for most.",
+   "detour": {
+    "title": "The last two pages of Book Third, Chapter 2",
+    "text": "Read the first pages of Chapter 1 to see the front of the church, then the end of Chapter 2, where all the bells of the city begin to ring. In between lie maps in words; nothing in them is needed for the story. It goes on at Book Fourth, with a child on a wooden bed."
+   },
+   "stones": [
+    {
+     "no": 14,
+     "words": "The Sainte-Geneviève of M. Soufflot is certainly",
+     "note": "Hugo is rude about modern buildings, and funny: a church like a cake, a stock exchange like anything."
+    },
+    {
+     "no": 14,
+     "words": "climb upon some elevated point",
+     "note": "Easter morning, and one bell after the other wakes up. The loveliest page of the stretch."
+    }
+   ]
+  },
+  {
+   "id": "two-portraits",
+   "ground": "mud",
+   "name": "Two portraits",
+   "advice": "on",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 19
+   },
+   "text": "After the view from the tower comes the past of two people, a priest and a bell-ringer. It is all told, nobody speaks, the sentences are long and there is Latin in them. It is slow, but it is not idle: the book stands on these pages.",
+   "miss": "Who these two are to each other. Without it much of what comes later looks like mere wickedness.",
+   "detour": {
+    "title": "Book Fourth, Chapters 2 and 3",
+    "text": "In Chapter 2 jump over the list of what the young priest studied and read from the summer of the plague. Chapter 3 read whole. Chapter 4 is one page. In Chapter 5 the first pages are enough; keep in mind that he has a good-for-nothing younger brother and that people begin to whisper about his studies."
+   },
+   "stones": [
+    {
+     "no": 17,
+     "words": "No idea can be formed of his delight",
+     "note": "The bell-ringer and his biggest bell. A page that shakes."
+    }
+   ]
+  },
+  {
+   "id": "book-and-building",
+   "ground": "fog",
+   "name": "The book and the building",
+   "advice": "around",
+   "from": {
+    "no": 22
+   },
+   "to": {
+    "no": 23,
+    "words": "simply because he was in a bad humor"
+   },
+   "text": "Somebody has just said a dark sentence, “This will kill that”, and Hugo needs a whole chapter to explain it: before printing, mankind wrote its thoughts in stone; since printing, buildings are silent. It is a fine idea and he says it many times. Then follow three pages of titles of a provost of Paris.",
+   "miss": "One of the boldest ideas in any novel. If you like it, you will never look at a cathedral as before.",
+   "detour": {
+    "title": "Book Fifth, Chapter 2, the first two pages",
+    "text": "The first two pages contain the idea; if you want its end too, read the last two, where all books together become a tower. Then go to Book Sixth, Chapter 1, and enter it where the hearing begins without the provost, before a judge who is deaf. There the comedy goes on, and it does not stay a comedy."
+   },
+   "stones": [
+    {
+     "no": 22,
+     "words": "In the fifteenth century everything changes",
+     "note": "In the middle: printing arrives, and thought turns from a mountain into a flock of birds."
+    }
+   ]
+  },
+  {
+   "id": "the-kings-closet",
+   "ground": "mud",
+   "name": "The king does his accounts",
+   "advice": "on",
+   "from": {
+    "no": 52
+   },
+   "to": {
+    "no": 52
+   },
+   "text": "Outside, the night is on fire. Inside, an old king goes through his household bills, item by item, and visits a cage. It is the longest halt in the book and it comes when you can bear it least. Hugo does it on purpose, and that does not make it shorter.",
+   "miss": "A great, nasty portrait of power: a miser in a greasy hat who holds everybody’s life in his hand.",
+   "detour": {
+    "title": "Book Tenth, Chapter 5, its beginning and its end",
+    "text": "Read the first pages, until you see the king. Then go on where he opens the window and sees a red light in the sky over the city. From there to the end of the chapter it is tense, and you need it: what he orders there decides the next chapters. In between, two prisoners are brought in, and one is the poet Gringoire; that scene is a good one. The bills, the letters and the doctor can stay behind."
+   },
+   "stones": [
+    {
+     "no": 52,
+     "words": "For having made over a great cage",
+     "note": "The king checks the price of a cage while somebody speaks out of it."
+    },
+    {
+     "no": 52,
+     "words": "How do you set to work to make a revolt",
+     "note": "A hosier from Ghent explains to a king how one starts a revolt."
+    }
+   ]
+  },
+  {
+   "id": "note-after-the-end",
+   "ground": "fog",
+   "name": "A note after the end",
+   "advice": "stop",
+   "from": {
+    "no": 58,
+    "words": "It is by mistake that this edition was announced"
+   },
+   "to": {
+    "no": 58
+   },
+   "text": "The story is over. What still stands here is a note of 1832, in which Hugo explains where three added chapters come from and scolds the architects of his day.",
+   "miss": "A good fit of anger about people who pull down old churches.",
+   "detour": {
+    "title": "Close the book",
+    "text": "The last sentence before this note is the end of the novel. You owe the note nothing. If you skipped the chapters on buildings and wonder now why he wrote them, it is a short answer."
+   }
+  }
+ ],
+ "hills": [
+  {
+   "name": "The Court of Miracles",
+   "at": {
+    "no": 11
+   },
+   "text": "Book Second, Chapter 6. A poet loses his way at night and comes into a quarter where the lame can walk."
+  },
+  {
+   "name": "A drink of water",
+   "at": {
+    "no": 26
+   },
+   "text": "Book Sixth, Chapter 4. A square full of people who laugh, and one who does not. The heart of the book, in a few pages."
+  },
+  {
+   "name": "Earthenware and crystal",
+   "at": {
+    "no": 45
+   },
+   "text": "Book Ninth, Chapter 4. Quiet days, high up among the roofs of the church. Two people learn how to talk to each other."
+  },
+  {
+   "name": "The night of the great door",
+   "at": {
+    "no": 51
+   },
+   "text": "Book Tenth, Chapter 4. A crowd with torches before the cathedral, and somebody up on the towers. Clear your evening."
+  },
+  {
+   "name": "The little shoe",
+   "at": {
+    "no": 55
+   },
+   "text": "Book Eleventh, Chapter 1. Everything that was told in passing long ago comes together here. Do not read it on the train."
+  }
+ ]
+}

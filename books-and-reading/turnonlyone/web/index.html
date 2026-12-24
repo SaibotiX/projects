@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn Only One</title>
+<meta name="description" content="Two books without covers. Turn only the one you want to go on with.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Turn only one.</h1>
+    <div id="say" tabindex="-1" aria-live="polite">
+      <p>What shall you read next? Here lie two books without covers. Read both pages, then turn the
+      one you want to go on with; the other has to wait. The book you turn three times is yours, and
+      only then do you see what it is.</p>
+    </div>
+  </header>
+  <div id="table"></div>
+  <div id="act"></div>
+  <footer>
+    <section>
+      <h2>Your own pile</h2>
+      <p>Books you bought and never began? Choose two or more EPUB files, and they lie here without
+      covers. They stay in this browser and are sent nowhere.</p>
+      <label class="button quiet">Lay down my own books
+        <input type="file" id="files" accept=".epub,application/epub+zip" multiple></label>
+      <p id="trouble" role="alert"></p>
+    </section>
+    <section>
+      <h2>Why no covers</h2>
+      <p>A cover tells you what you ought to like. A page you want to turn tells you what you do
+      like. If you recognise a book by its first sentence, take two others.</p>
+      <button class="quiet" id="others">Two other books</button>
+    </section>
+    <section>
+      <h2>What it cannot do</h2>
+      <p>A good beginning is not yet a good book. The 23 books here are old ones, in the public
+      domain, from <a href="https://www.gutenberg.org" rel="noreferrer">Project Gutenberg</a>. Nobody
+      learns what you turn: only your browser remembers your page.</p>
+    </section>
+  </footer>
+</main>
+<noscript>The pages are turned with JavaScript, and it is switched off here.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

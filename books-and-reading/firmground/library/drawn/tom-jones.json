@@ -1,0 +1,203 @@
+{
+ "welcome": "A rich and kind man in Somersetshire comes home from London and finds a baby in his bed. The boy grows up good-natured and careless, gets into trouble and has to take to the road. It is a comedy with inns, fights and a great many landladies, told by an author who likes to stand beside you and comment.",
+ "carries": "The speed of the plot, once it is on the road, and the narrator’s company. If he amuses you in the first chapters, you are safe for all eighteen books.",
+ "stretches": [
+  {
+   "id": "before-tom-can-walk",
+   "ground": "mud",
+   "name": "Before Tom can walk",
+   "advice": "around",
+   "from": {
+    "no": 9
+   },
+   "to": {
+    "no": 21
+   },
+   "text": "The baby has been found, and now you want him to grow up. Instead two brothers arrive as guests, one of them courts the sister of the house, and a schoolmaster’s marriage is taken apart. Everything is told in long sentences, with hardly a scene. Tom himself is still in the nursery.",
+   "miss": "Some sharp pages on marrying for money, and a schoolmaster whom it is good to have met.",
+   "detour": {
+    "title": "From Book I, Chapter 9, to Book III",
+    "text": "Go on at Book III, where the author himself passes over twelve years. Know this: Mr Allworthy keeps the baby and calls him Tom. His sister Bridget has married a Captain Blifil, and their son is brought up with Tom. A poor schoolmaster called Partridge is said to be Tom’s father, denies it and has to leave. Keep his name."
+   },
+   "stones": [
+    {
+     "no": 16,
+     "note": "Book II, Chapter 4: the schoolmaster’s wife hears some gossip, and the author tells the battle that follows like an epic."
+    }
+   ]
+  },
+  {
+   "id": "laboriously-dull",
+   "ground": "fog",
+   "name": "Laboriously dull, he says",
+   "advice": "around",
+   "from": {
+    "no": 46
+   },
+   "to": {
+    "no": 46
+   },
+   "text": "Each of the eighteen books opens with an essay in which the author talks about writing, critics or himself. This one explains why. He calls these chapters laboriously dull, says that they are there to make the rest look livelier, and allows you to leave them out.",
+   "miss": "He is teasing you. Several of the essays are among the wittiest pages, and most of them are short.",
+   "detour": {
+    "title": "The first chapter of every book",
+    "text": "From here on you have his written permission: begin each book at its second chapter. No essay carries the story. If you want to try a few, take the short ones: Book I, Chapter 1, a bill of fare like that of an inn; Book XV, Chapter 1, on virtue and happiness; and Book XVIII, Chapter 1, where he says goodbye."
+   },
+   "stones": []
+  },
+  {
+   "id": "on-the-marvellous",
+   "ground": "fog",
+   "name": "How much may one believe",
+   "advice": "around",
+   "from": {
+    "no": 87
+   },
+   "to": {
+    "no": 87
+   },
+   "text": "The longest of all the opening essays, and it stands just where Tom lies in bed at an inn and you want to know what he will do. How much may a writer invent? Ghosts are allowed, says the author, but in small doses, like arsenic. Historians and two murderers are called as witnesses.",
+   "miss": "The rule by which this book is made: a thing may be surprising, but people must stay people.",
+   "detour": {
+    "title": "Go to Book VIII, Chapter 2",
+    "text": "Chapter 2 takes up the thread the same night: Tom cannot sleep, and the landlady comes to look at him over his tea. Two chapters later a barber appears whom you will not want to miss. The essay can be read any time, or never."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-man-of-the-hill",
+   "ground": "valley",
+   "name": "The Man of the Hill",
+   "advice": "around",
+   "from": {
+    "no": 97
+   },
+   "to": {
+    "no": 102
+   },
+   "text": "On a cold night an old hermit tells his life: Oxford, gambling, false friends, a rebellion, and why he hates mankind. It fills four chapters, a fifth is spent arguing about it, and then comes an essay. Many people wade here, about halfway, and wonder what it has to do with Tom.",
+   "miss": "A dark mirror for Tom: somebody who began a little like him and drew the opposite conclusion.",
+   "detour": {
+    "title": "Go to Book IX, Chapter 2",
+    "text": "Read Book VIII, Chapter 10, how Tom comes to the lonely house, and then leave the old man talking. All you need: he has been betrayed by a woman and a friend and wants to see nobody any more; Tom will not agree that everybody is bad. In Book IX, Chapter 2, they stand on a hill at sunrise, and at once something happens."
+   },
+   "stones": [
+    {
+     "no": 97,
+     "words": "Partridge then proceeded thus",
+     "note": "Partridge interrupts with a ghost story of his own. It is much better told than the hermit’s."
+    },
+    {
+     "no": 101,
+     "words": "I am not at all surprized, answered the other",
+     "note": "The argument: an old man who has seen too much against a young one who has seen little."
+    }
+   ]
+  },
+  {
+   "id": "the-cousins-story",
+   "ground": "valley",
+   "name": "A cousin tells her story",
+   "advice": "around",
+   "from": {
+    "no": 121
+   },
+   "to": {
+    "no": 124
+   },
+   "text": "Sophia has met a cousin on the road, and at an inn the cousin tells of Bath, of a charming Irishman and of an old house in Ireland. It is lively enough, but it is one more life told in one sitting, while your own heroine sits and listens.",
+   "miss": "What a clever girl of the time could expect if she chose badly. The author is on her side, not blindly.",
+   "detour": {
+    "title": "Go to Book XI, Chapter 8",
+    "text": "All you need: the cousin is Mrs Fitzpatrick, she has run away from her husband, and Sophia has run away too. Read Chapter 6 in between, where the landlord takes Sophia for somebody else. Skip Chapters 4, 5 and 7. In Chapter 8 a terrible noise comes up the stairs."
+   },
+   "stones": [
+    {
+     "no": 123,
+     "note": "The landlord thinks he knows who his guest is, and is very discreet about it. He is quite wrong."
+    }
+   ]
+  },
+  {
+   "id": "the-road-to-london",
+   "ground": "mud",
+   "name": "The last miles to London",
+   "advice": "around",
+   "from": {
+    "no": 138
+   },
+   "to": {
+    "no": 142
+   },
+   "text": "Rain, a wrong turning, a company of gypsies, a dispute over grammar, a man with a pistol, and at the end an essay that calls on the Muse. The gypsy king speaks in a made-up foreign English that has not aged well, and then the author lectures on kings.",
+   "miss": "The author’s reasons for not wanting an absolute ruler, not even a good one.",
+   "detour": {
+    "title": "Book XII, Chapter 14, then Book XIII",
+    "text": "Leave out Chapters 11 to 13. Read Chapter 14, on the highway near London, because it shows what sort of man Tom is. Skip the invocation that opens Book XIII. All you need: Tom is riding after Sophia, who has got to London before him, and Partridge is still talking."
+   },
+   "stones": [
+    {
+     "no": 141,
+     "note": "Book XII, Chapter 14: a stranger at dusk draws a pistol. What Tom does afterwards is worth the ride."
+    }
+   ]
+  },
+  {
+   "id": "calling-on-ladies",
+   "ground": "mud",
+   "name": "Knocking on doors in London",
+   "advice": "on",
+   "from": {
+    "no": 143
+   },
+   "to": {
+    "no": 146,
+    "words": "knows nothing of Nature, except her monsters and imperfections"
+   },
+   "text": "Tom has arrived and does what one did: he knocks, is told that the lady is not at home, and knocks again the next day. Ladies call on ladies and discuss him. The road was fresh air; this is a drawing-room, and it takes a while to get used to it.",
+   "miss": "Three new people who will matter: Lady Bellaston, Mrs Miller and young Mr Nightingale.",
+   "detour": {
+    "title": "Book XIII, Chapters 2 to 5",
+    "text": "If you are tired, skip Chapters 2 to 4 and come in with Chapter 5. All you need: Sophia is staying with a great lady called Lady Bellaston, Mrs Fitzpatrick will not tell Tom where, and Lady Bellaston has become curious about him. Tom lodges in Bond Street with a clergyman’s widow, Mrs Miller, and her two daughters."
+   },
+   "stones": []
+  }
+ ],
+ "hills": [
+  {
+   "name": "The baby in the bed",
+   "at": {
+    "no": 2
+   },
+   "text": "Book I, Chapter 3. A tired gentleman wants to go to sleep and finds that somebody small is there already. His housekeeper has her own idea of what should be done."
+  },
+  {
+   "name": "The battle of the churchyard",
+   "at": {
+    "no": 39
+   },
+   "text": "Book IV, Chapter 8. A village fight told in the manner of Homer, with bones for weapons. Read it aloud."
+  },
+  {
+   "name": "Supper at Upton",
+   "at": {
+    "no": 106
+   },
+   "text": "Book IX, Chapter 5. Tom is hungry and sees only his beef, while the lady opposite brings up her artillery."
+  },
+  {
+   "name": "The masquerade",
+   "at": {
+    "no": 148
+   },
+   "text": "Book XIII, Chapter 7. Everybody wears a mask, and Tom goes from one lady to the next, looking for a voice he knows."
+  },
+  {
+   "name": "Partridge at the theatre",
+   "at": {
+    "no": 180
+   },
+   "text": "Book XVI, Chapter 5. They go to see Hamlet, and Partridge talks through all of it. Half the audience stops watching the stage."
+  }
+ ]
+}

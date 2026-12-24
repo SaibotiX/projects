@@ -1,0 +1,175 @@
+{
+ "welcome": "A woman walks out of a prison in Puritan Boston with a baby on her arm and a red letter on her dress. The story is short and almost always about the same four people. In front of it stands a long essay about an office, and that is where many people turn back.",
+ "carries": "What people do not say to each other. Whenever two of them stand face to face, the book is quick and tense; when the author is alone with his thoughts, it slows down.",
+ "stretches": [
+  {
+   "id": "custom-house",
+   "ground": "mud",
+   "name": "The Custom-House",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0
+   },
+   "text": "The author worked for three years in a sleepy customs office and describes it at leisure: the wharf, the old men on tipped-back chairs, how he lost his post. It is witty, but the sentences are long, the politics are gone, and the story has not begun. It is more than a sixth of the whole book.",
+   "miss": "A dry, funny portrait of an office where nothing happens, and the author’s own story of how he came to write.",
+   "detour": {
+    "title": "Start at Chapter 1, “The Prison-Door”",
+    "text": "Turn to the prison door. The one thing to know: the author claims to have found an old red cloth letter and some papers in an attic of the office, and says that his tale comes from them. If you want just that, step on the last stone below and read three or four pages. The rest is good company once you know the book."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "One point, in which he had vastly the advantage",
+     "note": "An old inspector who remembers every dinner of his life, and one goose above all."
+    },
+    {
+     "no": 0,
+     "words": "But, one idle and rainy day, it was my fortune",
+     "note": "The attic, the dusty parcel, and the piece of red cloth."
+    }
+   ]
+  },
+  {
+   "id": "needle-and-child",
+   "ground": "fog",
+   "name": "The needle and the child",
+   "advice": "on",
+   "from": {
+    "no": 5
+   },
+   "to": {
+    "no": 6
+   },
+   "text": "The first scenes were a crowd and a prison cell. Now years go by in a summary: how Hester lives, what she sews, what sort of child she has. Hardly anybody speaks until the last pages of Chapter 6, and the author weighs every feeling twice.",
+   "miss": "Who the child is. She is the liveliest person in the book, and here you get to know her.",
+   "detour": {
+    "title": "Chapter 5 quickly, the end of Chapter 6",
+    "text": "From Chapter 5, “Hester at Her Needle”, you need little: she stays, in a cottage at the edge of the town, and lives by her sewing. Glance through the first half of Chapter 6, “Pearl”, and read from the summer afternoon with the flowers to its end. In Chapter 7 they set out for the Governor’s house, and there is talk again in Chapter 8."
+   },
+   "stones": [
+    {
+     "no": 6,
+     "words": "In the afternoon of a certain summer’s day",
+     "note": "Mother and child, a handful of flowers, and a question that has no good answer."
+    }
+   ]
+  },
+  {
+   "id": "two-learned-men",
+   "ground": "fog",
+   "name": "Two learned men",
+   "advice": "on",
+   "from": {
+    "no": 9
+   },
+   "to": {
+    "no": 11
+   },
+   "text": "A doctor and a minister, and what goes on inside each of them. Chapters 9 and 11 are nearly all explanation: the author tells you what a scene could have shown you. Between them lies Chapter 10, where the two men do talk.",
+   "miss": "How slowly and politely one person can look into another. Much of the later book rests on it.",
+   "detour": {
+    "title": "Cross on Chapter 10",
+    "text": "Skim Chapter 9, “The Leech”; that is an old word for a doctor. Enough to know that he looks after the minister’s health and comes to live in the same house. Read Chapter 10 whole. Of Chapter 11 take the last page, where the minister gets up at night and goes out. Chapter 12 follows him, and it is worth the walk."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "One day, leaning his forehead on his hand",
+     "note": "Two men at a window talk about secrets, and a child laughs outside."
+    }
+   ]
+  },
+  {
+   "id": "another-view",
+   "ground": "fog",
+   "name": "Hester, seven years on",
+   "advice": "on",
+   "from": {
+    "no": 13
+   },
+   "to": {
+    "no": 13
+   },
+   "text": "The author stops to consider how seven years have changed Hester, what the town thinks of her now, and what she thinks of the world. It is an essay with her name on it. It comes just after a strong night scene, so it feels slower than it is.",
+   "miss": "Some of the boldest thoughts in the book, about what would have to change before a woman could live freely.",
+   "detour": {
+    "title": "Chapter 13, first pages and last page",
+    "text": "Read how the town begins to explain the letter in a new way, then go to the short line that stands alone, “The scarlet letter had not done its office”, and on from there to the end. After this come six chapters with hardly a slow page."
+   },
+   "stones": [
+    {
+     "no": 13,
+     "words": "They said that it meant Able",
+     "note": "What people can do with a single letter when they change their minds."
+    }
+   ]
+  },
+  {
+   "id": "holiday",
+   "ground": "marsh",
+   "name": "The town on holiday",
+   "advice": "on",
+   "from": {
+    "no": 21,
+    "words": "But we perhaps exaggerate the gray or sable tinge"
+   },
+   "to": {
+    "no": 22,
+    "words": "within the grasp of a successful priest"
+   },
+   "text": "Just when you want to know what will happen, you are shown a public holiday: which games were allowed, how sailors dressed, who marched in which order. The author loves old Boston and is in no hurry. The stop is short, and he is winding a spring.",
+   "miss": "The town in its best clothes, for once almost cheerful.",
+   "detour": {
+    "title": "One talk between the costumes",
+    "text": "Do not leave out the end of Chapter 21: the captain of the ship speaks with Hester, and you need what he says. Before and after it you may let your eyes run over the wrestlers, the sailors and the soldiers. In Chapter 22 go on where the minister walks past in the procession."
+   },
+   "stones": [
+    {
+     "no": 21,
+     "words": "After parting from the physician, the commander",
+     "note": "A short talk in the crowd. Do not miss it."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The market-place",
+   "at": {
+    "no": 2
+   },
+   "text": "Chapter 2. A door opens, a crowd stares, and somebody refuses to look as she is supposed to look."
+  },
+  {
+   "name": "A visit to the cell",
+   "at": {
+    "no": 4
+   },
+   "text": "Chapter 4. Two people who know each other talk in low voices. Nobody shouts, and that is what makes it cold."
+  },
+  {
+   "name": "The minister’s night",
+   "at": {
+    "no": 12
+   },
+   "text": "Chapter 12. An empty square at midnight, and lamps that pass by. Strange, frightening, and in places almost funny."
+  },
+  {
+   "name": "The forest",
+   "at": {
+    "no": 16
+   },
+   "text": "Chapters 16 to 19. Away from the town the people breathe differently, and so does the book."
+  },
+  {
+   "name": "The end of the holiday",
+   "at": {
+    "no": 23
+   },
+   "text": "Chapter 23. Everything the book has prepared comes together in one place. Leave time for it."
+  }
+ ]
+}

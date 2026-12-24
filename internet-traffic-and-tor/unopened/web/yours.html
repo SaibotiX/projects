@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weigh your site: Unopened</title>
+<meta name="description" content="See which pages of your website can be told apart from outside.">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1 id="title">Which of your pages can be told apart?</h1>
+<div id="start">
+  <p class="lead">Somebody who shares a network with your visitor cannot read your pages. If every page has its own weight, they can still
+  tell which one was opened. Here all your pages are weighed, and you see which stand alone.</p>
+  <form class="paper" id="form">
+    <label for="address"><strong>Address of your website</strong></label>
+    <div class="row" style="margin-top:6px"><input id="address" type="text" placeholder="https://example.org" required style="flex:1 1 260px" autocapitalize="none" spellcheck="false"><button>Begin</button></div>
+    <p class="quiet" style="margin:12px 0 0">No site at hand? <button type="button" class="plain" id="practice">Take a made-up advice centre</button></p>
+    <p class="trouble" id="trouble" role="alert"></p>
+  </form>
+  <section class="two">
+    <div><h2>What it costs</h2>
+      <p><strong>Ten pages are free.</strong> <span id="price"></span> A page counts once, however heavy it is, and pages you do not use can be paid
+      back to you at any time. No account, no name, no e-mail address.</p>
+      <p class="quiet">The price is an example, and the coins here are worth nothing.</p></div>
+    <div><h2>What you get</h2>
+      <p>A picture of all your pages by weight, a list of those that can be recognised, a slider that shows what filling them up would cost in
+      traffic, and a small program that does the filling in your web server.</p></div>
+  </section>
+</div>
+<div id="check" hidden></div>
+<section class="paper" id="ticket" hidden></section>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/yours.js"></script>
+</body>
+</html>

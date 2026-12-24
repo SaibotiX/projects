@@ -1,0 +1,6 @@
+# programs you put here yourself: Monero, Tor
+/.tools/*
+!/.tools/tor/
+/.tools/tor/*
+!/.tools/tor/private_net.py
+__pycache__/

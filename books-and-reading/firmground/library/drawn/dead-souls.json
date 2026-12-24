@@ -1,0 +1,239 @@
+{
+ "welcome": "A polite gentleman drives from one landowner to the next and wants to buy something that nobody else would want. It is a comedy, with barking dogs, a bear of a man and a great deal of food in it. The first part is whole. Of the second there are only pieces.",
+ "carries": "The hosts. Each house on the road is a new kind of madness, and you want to know who will open the next door.",
+ "stretches": [
+  {
+   "id": "arriving-in-town",
+   "ground": "mud",
+   "name": "Arriving in town",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 1,
+    "words": "to an author studied negligence spells death"
+   },
+   "text": "A carriage arrives, and then you are told of the inn, the samovar, the paintings, the scarf, the flies on the sugar and every official in town. The sentences are long and keep looking out of the window. The author is in no hurry, and his jokes are hidden in the side remarks.",
+   "miss": "The tone of the book: solemn words for very small things. It helps to read a page of it aloud.",
+   "detour": {
+    "title": "Start with the drive to Manilov",
+    "text": "Read the first two pages, then go on in Chapter 2, where the hero has his horses harnessed on a Sunday morning. You need to know: he is called Chichikov, he pleases everybody, he asks how many serfs each landowner owns, and he travels with Selifan, the coachman, and Petrushka, the valet, who has a smell of his own."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "even as on a hot summer’s day flies revolve",
+     "note": "Black coats at a ball, and flies on a sugar loaf."
+    },
+    {
+     "no": 1,
+     "words": "he loved to read books",
+     "note": "A servant who loves reading and does not mind what."
+    }
+   ]
+  },
+  {
+   "id": "ladies-of-n",
+   "ground": "mud",
+   "name": "The ladies of N.",
+   "advice": "around",
+   "from": {
+    "no": 7,
+    "words": "One particularly good result of this advertisement"
+   },
+   "to": {
+    "no": 7,
+    "words": "would be present at the Governor’s ball on the following night"
+   },
+   "text": "The travelling is over, and the author looks at the town. What the officials read, how the ladies dress, what words they would never use, who called on whom and did not. It is society talk about society talk, and for a few pages nobody moves.",
+   "miss": "How a rumour of money makes a man handsome, and an anonymous letter with a poem in it.",
+   "detour": {
+    "title": "The first pages of Part One, Chapter 8",
+    "text": "Jump to the evening of the ball, where Chichikov practises faces at the mirror. You need to know: the town takes him for a millionaire, the ladies have discovered him, and one of them has written to him without giving her name."
+   },
+   "stones": [
+    {
+     "no": 7,
+     "words": "Never did a lady say I blew my nose",
+     "note": "How a lady in N. says that she has blown her nose."
+    }
+   ]
+  },
+  {
+   "id": "captain-kopeikin",
+   "ground": "valley",
+   "name": "The story of Captain Kopeikin",
+   "advice": "around",
+   "from": {
+    "no": 9,
+    "words": "After fighting in the campaign of 1812"
+   },
+   "to": {
+    "no": 9,
+    "words": "the chieftain was none other than"
+   },
+   "text": "The officials want to find out who Chichikov is, and the postmaster knows: he tells the story of a captain who lost an arm and a leg. It fills several pages without a paragraph, and it has nothing to do with anything. You may suspect that before he does.",
+   "miss": "A small, bitter story about a soldier in waiting rooms, told by somebody who does not notice how bitter it is.",
+   "detour": {
+    "title": "Part One, Chapter 10",
+    "text": "Go on where the Head of the Police Department interrupts. You need to know nothing of the captain; the joke is that nobody does. If you come back one day, read it alone. It stands on its own feet."
+   },
+   "stones": []
+  },
+  {
+   "id": "how-he-became-so",
+   "ground": "valley",
+   "name": "How he became what he is",
+   "advice": "around",
+   "from": {
+    "no": 10,
+    "words": "Whether the character whom I have selected"
+   },
+   "to": {
+    "no": 10,
+    "words": "That is Chichikov who has just gone by"
+   },
+   "text": "The carriage is rolling, the hero falls asleep, and the author uses the chance to tell his whole life: school, offices, customs house, one swindle after the other. Then he defends himself against readers who have not complained yet. It is some thirty pages long, and it comes just before the end.",
+   "miss": "How he came upon his idea, which until now you had to guess. It is clever, and quite possible.",
+   "detour": {
+    "title": "In the middle of Part One, Chapter 11",
+    "text": "Read only the place where the idea comes to him, about three quarters of the way through. You need to know: he grew up poor, was told to save every kopeck, and has made and lost his fortune in the service more than once. The path goes on when he wakes up and shouts at Selifan to drive faster. Do not miss those last two pages."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "What a simpleton I am he thought to himself",
+     "note": "The birth of the idea, in an office, by an accident."
+    },
+    {
+     "no": 10,
+     "words": "There once lived in a remote corner of Russia two natives",
+     "note": "A father, a son, and the question why elephants do not hatch from eggs."
+    }
+   ]
+  },
+  {
+   "id": "second-part-begins",
+   "ground": "heath",
+   "name": "A second part begins",
+   "advice": "stop",
+   "from": {
+    "no": 11
+   },
+   "to": {
+    "no": 11
+   },
+   "text": "Part One has ended, and ended well. Part Two was never finished, and what you have are drafts with holes. It opens with a mountain view and then the life of a landowner who cannot get out of his dressing-gown. The pace is slower and the laughing rarer. You may close the book before this page with a good conscience.",
+   "miss": "A fine portrait of a man who is always about to begin.",
+   "detour": {
+    "title": "Close the book at the end of Part One",
+    "text": "The last lines of Part One are the real ending. If you want more, read the morning of Tientietnikov near the beginning of this chapter and then go to Chapter 2. You need to know: he fell out with a neighbour, a General, over a small word, and he likes the General’s daughter. Chichikov is his guest and offers to put things right."
+   },
+   "stones": [
+    {
+     "no": 11,
+     "words": "On the morning of the specimen day in question",
+     "note": "Two hours of rubbing one’s eyes, and two more of tea."
+    }
+   ]
+  },
+  {
+   "id": "the-perfect-farmer",
+   "ground": "marsh",
+   "name": "The perfect farmer",
+   "advice": "around",
+   "from": {
+    "no": 13,
+    "words": "But to Chichikov’s patience an end had come"
+   },
+   "to": {
+    "no": 13
+   },
+   "text": "After all the fools comes a man who does everything right, and he explains it: timber, wool, fish glue, schools, the seasons. He is often angry and always right, and the author admires him. That is why it is dull. Chichikov listens with shining eyes; you do not have to.",
+   "miss": "What the author wished to put in the place of his fools. One sees why he found it difficult.",
+   "detour": {
+    "title": "Part Two, end of Chapter 3",
+    "text": "Leave the evening at Kostanzhoglo’s. You need to know: he makes money out of everything, even refuse, by plain hard work, and he is willing to lend to somebody who is serious. Chichikov now dreams of an estate of his own and thinks of buying one from a certain Khlobuev. Chapter 4 begins with the drive there."
+   },
+   "stones": [
+    {
+     "no": 13,
+     "words": "For let us look at the round of the year’s labours",
+     "note": "The farmer’s year. For one page he forgets to be angry."
+    }
+   ]
+  },
+  {
+   "id": "torn-pages",
+   "ground": "scree",
+   "name": "Torn pages",
+   "advice": "around",
+   "from": {
+    "no": 14
+   },
+   "to": {
+    "no": 14
+   },
+   "text": "The last chapter is a bundle of leaves. Three times the manuscript has a hole, people appear whom nobody has introduced, and there is talk of wills and lawsuits that you cannot follow because the pages are missing. It breaks off in the middle of a sentence. It is not you.",
+   "miss": "A few good moments, and the strange feeling of standing in a house that was never finished.",
+   "detour": {
+    "title": "Part Two, Chapter 4",
+    "text": "Read the beginning, the visit to a charming bankrupt, and stop at the latest at the first note about missing pages. Nothing after it can be made whole. If you want to see how it breaks off, read the last page: a prince speaks to his officials, and then there is no more paper."
+   },
+   "stones": [
+    {
+     "no": 14,
+     "words": "In the same way did the conduct of Khlobuev’s menage",
+     "note": "A landowner who has nothing left and gives a dinner."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The widow in the storm",
+   "at": {
+    "no": 2
+   },
+   "text": "Part One, Chapter 3. Rain, a choir of dogs, and an old lady who is afraid of selling too cheaply. The first great bargaining scene."
+  },
+  {
+   "name": "Nozdrev",
+   "at": {
+    "no": 3
+   },
+   "text": "Part One, Chapter 4. A man who lies for pleasure, cheats for pleasure and is your best friend after five minutes. Hold on to your purse."
+  },
+  {
+   "name": "The miser’s house",
+   "at": {
+    "no": 5
+   },
+   "text": "Part One, Chapter 6. The last house on the road, with one pair of boots for all the servants. You will laugh, and then a little less."
+  },
+  {
+   "name": "Two ladies",
+   "at": {
+    "no": 8
+   },
+   "text": "Part One, Chapter 9. One has news and the other will not let her tell it. Soon the whole town knows everything, and all of it is wrong."
+  },
+  {
+   "name": "The troika",
+   "at": {
+    "no": 10,
+    "words": "Tut tut tut came in a shout from Chichikov"
+   },
+   "text": "The last two pages of Part One, Chapter 11. The horses run, and the sentences run with them."
+  },
+  {
+   "name": "The colonel’s offices",
+   "at": {
+    "no": 13,
+    "words": "If I understand you aright said the Colonel"
+   },
+   "text": "Part Two, Chapter 3. A landowner governs his village with departments, forms and commissions. If you walk on into Part Two, walk as far as this."
+  }
+ ]
+}

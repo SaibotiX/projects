@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>Thieves' Supper</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<noscript>The secret is kept by your own browser, so this game needs JavaScript.</noscript>
+
+<main id="door" hidden>
+  <section class="bill wide">
+    <div class="story"><h1>Thieves' Supper</h1>
+    <p class="lead">A purse lies on the table. The candle goes out. Anyone may take it.</p>
+    <p>When the light returns, everyone knows that <em>one of you</em> did it. Nobody knows who, and among
+      friends not even this game can find out. Talk, accuse, search one person. Five rounds, about ten minutes.</p></div>
+    <form id="lay">
+      <label for="name">What shall we call you?</label>
+      <input id="name" maxlength="18" autocomplete="nickname" required>
+      <fieldset>
+        <legend>Stake for the evening, in worthless play coins</legend>
+        <div class="stakes">
+          <label><input type="radio" name="stake" value="5"><span>5</span></label>
+          <label><input type="radio" name="stake" value="10" checked><span>10</span></label>
+          <label><input type="radio" name="stake" value="20"><span>20</span></label>
+        </div>
+      </fieldset>
+      <div id="odds"></div>
+      <p class="error" role="alert" id="door-error"></p>
+      <button class="main" name="with" value="guests">Dine with four computer guests</button>
+      <button name="with" value="friends">Lay a table for friends</button>
+    </form>
+    <div class="more">
+    <form id="join">
+      <label for="code">Invited? Enter the code of the table</label>
+      <div class="row"><input id="code" maxlength="5" autocapitalize="characters" autocomplete="off" required>
+      <button>Find the table</button></div>
+    </form>
+    <p class="small links"><button type="button" class="link" data-open="rules">How it works</button>
+      <button type="button" class="link" data-open="limits">My limits</button>
+      <button type="button" class="link" data-open="pocket">My pocket</button></p>
+    <p class="small">For adults. Play coins cannot be bought or sold.</p>
+    </div>
+  </section>
+</main>
+
+<main id="lobby" hidden>
+  <section class="bill wide">
+    <div class="story"><h1>The table is laid</h1>
+    <p>Send your friends this code: <strong class="code" id="lobby-code"></strong></p>
+    <p class="row"><button id="copy">Copy the link</button><span id="copied" role="status"></span></p>
+    <h2>At the table</h2>
+    <ol id="chairs"></ol>
+    <button id="add-guest">Add a computer guest</button></div>
+    <div class="lay"><div id="lobby-stake"></div>
+    <form id="sit">
+      <label for="sit-name">What shall we call you?</label>
+      <input id="sit-name" maxlength="18" autocomplete="nickname" required>
+      <p class="error" role="alert" id="sit-error"></p>
+      <button class="main">Sit down</button>
+    </form>
+    <button class="main" id="start">Light the candle</button>
+    <p id="lobby-wait"></p>
+    <button class="link" id="lobby-leave">Leave this table</button></div>
+  </section>
+</main>
+
+<div id="supper" hidden>
+  <header>
+    <strong class="brand">Thieves' Supper</strong>
+    <span id="course" aria-label="Round"></span>
+    <nav>
+      <button class="link" data-open="rules">Rules</button>
+      <button class="link" data-open="pocket">My pocket</button>
+      <button class="link" data-open="limits">Limits</button>
+      <button class="link" id="sound" aria-pressed="true">Sound on</button>
+      <button class="link" id="leave">Leave</button>
+    </nav>
+  </header>
+  <section id="stage">
+    <div id="table"><div id="cloth"></div><div id="middle"></div><div id="plates"></div></div>
+    <div id="now">
+      <p id="say-now" role="status"></p>
+      <p id="whisper"></p>
+      <div id="acts"></div>
+      <div id="clock" aria-hidden="true"><i></i></div>
+    </div>
+    <div id="after" hidden></div>
+  </section>
+  <aside>
+    <div id="marks"></div>
+    <div id="talk" role="log" aria-label="Table talk" tabindex="0"></div>
+    <form id="speak"><label for="line" class="hidden">Say something to the table</label>
+      <input id="line" maxlength="280" autocomplete="off" placeholder="Say something to the table">
+      <button>Say it</button></form>
+  </aside>
+</div>
+
+<div id="dark" hidden role="dialog" aria-modal="true" aria-labelledby="dark-title">
+  <div class="smoke"></div>
+  <div class="inner">
+    <h2 id="dark-title">The candle is out</h2>
+    <p id="dark-text"></p>
+    <div id="dark-choice">
+      <div class="two"><button id="still">Keep still</button><button id="take">Take the purse</button></div>
+      <label for="note">Leave an unsigned note on the table (optional)</label>
+      <input id="note" maxlength="100" autocomplete="off">
+    </div>
+    <p id="dark-wait" role="status"></p>
+  </div>
+</div>
+
+<dialog id="rules" aria-labelledby="rules-title">
+  <h2 id="rules-title" tabindex="-1" autofocus>How it works</h2>
+  <ol>
+    <li>Everyone puts in the same stake. It makes five purses, one for each round.</li>
+    <li>The candle goes out. In secret, you keep still or take the purse. You can also leave a note.</li>
+    <li>If <b>nobody</b> took it, it goes into the common pot. If <b>one</b> did, it is gone. If <b>two or
+      more</b> reached for it, their hands met: nobody has it and it joins the next purse.</li>
+    <li>A thief always leaves a <b>mark</b>, like a fingerprint. The same hand leaves the same mark.</li>
+    <li>After a theft, everyone points at someone. Whoever has the most votes, at least two, is searched and
+      must show their mark. A tie searches nobody.</li>
+    <li>If the mark fits, all their loot goes back into the pot and they get no share. If not, they are
+      clean. But now everyone knows their mark, so they can never steal unseen again.</li>
+    <li>After round five, everyone who was not caught shares the pot. A thief who was not caught keeps the
+      loot as well, and may prove it, or never tell.</li>
+  </ol>
+  <h3>What the house takes</h3>
+  <p>Nothing. All stakes are paid out again to the last coin. No dice, no shuffling: only people decide.</p>
+  <h3>Why nobody can find out</h3>
+  <p>In the dark, every browser at the table sends one scrambled slip, whether you took the purse or not.
+    Only all slips together can be read, and they say "it was one of us" without saying who. Your browser
+    checks this again after each round. If all the others at the table joined forces against you, they could
+    work it out. At least two other people who do not is enough for a real secret.</p>
+  <p>The coins are Monero, on a private chain where they are worth nothing. Monero hides who
+    pays whom, so the loot cannot be followed after supper. With most other coins, spending it would give
+    the thief away.</p>
+  <p>Playing with friends? Read the <b>table words</b> shown before the start to each other. If everyone has the
+    same words, nobody sits between you and the others, not even the server.</p>
+  <h3>The computer guests</h3>
+  <p>They are simple programs, marked <span class="tag">computer</span>. They see only what you see. Each has
+    a nervous habit that shows more often when they are guilty. Whoever
+    runs this game also runs them, so their secrets are not hidden from it. And if you dine with computer
+    guests only, "all the others" are its programs: it does not work out what you did, but it could.</p>
+  <button data-close>Close</button>
+</dialog>
+
+<dialog id="pocket" aria-labelledby="pocket-title">
+  <h2 id="pocket-title" tabindex="-1" autofocus>My pocket</h2>
+  <p>Only this browser knows what is in here. Make sure nobody is looking over your shoulder.</p>
+  <div id="pocket-list"></div>
+  <button data-close>Close</button>
+</dialog>
+
+<dialog id="limits" aria-labelledby="limits-title">
+  <h2 id="limits-title" tabindex="-1" autofocus>My limits</h2>
+  <p>You set these for yourself. A stricter limit counts at once, a looser one only after 24 hours.</p>
+  <form id="limits-form"></form>
+  <p>If a game stops being fun, stop. If stopping is hard, talk to someone you trust or to a gambling helpline
+    in your country.</p>
+  <button data-close>Close</button>
+</dialog>
+</body>
+</html>

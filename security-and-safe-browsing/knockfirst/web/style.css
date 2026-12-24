@@ -1,0 +1,85 @@
+:root { --sand: #f0dcc3; --ink: #2b1710; --brick: #b8412f; --teal: #1d6b66; --cream: #fff8ea; --lamp: #ffc94d; --plum: #6a35c9; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--sand); color: var(--ink); font: 18px/1.5 "Liberation Sans", "Nimbus Sans", Arial, sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 1.3rem 1.5rem 3rem; }
+h1, h2 { font-family: Rockwell, "Roboto Slab", "DejaVu Serif", "Bitstream Vera Serif", Georgia, serif; line-height: 1.08; margin: 0; }
+h1 { font-size: clamp(2.2rem, 5.6vw, 4.3rem); letter-spacing: -.045em; }
+h2 { font-size: 1.55rem; letter-spacing: -.02em; }
+p { margin: 0; }
+.lead { max-width: 47rem; font-size: 1.12rem; margin: .7rem 0 1.3rem; }
+
+.slip { background: var(--cream); border-radius: 4px 18px 18px 18px; padding: .6rem 1.1rem .7rem; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.slip small { display: block; font-size: .95rem; }
+.url { font-weight: 700; }
+.url span { transition: opacity .5s; }
+.url .gone { opacity: .55; text-decoration: line-through; }
+
+/* Every row of fronts stands on its own line of ground. */
+.street { --row: 218px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; margin: 0 0 1.1rem; position: relative;
+  background: repeating-linear-gradient(transparent 0 calc(var(--row) - 7px), var(--ink) calc(var(--row) - 7px) var(--row)); }
+.front { height: var(--row); padding: 0 0 7px; margin: 0 3px; min-width: 104px; max-width: 100%; border: 0; background: none; color: inherit; font: inherit; position: relative;
+  display: flex; align-items: flex-end; justify-content: center; perspective: 620px; perspective-origin: 50% 35%; }
+button.front { cursor: pointer; }
+button.front:disabled { cursor: default; color: inherit; }
+.face { display: block; width: 100%; transform-origin: 50% 100%; will-change: transform; }
+.roof { display: block; height: 38px; background: var(--paint); }
+.wall { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0 9px; justify-items: center; background: var(--paint); height: 134px; align-content: space-between; }
+.sign { grid-column: 1 / -1; background: var(--cream); font-weight: 700; font-size: 1.3rem; line-height: 1.1; padding: .45rem .55rem; width: 100%; text-align: center; white-space: pre-wrap; overflow-wrap: anywhere; border: 3px solid var(--ink); }
+.letter { display: inline-block; white-space: pre; }
+.window { width: 20px; height: 26px; background: var(--ink); align-self: start; margin-top: 8px; transition: background .5s; }
+.door { width: 36px; height: 60px; background: var(--ink); position: relative; perspective: 200px; transition: background .5s; align-self: end; }
+.leaf { position: absolute; inset: 0; background: var(--cream); border: 3px solid var(--ink); border-bottom: 0; transform-origin: 0 50%; }
+.leaf::after { content: ""; position: absolute; right: 4px; top: 50%; width: 5px; height: 5px; border-radius: 50%; background: var(--ink); }
+.look0 { --paint: var(--brick); } .look0 .roof { clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+.look1 { --paint: var(--teal); } .look1 .roof { clip-path: polygon(0 100%, 0 55%, 18% 55%, 18% 25%, 36% 25%, 36% 0, 64% 0, 64% 25%, 82% 25%, 82% 55%, 100% 55%, 100% 100%); }
+.look2 { --paint: #d99a5b; } .look2 .roof { clip-path: ellipse(50% 100% at 50% 100%); }
+button.front:not(:disabled):hover .sign { background: var(--lamp); }
+.lit .door, .lit .window { background: var(--lamp); }
+/* Name and ending are one building with one door. */
+.found .front { margin: 0; min-width: 0; }
+.front.joined-left { margin-left: -1px; }
+.joined-left .sign { border-left: 0; padding-left: 0; text-align: left; }
+.joined-right .sign { border-right: 0; padding-right: 0; }
+.joined-left .wall { grid-template-columns: auto; }
+.joined-left .door, .joined-left .door + .window { display: none; }
+.joined-left .window { margin-bottom: 26px; }
+.found .sign { font-size: 1.7rem; }
+.hangs { color: var(--brick); transform-origin: 0 30%; margin: 0 .12em 0 .06em; }
+.dust { position: absolute; bottom: 5px; left: -4px; right: -4px; height: 24px; opacity: 0; pointer-events: none;
+  background: radial-gradient(circle at 14% 80%, var(--cream) 0 13px, transparent 14px), radial-gradient(circle at 38% 90%, var(--cream) 0 9px, transparent 10px), radial-gradient(circle at 66% 90%, var(--cream) 0 11px, transparent 12px), radial-gradient(circle at 90% 80%, var(--cream) 0 13px, transparent 14px); }
+
+.talk { min-height: 9.5rem; max-width: 46rem; outline: none; }
+.talk h2 { font-size: 1.9rem; margin-bottom: .6rem; overflow-wrap: anywhere; }
+.talk p { margin-bottom: .8rem; }
+.do { display: flex; flex-wrap: wrap; gap: .6rem; }
+.b { font: 700 1.05rem/1.25 "Liberation Sans", Arial, sans-serif; background: var(--ink); color: #fff; border: 3px solid var(--ink); padding: .65rem 1.05rem; cursor: pointer; text-align: left; overflow-wrap: anywhere; }
+.b.o { background: none; color: var(--ink); }
+.b:hover { background: var(--lamp); color: var(--ink); }
+:focus-visible { outline: 4px solid var(--plum); outline-offset: 2px; }
+.talk:focus-visible { outline: none; }
+textarea { display: block; width: 100%; font: inherit; padding: .7rem; border: 3px solid var(--ink); background: var(--cream); color: var(--ink); margin: .3rem 0 .8rem; border-radius: 0; }
+label { font-weight: 700; }
+
+.lesson { margin-top: 2.6rem; }
+.lesson p { max-width: 46rem; margin: .6rem 0; }
+.lesson .street { margin: 1.2rem 0 1rem; }
+.walker { position: absolute; left: 0; top: 0; width: 26px; height: 58px; pointer-events: none; fill: var(--plum); stroke: var(--cream); stroke-width: 2; overflow: visible; }
+.foot { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem; margin-top: 2.6rem; }
+.foot p { margin-top: .5rem; }
+
+@media (max-width: 700px) {
+  main { padding: .9rem .9rem 2.5rem; }
+  .lead { font-size: 1.05rem; line-height: 1.42; margin: .5rem 0 .9rem; }
+  .street { --row: 164px; }
+  .roof { height: 26px; }
+  .wall { height: 108px; }
+  .front { min-width: 82px; margin: 0 2px; }
+  .sign { font-size: 1.08rem; padding: .35rem .4rem; }
+  .found .sign { font-size: 1.3rem; }
+  .door { width: 28px; height: 46px; }
+  .window { width: 14px; height: 20px; }
+  .joined-left .window { margin-bottom: 18px; }
+  .talk h2 { font-size: 1.55rem; }
+  .foot { grid-template-columns: 1fr; gap: 1.6rem; }
+}

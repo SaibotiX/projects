@@ -1,0 +1,93 @@
+# twominds
+
+A chat for a person who cannot decide between two things: they put a small purse of Monero behind the question, and whoever changes their mind is paid for every step it moves, whichever way. It runs as a local website.
+
+> **Unfinished.** It works only as practice, with worthless coins on a private Monero chain on your own computer. A real wallet cannot be connected, and other people cannot reach the site.
+
+## What it does
+
+- The asker writes a question with two answers and fills a purse. The conversation is drawn on two colours, and the border between them is the asker's mind. They drag it when a message moves them, and the writer of that message has earned those steps.
+- The purse has 100 steps. A move caused by a message pays its writer one step per percent, until the 100 are gone. A move caused by something else pays nobody.
+- At the end the whole purse is split by the steps earned. If nobody moved the asker, the asker names a writer who gets it; if time runs out, all writers share it. It returns only if nobody wrote. So the asker saves nothing by hiding that they were moved.
+- "Not true" cancels what a message earned and frees its steps.
+- The asker can put people out. Anybody can hide a person for themselves, leave with their words, or report a message to the host.
+- Before anybody writes, the site shows a signed proof that the purse is there. Writers are paid to a Monero address, without a name or account.
+- Afterwards the asker can write down how it turned out.
+- Without any Monero, the first page lets a visitor try the needle on themselves.
+- A seat is a random key in the browser; the server stores only its hash. No access log is written, and no other server is contacted.
+- Two rooms with scripted people are played at the first start. Everything scripted is labelled as such.
+
+Limits:
+
+- The host holds the purse and can read every room.
+- An asker can write under a second name and pay themselves, and nobody can see that. A writer can hold back an argument to swing the needle twice.
+- Questions about ending or harming a life are refused with a pointer to a helpline. This is a word list in English and German and will miss some.
+- Holding other people's money may need a licence, and an open site needs moderators.
+- Never tested: browsers other than Firefox, a real phone, a screen reader, many people at once, a stop in the middle of a payment, a payment code read by a real wallet.
+
+## Requirements
+
+- Python 3.12. No packages to install.
+- The Monero command line tools: a folder that holds `monerod` and `monero-wallet-rpc`.
+- Five free ports on 127.0.0.1, 28450 to 28454 by default.
+- A browser with JavaScript.
+
+## Install
+
+```sh
+git clone https://github.com/SaibotiX/projects.git && cd projects/communication-and-chats/twominds
+```
+
+Download the Monero command line tools from https://www.getmonero.org/downloads/ and unpack them.
+
+## Usage
+
+```sh
+MONERO_DIR=/path/to/monero python3 start.py            # start, then open http://127.0.0.1:28450/
+MONERO_DIR=/path/to/monero python3 start.py --fresh    # the same, with a new chain and new rooms
+```
+
+- The first start mines a chain and plays the two scripted rooms; that takes half a minute, or a few minutes on a busy computer.
+- The link to the host's page, with its key, is printed at the start. Reports arrive there.
+- To fill a purse or be paid, use the practice buttons on the site; the coins are worthless.
+- Add `?seat=x` to the address to take a second seat in the same browser.
+- Ctrl+C stops everything, the Monero programs included.
+
+Tests, one to eight minutes, with a private chain on ports 28460 to 28464:
+
+```sh
+MONERO_DIR=/path/to/monero python3 -m unittest discover -s tests
+```
+
+## Configuration
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `MONERO_DIR` | `../../.tools/monero`, seen from this folder; set it | environment variable: folder with `monerod` and `monero-wallet-rpc` |
+| `--port` | `28450` | port of the website; the next four are used by Monero |
+| `--data` | `data/` in the repository | rooms, chain and wallets |
+| `--fresh` | off | throws the rooms and the chain in the data folder away first |
+
+## Third-party
+
+Two parts are included in the repository and keep their own licenses: `vendor/segno/` ([license](vendor/segno-1.6.6.dist-info/licenses/LICENSE)) and the typeface `web/bricolage.woff2` ([license](web/bricolage-OFL.txt)). Monero is not included.
+
+| Name | Link | License |
+| --- | --- | --- |
+| Bricolage Grotesque | https://github.com/ateliertriay/bricolage | OFL-1.1; copyright 2022 The Bricolage Grotesque Project Authors |
+| Monero (`monerod`, `monero-wallet-rpc`; not included) | https://github.com/monero-project/monero | BSD-3-Clause |
+| Segno 1.6.6 | https://github.com/heuer/segno | BSD-3-Clause; copyright (c) 2016 - 2025, Lars Heuer |
+
+## AI-generated
+
+Every line of code in this repository, except the third-party components listed above, was generated by AI.
+
+## Disclaimer
+
+This project is not maintained. Issues, pull requests and questions will not be answered, and no updates are planned.
+It is provided as is, without warranty of any kind. You use it entirely at your own risk and are solely responsible for how you use it, including compliance with all laws, terms of service and licenses that apply to you. SaibotiX accepts no liability for any damage, loss or legal consequence arising from its use.
+Names of third-party projects, products and services are used only to identify them. This project is not affiliated with or endorsed by any of them.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Third-party components keep their own licenses as listed above.

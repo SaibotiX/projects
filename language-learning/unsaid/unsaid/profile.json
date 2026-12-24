@@ -1,0 +1,1992 @@
+{
+ "registers": {
+  "talk": {
+   "past-simple": [
+    0.0253719,
+    2.705
+   ],
+   "present-progressive": [
+    0.0064024,
+    2.004
+   ],
+   "past-progressive": [
+    0.0016303,
+    1.484
+   ],
+   "perfect": [
+    0.004874,
+    1.484
+   ],
+   "present-perfect": [
+    0.0043475,
+    1.484
+   ],
+   "past-perfect": [
+    0.0005265,
+    0.331
+   ],
+   "perfect-progressive": [
+    0.0005095,
+    0.447
+   ],
+   "will": [
+    0.0039399,
+    1.484
+   ],
+   "going-to": [
+    0.0027172,
+    1.099
+   ],
+   "would": [
+    0.0033795,
+    1.099
+   ],
+   "could": [
+    0.0011888,
+    2.004
+   ],
+   "should": [
+    0.0010529,
+    0.603
+   ],
+   "may-might": [
+    0.0008661,
+    1.099
+   ],
+   "modal-perfect": [
+    0.0005944,
+    0.447
+   ],
+   "have-to": [
+    0.0013246,
+    2.705
+   ],
+   "used-to": [
+    0.0001868,
+    0.135
+   ],
+   "passive": [
+    0.0052476,
+    3.651
+   ],
+   "negation": [
+    0.0120236,
+    4.929
+   ],
+   "do-emphasis": [
+    0.0005944,
+    1.484
+   ],
+   "imperative": [
+    0.0052306,
+    1.484
+   ],
+   "relative-clause": [
+    0.0129916,
+    22.104
+   ],
+   "relative-without-pronoun": [
+    0.005808,
+    180.634
+   ],
+   "relative-which-who": [
+    0.0028531,
+    2.705
+   ],
+   "relative-where": [
+    0.0004925,
+    2.004
+   ],
+   "if-clause": [
+    0.0030399,
+    2.705
+   ],
+   "unreal-if": [
+    0.0002038,
+    0.245
+   ],
+   "because-clause": [
+    0.0025813,
+    2.004
+   ],
+   "concession-clause": [
+    0.0003397,
+    22.104
+   ],
+   "when-clause": [
+    0.0022587,
+    4.929
+   ],
+   "time-clause": [
+    0.001019,
+    3.651
+   ],
+   "that-clause": [
+    0.0036343,
+    3.651
+   ],
+   "bare-that-clause": [
+    0.0103084,
+    6.655
+   ],
+   "question-inside-sentence": [
+    0.0013586,
+    3.651
+   ],
+   "whether-clause": [
+    0.0001359,
+    180.634
+   ],
+   "purpose-infinitive": [
+    0.0021058,
+    8.984
+   ],
+   "noun-infinitive": [
+    0.0015114,
+    3.651
+   ],
+   "verb-object-infinitive": [
+    0.0012737,
+    1.484
+   ],
+   "make-let-do": [
+    0.0018511,
+    0.814
+   ],
+   "verb-ing": [
+    0.0016303,
+    12.128
+   ],
+   "preposition-ing": [
+    0.0038041,
+    3.651
+   ],
+   "ing-clause": [
+    0.0011548,
+    180.634
+   ],
+   "reduced-clause": [
+    0.0024285,
+    2.004
+   ],
+   "ing-subject": [
+    0.0002378,
+    0.331
+   ],
+   "there-is": [
+    0.0032946,
+    2.705
+   ],
+   "it-is-to": [
+    0.0005944,
+    1.484
+   ],
+   "comparative": [
+    0.0039399,
+    2.705
+   ],
+   "than-clause": [
+    0.000951,
+    1.484
+   ],
+   "superlative": [
+    0.0023606,
+    2.004
+   ],
+   "possessive-s": [
+    0.0020039,
+    1.484
+   ],
+   "reflexive": [
+    0.0006114,
+    0.814
+   ],
+   "one-ones": [
+    0.0012567,
+    0.603
+   ],
+   "indefinite-article": [
+    0.0230623,
+    16.373
+   ],
+   "definite-article": [
+    0.037973,
+    6.655
+   ],
+   "phrasal-verb": [
+    0.00484,
+    4.929
+   ],
+   "two-objects": [
+    0.0014945,
+    2.004
+   ],
+   "question": [
+    0.0108009,
+    1.484
+   ],
+   "wh-question": [
+    0.0035154,
+    1.099
+   ],
+   "stranded-preposition": [
+    0.0012737,
+    1.484
+   ],
+   "word:about": [
+    0.0034814,
+    3.651
+   ],
+   "word:after": [
+    0.0006114,
+    2.004
+   ],
+   "word:again": [
+    0.0005774,
+    2.004
+   ],
+   "word:all": [
+    0.0041268,
+    54.383
+   ],
+   "word:also": [
+    0.0013077,
+    0.603
+   ],
+   "word:an": [
+    0.0021398,
+    4.929
+   ],
+   "word:and": [
+    0.028174,
+    8.984
+   ],
+   "word:another": [
+    0.0007133,
+    4.929
+   ],
+   "word:any": [
+    0.0009001,
+    1.484
+   ],
+   "word:are": [
+    0.0041607,
+    4.929
+   ],
+   "word:around": [
+    0.0009171,
+    1.484
+   ],
+   "word:as": [
+    0.0041947,
+    2.004
+   ],
+   "word:at": [
+    0.0040079,
+    6.655
+   ],
+   "word:back": [
+    0.0012567,
+    4.929
+   ],
+   "word:be": [
+    0.0040758,
+    2.004
+   ],
+   "word:because": [
+    0.0030569,
+    2.004
+   ],
+   "word:been": [
+    0.0018681,
+    1.484
+   ],
+   "word:before": [
+    0.0005944,
+    6.655
+   ],
+   "word:being": [
+    0.0004585,
+    1.099
+   ],
+   "word:but": [
+    0.0062835,
+    8.984
+   ],
+   "word:by": [
+    0.00197,
+    2.705
+   ],
+   "word:can": [
+    0.0037701,
+    2.705
+   ],
+   "word:could": [
+    0.0011888,
+    2.004
+   ],
+   "word:did": [
+    0.0022926,
+    1.484
+   ],
+   "word:do": [
+    0.0055363,
+    6.655
+   ],
+   "word:does": [
+    0.0008321,
+    0.603
+   ],
+   "word:down": [
+    0.0012737,
+    0.603
+   ],
+   "word:even": [
+    0.0011208,
+    2.705
+   ],
+   "word:every": [
+    0.0006114,
+    1.484
+   ],
+   "word:for": [
+    0.0067591,
+    29.84
+   ],
+   "word:from": [
+    0.0026153,
+    2.004
+   ],
+   "word:had": [
+    0.0004925,
+    0.331
+   ],
+   "word:has": [
+    0.0007982,
+    0.603
+   ],
+   "word:have": [
+    0.001987,
+    1.484
+   ],
+   "word:here": [
+    0.001987,
+    0.603
+   ],
+   "word:how": [
+    0.0025644,
+    2.705
+   ],
+   "word:if": [
+    0.0033795,
+    2.705
+   ],
+   "word:in": [
+    0.0142993,
+    4.929
+   ],
+   "word:into": [
+    0.0013246,
+    1.484
+   ],
+   "word:is": [
+    0.010682,
+    3.651
+   ],
+   "word:just": [
+    0.0054514,
+    2.004
+   ],
+   "word:like": [
+    0.0061477,
+    1.099
+   ],
+   "word:might": [
+    0.0004755,
+    0.814
+   ],
+   "word:more": [
+    0.0007472,
+    2.004
+   ],
+   "word:no": [
+    0.001002,
+    4.929
+   ],
+   "word:not": [
+    0.0046702,
+    8.984
+   ],
+   "word:now": [
+    0.0024795,
+    1.484
+   ],
+   "word:of": [
+    0.0192752,
+    6.655
+   ],
+   "word:off": [
+    0.0006453,
+    3.651
+   ],
+   "word:on": [
+    0.0073365,
+    4.929
+   ],
+   "word:only": [
+    0.0006453,
+    180.634
+   ],
+   "word:or": [
+    0.0036003,
+    2.705
+   ],
+   "word:out": [
+    0.002921,
+    8.984
+   ],
+   "word:over": [
+    0.0021398,
+    0.814
+   ],
+   "word:should": [
+    0.0010529,
+    0.603
+   ],
+   "word:so": [
+    0.0090007,
+    2.004
+   ],
+   "word:some": [
+    0.0023606,
+    2.705
+   ],
+   "word:something": [
+    0.0011718,
+    1.484
+   ],
+   "word:still": [
+    0.0006453,
+    0.814
+   ],
+   "word:than": [
+    0.000951,
+    1.484
+   ],
+   "word:that": [
+    0.0190714,
+    8.984
+   ],
+   "word:the": [
+    0.037973,
+    6.655
+   ],
+   "word:then": [
+    0.0031248,
+    1.484
+   ],
+   "word:there": [
+    0.0055533,
+    2.004
+   ],
+   "word:these": [
+    0.0018681,
+    2.705
+   ],
+   "word:this": [
+    0.0093913,
+    2.705
+   ],
+   "word:those": [
+    0.0012058,
+    3.651
+   ],
+   "word:through": [
+    0.0005265,
+    1.099
+   ],
+   "word:to": [
+    0.0227566,
+    12.128
+   ],
+   "word:too": [
+    0.0007982,
+    0.603
+   ],
+   "word:up": [
+    0.0027851,
+    1.484
+   ],
+   "word:very": [
+    0.0015794,
+    0.814
+   ],
+   "word:was": [
+    0.0071666,
+    2.004
+   ],
+   "word:well": [
+    0.0009171,
+    1.099
+   ],
+   "word:were": [
+    0.0014945,
+    1.099
+   ],
+   "word:what": [
+    0.0061816,
+    6.655
+   ],
+   "word:when": [
+    0.0023436,
+    2.004
+   ],
+   "word:where": [
+    0.0013246,
+    3.651
+   ],
+   "word:which": [
+    0.0021398,
+    1.484
+   ],
+   "word:who": [
+    0.0016133,
+    1.484
+   ],
+   "word:will": [
+    0.001953,
+    0.603
+   ],
+   "word:with": [
+    0.0055193,
+    6.655
+   ],
+   "word:would": [
+    0.0025134,
+    1.099
+   ]
+  },
+  "notes": {
+   "past-simple": [
+    0.0234751,
+    1.099
+   ],
+   "present-progressive": [
+    0.0033188,
+    1.484
+   ],
+   "past-progressive": [
+    0.0011049,
+    0.814
+   ],
+   "perfect": [
+    0.0065609,
+    2.705
+   ],
+   "present-perfect": [
+    0.0056693,
+    2.004
+   ],
+   "past-perfect": [
+    0.0008873,
+    0.447
+   ],
+   "perfect-progressive": [
+    0.0003199,
+    0.603
+   ],
+   "will": [
+    0.0055883,
+    2.004
+   ],
+   "going-to": [
+    0.0005247,
+    0.447
+   ],
+   "would": [
+    0.0036686,
+    2.705
+   ],
+   "could": [
+    0.0016338,
+    1.099
+   ],
+   "should": [
+    0.0013736,
+    1.099
+   ],
+   "may-might": [
+    0.0014504,
+    1.484
+   ],
+   "modal-perfect": [
+    0.0005802,
+    0.447
+   ],
+   "have-to": [
+    0.0011859,
+    1.484
+   ],
+   "used-to": [
+    0.000128,
+    0.447
+   ],
+   "passive": [
+    0.0077297,
+    4.929
+   ],
+   "negation": [
+    0.0087237,
+    3.651
+   ],
+   "do-emphasis": [
+    0.0004863,
+    0.603
+   ],
+   "imperative": [
+    0.0066931,
+    0.814
+   ],
+   "relative-clause": [
+    0.0110571,
+    6.655
+   ],
+   "relative-without-pronoun": [
+    0.0045687,
+    2.705
+   ],
+   "relative-which-who": [
+    0.0033018,
+    2.004
+   ],
+   "relative-where": [
+    0.0003669,
+    12.128
+   ],
+   "if-clause": [
+    0.0037454,
+    2.705
+   ],
+   "unreal-if": [
+    0.0002005,
+    0.603
+   ],
+   "because-clause": [
+    0.0008105,
+    1.099
+   ],
+   "concession-clause": [
+    0.0004394,
+    1.099
+   ],
+   "when-clause": [
+    0.0023164,
+    2.705
+   ],
+   "time-clause": [
+    0.0017277,
+    2.705
+   ],
+   "that-clause": [
+    0.0045517,
+    3.651
+   ],
+   "bare-that-clause": [
+    0.0057675,
+    2.705
+   ],
+   "question-inside-sentence": [
+    0.0009044,
+    1.484
+   ],
+   "whether-clause": [
+    0.0002048,
+    0.603
+   ],
+   "purpose-infinitive": [
+    0.0032975,
+    3.651
+   ],
+   "noun-infinitive": [
+    0.0026363,
+    4.929
+   ],
+   "verb-object-infinitive": [
+    0.0014163,
+    3.651
+   ],
+   "make-let-do": [
+    0.0015613,
+    0.814
+   ],
+   "verb-ing": [
+    0.0013565,
+    1.099
+   ],
+   "preposition-ing": [
+    0.0042787,
+    12.128
+   ],
+   "ing-clause": [
+    0.0011902,
+    3.651
+   ],
+   "reduced-clause": [
+    0.0039673,
+    2.705
+   ],
+   "ing-subject": [
+    0.0003797,
+    0.447
+   ],
+   "there-is": [
+    0.0020561,
+    1.484
+   ],
+   "it-is-to": [
+    0.0009811,
+    2.004
+   ],
+   "comparative": [
+    0.0040739,
+    1.484
+   ],
+   "than-clause": [
+    0.0011262,
+    2.705
+   ],
+   "superlative": [
+    0.0032335,
+    2.004
+   ],
+   "possessive-s": [
+    0.0034681,
+    0.814
+   ],
+   "reflexive": [
+    0.0007081,
+    0.814
+   ],
+   "one-ones": [
+    0.0006825,
+    0.814
+   ],
+   "indefinite-article": [
+    0.0237139,
+    12.128
+   ],
+   "definite-article": [
+    0.0499064,
+    8.984
+   ],
+   "phrasal-verb": [
+    0.0040398,
+    2.705
+   ],
+   "two-objects": [
+    0.0019367,
+    2.004
+   ],
+   "question": [
+    0.004846,
+    0.603
+   ],
+   "wh-question": [
+    0.00122,
+    0.814
+   ],
+   "stranded-preposition": [
+    0.000593,
+    4.929
+   ],
+   "word:about": [
+    0.0023974,
+    1.484
+   ],
+   "word:after": [
+    0.00122,
+    2.705
+   ],
+   "word:again": [
+    0.0006441,
+    0.814
+   ],
+   "word:all": [
+    0.0029776,
+    2.705
+   ],
+   "word:also": [
+    0.0017575,
+    2.705
+   ],
+   "word:an": [
+    0.0028027,
+    6.655
+   ],
+   "word:and": [
+    0.0271565,
+    12.128
+   ],
+   "word:another": [
+    0.0006399,
+    2.705
+   ],
+   "word:any": [
+    0.001813,
+    2.004
+   ],
+   "word:are": [
+    0.0054518,
+    2.705
+   ],
+   "word:around": [
+    0.0006825,
+    1.099
+   ],
+   "word:as": [
+    0.0052129,
+    3.651
+   ],
+   "word:at": [
+    0.0045431,
+    6.655
+   ],
+   "word:back": [
+    0.0010622,
+    1.099
+   ],
+   "word:be": [
+    0.0060362,
+    3.651
+   ],
+   "word:because": [
+    0.0010963,
+    1.484
+   ],
+   "word:been": [
+    0.0018727,
+    1.484
+   ],
+   "word:before": [
+    0.0009726,
+    2.004
+   ],
+   "word:being": [
+    0.0007465,
+    1.099
+   ],
+   "word:but": [
+    0.0041379,
+    4.929
+   ],
+   "word:by": [
+    0.0036388,
+    2.705
+   ],
+   "word:can": [
+    0.0034511,
+    2.004
+   ],
+   "word:could": [
+    0.0016338,
+    1.099
+   ],
+   "word:did": [
+    0.0011475,
+    0.603
+   ],
+   "word:do": [
+    0.0030458,
+    1.484
+   ],
+   "word:does": [
+    0.0008148,
+    1.099
+   ],
+   "word:down": [
+    0.0005716,
+    0.603
+   ],
+   "word:even": [
+    0.0011774,
+    0.814
+   ],
+   "word:every": [
+    0.0005076,
+    0.814
+   ],
+   "word:for": [
+    0.0102679,
+    8.984
+   ],
+   "word:from": [
+    0.0037668,
+    6.655
+   ],
+   "word:had": [
+    0.000866,
+    0.447
+   ],
+   "word:has": [
+    0.0020007,
+    1.099
+   ],
+   "word:have": [
+    0.0034042,
+    2.004
+   ],
+   "word:here": [
+    0.0010451,
+    0.814
+   ],
+   "word:how": [
+    0.0013864,
+    1.099
+   ],
+   "word:if": [
+    0.0039886,
+    2.705
+   ],
+   "word:in": [
+    0.0171232,
+    4.929
+   ],
+   "word:into": [
+    0.0010451,
+    2.004
+   ],
+   "word:is": [
+    0.0108268,
+    4.929
+   ],
+   "word:just": [
+    0.0021372,
+    1.484
+   ],
+   "word:like": [
+    0.0014504,
+    1.099
+   ],
+   "word:might": [
+    0.0004522,
+    0.814
+   ],
+   "word:more": [
+    0.0007337,
+    0.603
+   ],
+   "word:no": [
+    0.0015485,
+    1.484
+   ],
+   "word:not": [
+    0.0055883,
+    4.929
+   ],
+   "word:now": [
+    0.0013949,
+    2.004
+   ],
+   "word:of": [
+    0.0206596,
+    3.651
+   ],
+   "word:off": [
+    0.0006271,
+    0.814
+   ],
+   "word:on": [
+    0.0072434,
+    4.929
+   ],
+   "word:only": [
+    0.0011688,
+    2.705
+   ],
+   "word:or": [
+    0.0039758,
+    2.705
+   ],
+   "word:out": [
+    0.002359,
+    2.004
+   ],
+   "word:over": [
+    0.0010409,
+    1.484
+   ],
+   "word:should": [
+    0.0013736,
+    1.099
+   ],
+   "word:so": [
+    0.0030032,
+    1.484
+   ],
+   "word:some": [
+    0.0019495,
+    2.705
+   ],
+   "word:something": [
+    0.0004991,
+    0.814
+   ],
+   "word:still": [
+    0.0007636,
+    1.484
+   ],
+   "word:than": [
+    0.0011219,
+    2.705
+   ],
+   "word:that": [
+    0.0111382,
+    4.929
+   ],
+   "word:the": [
+    0.0499448,
+    8.984
+   ],
+   "word:then": [
+    0.0012371,
+    1.484
+   ],
+   "word:there": [
+    0.0031994,
+    2.004
+   ],
+   "word:these": [
+    0.0011305,
+    1.099
+   ],
+   "word:this": [
+    0.0063007,
+    2.705
+   ],
+   "word:those": [
+    0.0006868,
+    1.099
+   ],
+   "word:through": [
+    0.0005631,
+    1.484
+   ],
+   "word:to": [
+    0.0284533,
+    29.84
+   ],
+   "word:too": [
+    0.0006911,
+    1.484
+   ],
+   "word:up": [
+    0.0020519,
+    2.004
+   ],
+   "word:very": [
+    0.0018301,
+    0.603
+   ],
+   "word:was": [
+    0.0060234,
+    0.814
+   ],
+   "word:well": [
+    0.0008958,
+    3.651
+   ],
+   "word:were": [
+    0.0018898,
+    0.603
+   ],
+   "word:what": [
+    0.0025425,
+    2.004
+   ],
+   "word:when": [
+    0.0020391,
+    1.484
+   ],
+   "word:where": [
+    0.0006825,
+    1.099
+   ],
+   "word:which": [
+    0.0019964,
+    2.004
+   ],
+   "word:who": [
+    0.0018812,
+    1.484
+   ],
+   "word:will": [
+    0.0045389,
+    1.484
+   ],
+   "word:with": [
+    0.0067486,
+    6.655
+   ],
+   "word:would": [
+    0.0034426,
+    2.705
+   ]
+  },
+  "prose": {
+   "past-simple": [
+    0.0226812,
+    1.099
+   ],
+   "present-progressive": [
+    0.0020456,
+    0.603
+   ],
+   "past-progressive": [
+    0.0007881,
+    0.331
+   ],
+   "perfect": [
+    0.0057601,
+    2.004
+   ],
+   "present-perfect": [
+    0.004491,
+    1.484
+   ],
+   "past-perfect": [
+    0.0012691,
+    0.331
+   ],
+   "perfect-progressive": [
+    0.000226,
+    0.603
+   ],
+   "will": [
+    0.0026714,
+    0.814
+   ],
+   "going-to": [
+    0.0002666,
+    0.331
+   ],
+   "would": [
+    0.0017443,
+    0.814
+   ],
+   "could": [
+    0.000904,
+    0.814
+   ],
+   "should": [
+    0.000933,
+    0.814
+   ],
+   "may-might": [
+    0.0014487,
+    0.603
+   ],
+   "modal-perfect": [
+    0.0005157,
+    0.447
+   ],
+   "have-to": [
+    0.0006085,
+    0.603
+   ],
+   "used-to": [
+    6.95e-05,
+    180.634
+   ],
+   "passive": [
+    0.0096601,
+    4.929
+   ],
+   "negation": [
+    0.0057311,
+    2.004
+   ],
+   "do-emphasis": [
+    0.0002318,
+    0.814
+   ],
+   "imperative": [
+    0.0046417,
+    0.447
+   ],
+   "relative-clause": [
+    0.010848,
+    6.655
+   ],
+   "relative-without-pronoun": [
+    0.0026656,
+    2.705
+   ],
+   "relative-which-who": [
+    0.0042708,
+    3.651
+   ],
+   "relative-where": [
+    0.0005621,
+    1.484
+   ],
+   "if-clause": [
+    0.0022194,
+    0.814
+   ],
+   "unreal-if": [
+    8.11e-05,
+    2.705
+   ],
+   "because-clause": [
+    0.0006432,
+    1.099
+   ],
+   "concession-clause": [
+    0.0005215,
+    0.814
+   ],
+   "when-clause": [
+    0.0023585,
+    3.651
+   ],
+   "time-clause": [
+    0.0013328,
+    2.004
+   ],
+   "that-clause": [
+    0.0042013,
+    2.004
+   ],
+   "bare-that-clause": [
+    0.0036218,
+    2.004
+   ],
+   "question-inside-sentence": [
+    0.0007012,
+    2.004
+   ],
+   "whether-clause": [
+    0.0001101,
+    12.128
+   ],
+   "purpose-infinitive": [
+    0.0028047,
+    6.655
+   ],
+   "noun-infinitive": [
+    0.002683,
+    3.651
+   ],
+   "verb-object-infinitive": [
+    0.0012285,
+    3.651
+   ],
+   "make-let-do": [
+    0.0007128,
+    0.814
+   ],
+   "verb-ing": [
+    0.0012749,
+    1.484
+   ],
+   "preposition-ing": [
+    0.0047866,
+    4.929
+   ],
+   "ing-clause": [
+    0.0018312,
+    2.705
+   ],
+   "reduced-clause": [
+    0.0059803,
+    4.929
+   ],
+   "ing-subject": [
+    0.0003535,
+    1.099
+   ],
+   "there-is": [
+    0.0017848,
+    1.099
+   ],
+   "it-is-to": [
+    0.0008461,
+    1.099
+   ],
+   "comparative": [
+    0.0049314,
+    2.004
+   ],
+   "than-clause": [
+    0.0013676,
+    2.004
+   ],
+   "superlative": [
+    0.0031176,
+    3.651
+   ],
+   "possessive-s": [
+    0.0051169,
+    2.004
+   ],
+   "reflexive": [
+    0.0008982,
+    0.603
+   ],
+   "one-ones": [
+    0.0003767,
+    1.484
+   ],
+   "indefinite-article": [
+    0.0246109,
+    22.104
+   ],
+   "definite-article": [
+    0.0613389,
+    12.128
+   ],
+   "phrasal-verb": [
+    0.002967,
+    1.099
+   ],
+   "two-objects": [
+    0.0005621,
+    2.004
+   ],
+   "question": [
+    0.0013444,
+    0.331
+   ],
+   "wh-question": [
+    0.0004694,
+    0.603
+   ],
+   "stranded-preposition": [
+    0.0003883,
+    2.004
+   ],
+   "word:about": [
+    0.0018196,
+    1.099
+   ],
+   "word:after": [
+    0.001327,
+    1.099
+   ],
+   "word:again": [
+    0.0004636,
+    1.099
+   ],
+   "word:all": [
+    0.0025208,
+    2.004
+   ],
+   "word:also": [
+    0.0017964,
+    2.705
+   ],
+   "word:an": [
+    0.0035407,
+    8.984
+   ],
+   "word:and": [
+    0.0295307,
+    12.128
+   ],
+   "word:another": [
+    0.0005737,
+    2.705
+   ],
+   "word:any": [
+    0.0008866,
+    2.705
+   ],
+   "word:are": [
+    0.0048329,
+    1.484
+   ],
+   "word:around": [
+    0.0007128,
+    0.814
+   ],
+   "word:as": [
+    0.0066351,
+    12.128
+   ],
+   "word:at": [
+    0.0045026,
+    2.705
+   ],
+   "word:back": [
+    0.0005853,
+    0.603
+   ],
+   "word:be": [
+    0.0043578,
+    2.705
+   ],
+   "word:because": [
+    0.0009156,
+    1.484
+   ],
+   "word:been": [
+    0.0018602,
+    1.484
+   ],
+   "word:before": [
+    0.0008229,
+    1.484
+   ],
+   "word:being": [
+    0.0006432,
+    1.484
+   ],
+   "word:but": [
+    0.0033321,
+    3.651
+   ],
+   "word:by": [
+    0.0053661,
+    4.929
+   ],
+   "word:can": [
+    0.0026888,
+    1.099
+   ],
+   "word:could": [
+    0.000904,
+    0.814
+   ],
+   "word:did": [
+    0.0008634,
+    0.331
+   ],
+   "word:do": [
+    0.0015183,
+    0.814
+   ],
+   "word:does": [
+    0.0005563,
+    1.484
+   ],
+   "word:down": [
+    0.0005389,
+    0.447
+   ],
+   "word:even": [
+    0.0011648,
+    1.484
+   ],
+   "word:every": [
+    0.0006258,
+    1.099
+   ],
+   "word:for": [
+    0.0080433,
+    8.984
+   ],
+   "word:from": [
+    0.0050531,
+    4.929
+   ],
+   "word:had": [
+    0.0012807,
+    0.245
+   ],
+   "word:has": [
+    0.0022136,
+    1.099
+   ],
+   "word:have": [
+    0.0024454,
+    1.099
+   ],
+   "word:here": [
+    0.0006258,
+    0.603
+   ],
+   "word:how": [
+    0.0011474,
+    0.814
+   ],
+   "word:if": [
+    0.0024107,
+    0.814
+   ],
+   "word:in": [
+    0.0224842,
+    6.655
+   ],
+   "word:into": [
+    0.0017501,
+    3.651
+   ],
+   "word:is": [
+    0.0096775,
+    2.705
+   ],
+   "word:just": [
+    0.0011706,
+    0.814
+   ],
+   "word:like": [
+    0.0011068,
+    1.099
+   ],
+   "word:might": [
+    0.000423,
+    0.603
+   ],
+   "word:more": [
+    0.0010199,
+    1.099
+   ],
+   "word:no": [
+    0.0012633,
+    1.484
+   ],
+   "word:not": [
+    0.0041839,
+    3.651
+   ],
+   "word:now": [
+    0.0011822,
+    1.099
+   ],
+   "word:of": [
+    0.0315995,
+    8.984
+   ],
+   "word:off": [
+    0.0005621,
+    0.331
+   ],
+   "word:on": [
+    0.0067452,
+    6.655
+   ],
+   "word:only": [
+    0.0010489,
+    6.655
+   ],
+   "word:or": [
+    0.0042882,
+    1.099
+   ],
+   "word:out": [
+    0.0014777,
+    0.814
+   ],
+   "word:over": [
+    0.0011474,
+    2.004
+   ],
+   "word:should": [
+    0.000933,
+    0.814
+   ],
+   "word:so": [
+    0.0017211,
+    2.004
+   ],
+   "word:some": [
+    0.0016515,
+    2.705
+   ],
+   "word:something": [
+    0.0004694,
+    0.331
+   ],
+   "word:still": [
+    0.0006316,
+    2.705
+   ],
+   "word:than": [
+    0.0013676,
+    2.004
+   ],
+   "word:that": [
+    0.011329,
+    2.705
+   ],
+   "word:the": [
+    0.0613389,
+    12.128
+   ],
+   "word:then": [
+    0.0011126,
+    1.484
+   ],
+   "word:there": [
+    0.0023237,
+    1.484
+   ],
+   "word:these": [
+    0.001414,
+    1.484
+   ],
+   "word:this": [
+    0.0051111,
+    2.705
+   ],
+   "word:those": [
+    0.0008634,
+    1.484
+   ],
+   "word:through": [
+    0.0007186,
+    1.099
+   ],
+   "word:to": [
+    0.0256482,
+    16.373
+   ],
+   "word:too": [
+    0.000423,
+    0.814
+   ],
+   "word:up": [
+    0.0015472,
+    1.484
+   ],
+   "word:very": [
+    0.0008518,
+    0.814
+   ],
+   "word:was": [
+    0.0056906,
+    0.814
+   ],
+   "word:well": [
+    0.0007939,
+    2.004
+   ],
+   "word:were": [
+    0.0021731,
+    1.099
+   ],
+   "word:what": [
+    0.0014719,
+    1.099
+   ],
+   "word:when": [
+    0.0020977,
+    2.004
+   ],
+   "word:where": [
+    0.0008692,
+    1.484
+   ],
+   "word:which": [
+    0.0025382,
+    2.705
+   ],
+   "word:who": [
+    0.0021731,
+    1.484
+   ],
+   "word:will": [
+    0.0023237,
+    0.603
+   ],
+   "word:with": [
+    0.006328,
+    6.655
+   ],
+   "word:would": [
+    0.0016921,
+    1.099
+   ]
+  }
+ },
+ "examples": {
+  "past-simple": [
+   "A la guerre c'est comme a la guerre!",
+   "Hope you enjoyed your weekend in Houston.",
+   "Inn touts a shower with dual shower heads, but only one worked."
+  ],
+  "present-progressive": [
+   "Or they weren't eyewitnesses and are just lying.",
+   "What you are doing is creating a service.",
+   "Mayko is relating to the Japanese."
+  ],
+  "past-progressive": [
+   "Cheese was falling off, so oily and greasy.",
+   "A little birdie told me that you were checking into tickets for Seoul.",
+   "My skylight was making a horrible noise when the wind blew."
+  ],
+  "perfect": [
+   "If you have been to the London Aquarium I would not even bother with this.",
+   "And has this changed from previous years?",
+   "The cabins have always been clean."
+  ],
+  "present-perfect": [
+   "If you have been to the London Aquarium I would not even bother with this.",
+   "And has this changed from previous years?",
+   "The cabins have always been clean."
+  ],
+  "past-perfect": [
+   "I also wish I'd applied for a scholarship.",
+   "Anyway, I'm sure I'd mentioned it before but yes she is a very smart girl.",
+   "Their Food was better then anything I had ever tasted."
+  ],
+  "perfect-progressive": [
+   "Recently she has been peeing A LOT.",
+   "I have been using Steele Electric for years.",
+   "But we've been looking at streamside communities."
+  ],
+  "will": [
+   "It is likely, but not certain, that they will be deported to Myanmar.",
+   "We had no choice but to stay but will take this as far as we can.",
+   "You will now become apart of the Mail Order business."
+  ],
+  "going-to": [
+   "What are we going to get her?",
+   "Are you going to be able to make the power VAR meeting on Thursday?",
+   "Def going to come back and try this place again."
+  ],
+  "would": [
+   "If you have been to the London Aquarium I would not even bother with this.",
+   "I would hesitate to recommend anyone.",
+   "For a hotel like this you would expect some form of free internet."
+  ],
+  "could": [
+   "What are some fun things I could do while in Japan?",
+   "Could you please ask Shanna to take this situation to Sharon tomorrow?",
+   "How could we make it settle in a new house."
+  ],
+  "should": [
+   "Should there be death penalty, for deliberate multiple murders?",
+   "It should be easily googled.",
+   "Is there anyone else we should tell?"
+  ],
+  "may-might": [
+   "Well, this may be an exception.",
+   "Sounds like we may actually get these documents executed early next week.",
+   "If everything is looking good you may add you betta to its new home."
+  ],
+  "modal-perfect": [
+   "I also wish I'd applied for a scholarship.",
+   "I should have asked for a jury.",
+   "Anyway, I'm sure I'd mentioned it before but yes she is a very smart girl."
+  ],
+  "have-to": [
+   "I thought I would have to wait until I went home to NYC.",
+   "I will have to move my weekly meeting to Tuesday.",
+   "I had to dig in a bag to find one nice feather, what a joke!"
+  ],
+  "used-to": [
+   "I used to live at Meadowrun and that was a nightmare."
+  ],
+  "passive": [
+   "It is likely, but not certain, that they will be deported to Myanmar.",
+   "I see that we are scheduled to have lunch today.",
+   "The deals are listed below."
+  ],
+  "negation": [
+   "The smokehouse can't be beat anywhere.",
+   "Don't give these guys a penny.",
+   "If you have been to the London Aquarium I would not even bother with this."
+  ],
+  "do-emphasis": [
+   "I do know that this will change the face of America.",
+   "I do like the shadow, though.",
+   "They do have a good selection of fabric and notions."
+  ],
+  "imperative": [
+   "The smokehouse can't be beat anywhere.",
+   "Attached please find the latest enovate risk policy.",
+   "If you have any other questions, please let me know."
+  ],
+  "relative-clause": [
+   "I am pleased with the service that i get at Luxe.",
+   "What are some fun things I could do while in Japan?",
+   "Please only reviews on the three I mentioned earlier."
+  ],
+  "relative-without-pronoun": [
+   "What are some fun things I could do while in Japan?",
+   "Please only reviews on the three I mentioned earlier.",
+   "Yes, you still have a few bugs, but that's going to be anywhere you go!"
+  ],
+  "relative-which-who": [
+   "I shall invite some people who work on electricity in my group to join me.",
+   "There's the market in Naha, which is great.",
+   "This particular chair is designed to help with back problems, which she has."
+  ],
+  "relative-where": [
+   "Those are just a few reasons why I love trail riding, competitive or not.",
+   "It's also got the website where the song has been uploaded.",
+   "Reporting from the town where Susan Polk's trial is going on."
+  ],
+  "if-clause": [
+   "If you have been to the London Aquarium I would not even bother with this.",
+   "If you have any other questions, please let me know.",
+   "If I was Rummy I'd send Posada to Iraq to blow things up there."
+  ],
+  "unreal-if": [
+   "If I was Rummy I'd send Posada to Iraq to blow things up there.",
+   "However, it certainly wouldn't hurt if you wanted to provide one.",
+   "Your vet would not prescribe them if they didn't think it would be helpful."
+  ],
+  "because-clause": [
+   "We elected to not do the EPM test because there was NO neurological signs.",
+   "We were told that we couldn't today because they were closing soon.",
+   "It may be a problem because the temperature is constantly changing."
+  ],
+  "concession-clause": [
+   "Fish are probably the easiest to take care of though.",
+   "Why is it stil doing this even though I don't have the other phone connected?",
+   "Sounds as though Eric has done very well as SMSU."
+  ],
+  "when-clause": [
+   "What are some fun things I could do while in Japan?",
+   "Let me know when you get the quotes from Pauline.",
+   "She is also nicer when we are both alone."
+  ],
+  "time-clause": [
+   "I thought I would have to wait until I went home to NYC.",
+   "I will have the EPM test done before treating.",
+   "Should have done research before you left."
+  ],
+  "that-clause": [
+   "I am hopeful that we are ready to prepare execution copies.",
+   "It is likely, but not certain, that they will be deported to Myanmar.",
+   "I see that we are scheduled to have lunch today."
+  ],
+  "bare-that-clause": [
+   "Hope you enjoyed your weekend in Houston.",
+   "I thought I would have to wait until I went home to NYC.",
+   "Strip mall asian it is not!"
+  ],
+  "question-inside-sentence": [
+   "How can I say such an abomination, ask you?",
+   "Could this be what your referencing?",
+   "Please review and let me know what you think."
+  ],
+  "whether-clause": [
+   "Let me know if that doesn't seem possible.",
+   "Please consider whether I might fit in your group.",
+   "For example, I would like to know if Rothko or Kline did any work on paper."
+  ],
+  "purpose-infinitive": [
+   "The staff is also just so pleasant to deal with.",
+   "If I was Rummy I'd send Posada to Iraq to blow things up there.",
+   "Please take a moment to read this."
+  ],
+  "noun-infinitive": [
+   "We had no choice but to stay but will take this as far as we can.",
+   "I was told to take my coffee to go if I wanted to finish it.",
+   "Is there any cheap way to give it a shine like I made it in a kiln?"
+  ],
+  "verb-object-infinitive": [
+   "Could you please ask Shanna to take this situation to Sharon tomorrow?",
+   "I started this page to help with my boredom.",
+   "I shall invite some people who work on electricity in my group to join me."
+  ],
+  "make-let-do": [
+   "If you have any other questions, please let me know.",
+   "How could we make it settle in a new house.",
+   "I just dont want to freak him out or make him feel uncomfortable."
+  ],
+  "verb-ing": [
+   "What you are doing is creating a service.",
+   "I see youre still recovering from the accident.",
+   "I'm talking soaking all the litter box and then some."
+  ],
+  "preposition-ing": [
+   "I look forward to hearing from you.",
+   "Do NOT feel guilty about taking them there.",
+   "Best of luck and very much looking forward to working together."
+  ],
+  "ing-clause": [
+   "Walking in the door you are made to feel happy and relaxed.",
+   "She worked with us for over a year, helping us find our perfect home.",
+   "Try googling it or type it into youtube you might get lucky."
+  ],
+  "reduced-clause": [
+   "Agel introduces an entirely new category of products called Gelceuticals.",
+   "I have sculpted the giraffe laying down.",
+   "Two young men delivering information about the Mormon genealogy program."
+  ],
+  "ing-subject": [
+   "What you are doing is creating a service.",
+   "Feels like you are in Brooklyn, but people watching is entertaining.",
+   "I don't know if vomiting blood is common with this ailment."
+  ],
+  "there-is": [
+   "Should there be death penalty, for deliberate multiple murders?",
+   "There were occasional bears on the deck in the morning.",
+   "There is no medical exam or blood test or others like that."
+  ],
+  "it-is-to": [
+   "It's impossible to get an appointment.",
+   "It is true that Google has been in acquisition mode.",
+   "That's why it's good to have a python!"
+  ],
+  "comparative": [
+   "Is a finch or a parakeet better?",
+   "She is also nicer when we are both alone.",
+   "They recently surprised me a larger order."
+  ],
+  "than-clause": [
+   "I said Yep, had that truck longer than I have had most of my women.",
+   "Meiring is more than an embarrassment.",
+   "Bruce indicated NiMo short listed five companies who all bid higher than ENA."
+  ],
+  "superlative": [
+   "Attached please find the latest enovate risk policy.",
+   "Best of luck and very much looking forward to working together.",
+   "He gave no indication on the value of the highest bid."
+  ],
+  "possessive-s": [
+   "The Brick, Ikea, and Leon's have their place.",
+   "Myself and my fiance's identity was stolen from the office staff.",
+   "Vietnamese girl's name, Mayko?"
+  ],
+  "reflexive": [
+   "It is like a mini tablet itself!",
+   "Myself and my fiance's identity was stolen from the office staff.",
+   "Expect to pay full price, and the theatres themselves are on the small side."
+  ],
+  "one-ones": [
+   "Disney cruise line with young ones?",
+   "No one will give me a date.",
+   "This was a terrible experience and I hope that no one else goes through that."
+  ],
+  "indefinite-article": [
+   "A la guerre c'est comme a la guerre!",
+   "Don't give these guys a penny.",
+   "As for the heat, just be sure to use a thermometer."
+  ],
+  "definite-article": [
+   "We're at the corner of Hubbard and Noble.",
+   "The smokehouse can't be beat anywhere.",
+   "If you have been to the London Aquarium I would not even bother with this."
+  ],
+  "phrasal-verb": [
+   "The images turned out amazing.",
+   "In the words of my new accountant, THEY LET ME DOWN!",
+   "I just dont want to freak him out or make him feel uncomfortable."
+  ],
+  "two-objects": [
+   "Is there any cheap way to give it a shine like I made it in a kiln?",
+   "Anybody give me ideas like a trap or something?",
+   "I tell all my customers they can try it, but don't count on it."
+  ],
+  "question": [
+   "And has this changed from previous years?",
+   "Should there be death penalty, for deliberate multiple murders?",
+   "What are some fun things I could do while in Japan?"
+  ],
+  "wh-question": [
+   "What are some fun things I could do while in Japan?",
+   "How can I say such an abomination, ask you?",
+   "What are we going to get her?"
+  ],
+  "stranded-preposition": [
+   "The staff is also just so pleasant to deal with.",
+   "Use Travelocity or Expedia and see what you come up with.",
+   "I've also considered becoming a teacher, but it's not a job I'm cut out for."
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Housemates</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,"></head><body>
+<header><h1>Housemates</h1><p>The things in your flat write to strangers all day. Here they have to do it in front of you, in one group chat, and what you answer is what they must do.</p>
+<button class="small" id="open-book">Address book</button><a class="small" href="/help">How it works, what it costs, and using it at home</a>
+<span class="badge" id="badge" hidden>Practice flat. The things and companies are made up; the letters really go through the door.</span></header>
+<section id="plan" aria-label="Plan of the flat"><svg viewBox="0 0 600 450" id="svg" role="group" aria-label="Plan of the flat. Press a thing to see whom it writes to."></svg>
+<div id="loose" hidden></div><div id="rules" hidden><h2>House rules, made by answering</h2><ul></ul></div></section>
+<main id="chat" tabindex="0" aria-label="The group chat"><div id="lines" aria-live="polite"></div>
+<div id="hunt" hidden></div><div id="foot" hidden></div></main>
+<dialog id="dlg" aria-labelledby="dlg-title"><div></div><p><button class="strong" id="shut">Close</button></p></dialog>
+<div id="sorry" role="alert" hidden></div>
+<noscript><p style="padding:1rem">This page needs JavaScript. It loads nothing from outside your flat.</p></noscript>
+<script src="/app.js"></script></body></html>

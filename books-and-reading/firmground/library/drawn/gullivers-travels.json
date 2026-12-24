@@ -1,0 +1,270 @@
+{
+ "welcome": "A ship’s surgeon who believes everything he sees makes four voyages, each stranger than the one before. The first two voyages are the ones you know from childhood, and ruder than you remember. The third falls apart into pieces, and the fourth is short, dark and unforgettable.",
+ "carries": "Gulliver’s straight face. He measures and counts everything, and does not notice what he is telling us about ourselves.",
+ "stretches": [
+  {
+   "id": "lilliput-laws",
+   "ground": "marsh",
+   "name": "Laws of Lilliput",
+   "advice": "around",
+   "from": {
+    "no": 5,
+    "words": "Although I intend to leave the description of this empire"
+   },
+   "to": {
+    "no": 5,
+    "words": "for begging is a trade unknown in this empire"
+   },
+   "text": "The story has just grown tense, and now you hear how they punish fraud and run their schools. For a few pages Swift forgets to be funny and describes a state he would rather like. Then he remembers.",
+   "miss": "What the author, for once without a mask, thought of courts and education.",
+   "detour": {
+    "title": "Part One, Chapter 6, second half",
+    "text": "Go to the place where Gulliver tells how he lived there: two hundred seamstresses, three hundred cooks, and a sirloin in three bites. You need nothing from the laws. At the end of the chapter there is trouble with the treasurer, and Chapter 7 goes on from it."
+   },
+   "stones": [
+    {
+     "no": 5,
+     "words": "They bury their dead with their heads directly downward",
+     "note": "And they have a reason for it."
+    }
+   ]
+  },
+  {
+   "id": "sailors-talk",
+   "ground": "scree",
+   "name": "Sailors’ talk",
+   "advice": "around",
+   "from": {
+    "no": 8,
+    "words": "Having been condemned, by nature and fortune"
+   },
+   "to": {
+    "no": 8,
+    "words": "kept her full and by as near as she would lie"
+   },
+   "text": "The second voyage begins with winds and degrees, and then a storm in pure sailors’ language: sprit-sail, mizen, whip-staff, weather-bowlings. You are not meant to understand it. Swift is making fun of travel books.",
+   "miss": "The joke, if you have ever read a real ship’s journal.",
+   "detour": {
+    "title": "Part Two, Chapter 1, after the storm",
+    "text": "It is only two pages. Read one sentence aloud for the sound, then go on where nobody on board can tell any more in what part of the world they are. Soon after that a boat goes ashore for water, and the voyage has begun."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-loadstone",
+   "ground": "marsh",
+   "name": "How the island flies",
+   "advice": "around",
+   "from": {
+    "no": 18
+   },
+   "to": {
+    "no": 18
+   },
+   "text": "A flying island, and what do you get? Its diameter in yards and the theory of its magnet, with letters from A to H. It is a parody of learned papers, and it is nearly as dry as they are. This is where the third voyage begins to lose people.",
+   "miss": "How a king who lives in the air keeps the towns below him quiet. That part is not dry at all.",
+   "detour": {
+    "title": "Part Three, Chapter 3, second half",
+    "text": "The island is moved by a large magnet; you need no more of the theory. Begin where a town below refuses to pay, read what the king can do about it and why he seldom dares, and go on to Chapter 4, where Gulliver has had enough and leaves."
+   },
+   "stones": [
+    {
+     "no": 18,
+     "words": "If any town should engage in rebellion or mutiny",
+     "note": "What it means to have a government over your head."
+    }
+   ]
+  },
+  {
+   "id": "the-academy",
+   "ground": "marsh",
+   "name": "The academy",
+   "advice": "on",
+   "from": {
+    "no": 20
+   },
+   "to": {
+    "no": 21
+   },
+   "text": "One room after another, and in each a scholar with a mad plan. The single jokes are good, some of them dirty, but it is a list, and nobody in it comes back. In Chapter 6 the plans turn to politics and to the plots of that time.",
+   "miss": "The man who wants to get sunbeams out of cucumbers. You meet his grandchildren in every newspaper.",
+   "detour": {
+    "title": "Part Three, Chapters 5 and 6",
+    "text": "Visit three or four rooms of Chapter 5, then stop, as you would in a museum. The cucumbers are right at the beginning; the two stones are further on. Chapter 6 you may leave out. Nothing here is needed later."
+   },
+   "stones": [
+    {
+     "no": 20,
+     "words": "The first professor I saw, was in a very large room",
+     "note": "A machine that writes books without anybody having to think. Written in 1726."
+    },
+    {
+     "no": 20,
+     "words": "for entirely abolishing all words whatsoever",
+     "note": "People who carry in a sack everything they want to talk about."
+    }
+   ]
+  },
+  {
+   "id": "the-ghosts",
+   "ground": "thicket",
+   "name": "The island of ghosts",
+   "advice": "around",
+   "from": {
+    "no": 22
+   },
+   "to": {
+    "no": 23
+   },
+   "text": "A magician can call up the dead, and Gulliver calls them all: generals, emperors, philosophers, and lords without a name. It is a wonderful idea and it becomes a roll-call. Each joke needs a person you may never have heard of.",
+   "miss": "The dead have to tell the truth, and history looks rather different then.",
+   "detour": {
+    "title": "Part Three, from Chapter 7 to Chapter 10",
+    "text": "Read in Chapter 7 how the servants vanish, take Homer and Aristotle at the start of Chapter 8, and leave the others in peace. Chapter 9 is a short visit to another king, before whom one has to lick the floor. Then comes Chapter 10, and it is the reason to have come this far."
+   },
+   "stones": [
+    {
+     "no": 22,
+     "words": "The governor and his family are served and attended",
+     "note": "Dinner is served by very unusual servants."
+    },
+    {
+     "no": 23,
+     "words": "I proposed that Homer and Aristotle might appear",
+     "note": "Two great men meet the people who explained them."
+    }
+   ]
+  },
+  {
+   "id": "england-explained",
+   "ground": "fog",
+   "name": "England, explained to a horse",
+   "advice": "on",
+   "from": {
+    "no": 31
+   },
+   "to": {
+    "no": 32
+   },
+   "text": "Gulliver tells his host about home: war, lawyers, doctors, ministers. It is the angriest part of the book, and it comes in long lists with hardly a pause. You agree, you laugh, and after a while you feel beaten.",
+   "miss": "Swift at full strength. Many of the sentences could be printed tomorrow.",
+   "detour": {
+    "title": "Part Four, Chapters 5 and 6, in small doses",
+    "text": "Take the causes of war and the case of the cow in Chapter 5, and rest. From Chapter 6 you may choose one trade, the doctors or the ministers, and leave the others. What matters for later: Gulliver begins to see his own people with the eyes of his host."
+   },
+   "stones": [
+    {
+     "no": 31,
+     "words": "He asked me, “what were the usual causes or motives",
+     "note": "Why countries go to war, in one page."
+    },
+    {
+     "no": 31,
+     "words": "if my neighbour has a mind to my cow",
+     "note": "How to lose your own cow with the help of the law."
+    }
+   ]
+  },
+  {
+   "id": "perfect-horses",
+   "ground": "marsh",
+   "name": "The perfect horses",
+   "advice": "around",
+   "from": {
+    "no": 34,
+    "words": "Having lived three years in this country"
+   },
+   "to": {
+    "no": 35,
+    "words": "proceed to relate my own sad catastrophe"
+   },
+   "text": "The horses are reasonable, clean, friendly and never in doubt, and two chapters describe it. Perfection has no story. You may also begin to wonder whether you would want to live there, and that is probably not your mistake.",
+   "miss": "A chill that creeps in slowly. How they speak of marriage and death is worth a thought.",
+   "detour": {
+    "title": "Part Four, on one stone to Chapter 10",
+    "text": "Read the beginning of Chapter 9, a debate in the assembly of the horses; you should know what they discuss. Leave the customs, the buildings and the calendar. Chapter 10 starts with Gulliver settled and happy in his little room, and there the story moves again."
+   },
+   "stones": [
+    {
+     "no": 35,
+     "words": "The question to be debated was",
+     "note": "Very reasonable people discuss a terrible question, calmly."
+    }
+   ]
+  },
+  {
+   "id": "true-traveller",
+   "ground": "fog",
+   "name": "The truthful traveller",
+   "advice": "stop",
+   "from": {
+    "no": 38
+   },
+   "to": {
+    "no": 38,
+    "words": "have put it off to a better opportunity"
+   },
+   "text": "The voyages are over, and Gulliver defends his book: every word is true, other travellers lie, and he explains why he did not claim his countries for the king. It is irony from end to end. The journey itself ended one chapter earlier.",
+   "miss": "A furious paragraph on how colonies are founded, one of the hardest in the book.",
+   "detour": {
+    "title": "Part Four, the last pages of Chapter 12",
+    "text": "You may close the book after Chapter 11 with a good conscience. If you want the last word, step on the stone and then go to the place where he says farewell to his “courteous readers” and returns to his garden. From there it is two pages."
+   },
+   "stones": [
+    {
+     "no": 38,
+     "words": "a crew of pirates are driven by a storm",
+     "note": "How a colony is made, in a few sentences."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Waking up tied down",
+   "at": {
+    "no": 0,
+    "words": "I lay down on the grass, which was very short and soft"
+   },
+   "text": "Part One, Chapter 1. You know the picture. Read it once in his own words."
+  },
+  {
+   "name": "The monkey",
+   "at": {
+    "no": 12,
+    "words": "But the greatest danger I ever underwent in that kingdom"
+   },
+   "text": "Part Two, Chapter 5. It is no fun to be small. The whole court laughs, and so will you, a little ashamed."
+  },
+  {
+   "name": "The king’s verdict",
+   "at": {
+    "no": 13,
+    "words": "His majesty, in another audience, was at the pains"
+   },
+   "text": "The end of Part Two, Chapter 6. A kind giant has listened for a long time to praise of England, and now he answers."
+  },
+  {
+   "name": "Those who never die",
+   "at": {
+    "no": 25
+   },
+   "text": "Part Three, Chapter 10. Gulliver hears of people who live for ever and makes splendid plans. Then he meets some."
+  },
+  {
+   "name": "The other shore",
+   "at": {
+    "no": 27
+   },
+   "text": "Part Four, Chapter 1. Ugly creatures in the trees, and a horse that seems to be thinking."
+  },
+  {
+   "name": "Home again",
+   "at": {
+    "no": 37,
+    "words": "My wife and family received me with great surprise and joy"
+   },
+   "text": "Part Four, the last page of Chapter 11. A homecoming you will not forget, however much you may want to laugh."
+  }
+ ]
+}

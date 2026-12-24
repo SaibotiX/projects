@@ -1,0 +1,414 @@
+{
+ "made": "2026-12-23",
+ "shelves": [
+  {
+   "name": "Advertisers, trackers and services",
+   "source": "AdGuard companiesdb, built on WhoTracks.Me",
+   "url": "https://github.com/AdguardTeam/companiesdb",
+   "licence": "CC BY-SA 4.0",
+   "entries": {
+    "akamaized.net": {
+     "who": "Akamai Technologies",
+     "kind": "rented"
+    },
+    "amazon.com": {
+     "who": "Amazon.com",
+     "kind": "company",
+     "owner": "Amazon"
+    },
+    "amazon-adsystem.com": {
+     "who": "Amazon Advertising",
+     "kind": "advertising",
+     "owner": "Amazon"
+    },
+    "cloudfront.net": {
+     "who": "Amazon CloudFront",
+     "kind": "rented",
+     "owner": "Amazon"
+    },
+    "amazonaws.com": {
+     "who": "Amazon Web Services",
+     "kind": "rented",
+     "owner": "Amazon"
+    },
+    "apple.com": {
+     "who": "Apple",
+     "kind": "company",
+     "owner": "Apple Inc."
+    },
+    "facebook.com": {
+     "who": "Facebook",
+     "kind": "advertising",
+     "owner": "Meta Platforms, Inc."
+    },
+    "google-analytics.com": {
+     "who": "Google Analytics",
+     "kind": "measuring",
+     "owner": "Google"
+    },
+    "doubleclick.net": {
+     "who": "Google Marketing",
+     "kind": "advertising",
+     "owner": "Google"
+    },
+    "googleapis.com": {
+     "who": "Google APIs",
+     "kind": "rented",
+     "owner": "Google"
+    },
+    "lgsmartad.com": {
+     "who": "LG TV",
+     "kind": "company",
+     "owner": "LG Group"
+    },
+    "lgtvsdp.com": {
+     "who": "LG TV",
+     "kind": "company",
+     "owner": "LG Group"
+    },
+    "microsoft.com": {
+     "who": "Microsoft Services",
+     "kind": "company",
+     "owner": "Microsoft Corporation"
+    },
+    "netflix.com": {
+     "who": "Netflix",
+     "kind": "video",
+     "owner": "Netflix, Inc."
+    },
+    "nflxvideo.net": {
+     "who": "Netflix",
+     "kind": "video",
+     "owner": "Netflix, Inc."
+    },
+    "samba.tv": {
+     "who": "Samba TV",
+     "kind": "advertising",
+     "owner": "Free Stream Media Corp. dba Samba TV"
+    },
+    "samsung.com": {
+     "who": "Samsung",
+     "kind": "company"
+    },
+    "samsungcloudsolution.com": {
+     "who": "Samsung",
+     "kind": "company"
+    },
+    "samsungacr.com": {
+     "who": "Samsung Ads",
+     "kind": "advertising",
+     "owner": "Samsung"
+    },
+    "sonos.com": {
+     "who": "Sonos",
+     "kind": "company",
+     "owner": "Sonos, Inc."
+    },
+    "spotify.com": {
+     "who": "Spotify",
+     "kind": "video"
+    },
+    "xiaomi.com": {
+     "who": "Xiaomi",
+     "kind": "company",
+     "owner": "Xiaomi Inc."
+    },
+    "googlevideo.com": {
+     "who": "YouTube",
+     "kind": "video",
+     "owner": "Google"
+    },
+    "youtube.com": {
+     "who": "YouTube",
+     "kind": "video",
+     "owner": "Google"
+    }
+   }
+  },
+  {
+   "name": "Companies and their websites",
+   "source": "Wikidata",
+   "url": "https://www.wikidata.org",
+   "licence": "CC0 1.0",
+   "entries": {
+    "apple.com": {
+     "who": "Apple Inc.",
+     "kind": "company",
+     "what": "American multinational technology company based in Cupertino, California"
+    },
+    "microsoft.com": {
+     "who": "Microsoft",
+     "kind": "company",
+     "what": "American multinational technology corporation"
+    },
+    "youtube.com": {
+     "who": "YouTube",
+     "kind": "company",
+     "what": "American video-sharing platform owned by Alphabet Inc."
+    },
+    "amazon.com": {
+     "who": "Amazon",
+     "kind": "company",
+     "what": "American multinational technology company"
+    },
+    "samsung.com": {
+     "who": "Samsung Group",
+     "kind": "company",
+     "what": "South Korean multinational conglomerate"
+    },
+    "philips.com": {
+     "who": "Philips (China)",
+     "kind": "company",
+     "what": "company in Shanghai, China"
+    },
+    "spotify.com": {
+     "who": "Spotify",
+     "kind": "company",
+     "what": "Swedish company"
+    },
+    "netflix.com": {
+     "who": "Netflix",
+     "kind": "company",
+     "what": "American subscription video on-demand over-the-top streaming service"
+    },
+    "roku.com": {
+     "who": "Roku",
+     "kind": "company",
+     "what": "brand of streaming media players"
+    },
+    "ring.com": {
+     "who": "Ring",
+     "kind": "company",
+     "what": "manufacturer of home automation and surveillance products"
+    },
+    "samba.tv": {
+     "who": "Flingo",
+     "kind": "company",
+     "what": "online service"
+    },
+    "sonos.com": {
+     "who": "Sonos",
+     "kind": "company",
+     "what": "American consumer electronics company based in Santa Barbara, California"
+    }
+   }
+  },
+  {
+   "name": "Names televisions can often do without",
+   "source": "Perflyst PiHoleBlocklist",
+   "url": "https://github.com/Perflyst/PiHoleBlocklist",
+   "licence": "MIT, copyright 2018 Perflyst",
+   "entries": {
+    "samsungacr.com": {
+     "listed": true
+    },
+    "samsungcloudsolution.com": {
+     "listed": true
+    }
+   }
+  },
+  {
+   "name": "What laboratories saw and tried",
+   "source": "IoTrim list (PETS 2021) and IoT in the wild (IMC 2020)",
+   "url": "https://github.com/IoTrim",
+   "licence": "AGPL-3.0, copyright 2021 IoTrimmer Software and contributors",
+   "entries": {
+    "configsvc.cs.roku.com": {
+     "seen": [
+      "a Roku television"
+     ],
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "cooper.logs.roku.com": {
+     "seen": [
+      "a Roku television"
+     ],
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "diagnostics.meethue.com": {
+     "seen": [
+      "a Philips Hue hub"
+     ],
+     "tried": [
+      "a Philips Hue hub"
+     ]
+    },
+    "n-deventry.tplinkcloud.com": {
+     "seen": [
+      "a TP-Link light bulb",
+      "a TP-Link plug"
+     ],
+     "tried": [
+      "a TP-Link light bulb",
+      "a TP-Link plug"
+     ]
+    },
+    "scribe.logs.roku.com": {
+     "seen": [
+      "a Roku television"
+     ],
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "www.ecdinterface.philips.com": {
+     "seen": [
+      "a Philips Hue hub"
+     ],
+     "tried": [
+      "a Philips Hue hub"
+     ]
+    },
+    "aax-eu.amazon-adsystem.com": {
+     "seen": [
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "api.amazon.com": {
+     "seen": [
+      "a Harman Allure speaker",
+      "an Amazon Echo Dot speaker",
+      "an Amazon Echo Plus speaker",
+      "an Amazon Echo Spot",
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "a Harman Allure speaker",
+      "an Amazon Fire TV"
+     ]
+    },
+    "arcus-uswest.amazon.com": {
+     "seen": [
+      "an Amazon Echo Dot speaker",
+      "an Amazon Echo Plus speaker",
+      "an Amazon Echo Spot",
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Echo Dot speaker",
+      "an Amazon Fire TV"
+     ]
+    },
+    "device-metrics-us.amazon.com": {
+     "seen": [
+      "an Amazon Echo Dot speaker",
+      "an Amazon Echo Plus speaker",
+      "an Amazon Echo Spot",
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Echo Dot speaker",
+      "an Amazon Fire TV"
+     ]
+    },
+    "ktpx-eu.amazon.com": {
+     "seen": [
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "mas-ext-eu.amazon.com": {
+     "seen": [
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "mas-sdk.amazon.com": {
+     "seen": [
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "msh.amazon.com": {
+     "seen": [
+      "an Amazon Echo Dot speaker",
+      "an Amazon Echo Spot",
+      "an Amazon Fire TV"
+     ],
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "d1enchupjctwud.cloudfront.net": {
+     "tried": [
+      "a Harman Allure speaker"
+     ]
+    },
+    "dp-gw.amazon.com": {
+     "tried": [
+      "an Amazon Echo Dot speaker"
+     ]
+    },
+    "s3-1-w.amazonaws.com": {
+     "tried": [
+      "an Amazon Echo Dot speaker"
+     ]
+    },
+    "bob-dispatch-prod-eu.amazon.com": {
+     "tried": [
+      "an Amazon Fire TV"
+     ]
+    },
+    "api-global.eu-west-1.prodaa.netflix.com": {
+     "tried": [
+      "an Amazon Fire TV",
+      "a Roku television"
+     ]
+    },
+    "clientservices.googleapis.com": {
+     "tried": [
+      "a Google Home speaker"
+     ]
+    },
+    "fcm.googleapis.com": {
+     "tried": [
+      "a Google Home speaker"
+     ]
+    },
+    "googlevideo.com": {
+     "tried": [
+      "a Google Home speaker"
+     ]
+    },
+    "storage.googleapis.com": {
+     "tried": [
+      "a Google Home speaker"
+     ]
+    },
+    "customerevents.eu-west-1.prodaa.netflix.com": {
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "ichnaea.eu-west-1.prodaa.netflix.com": {
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "partnerad.l.doubleclick.net": {
+     "tried": [
+      "a Roku television"
+     ]
+    },
+    "uiboot.eu-west-1.prodaa.netflix.com": {
+     "tried": [
+      "a Roku television"
+     ]
+    }
+   }
+  }
+ ]
+}

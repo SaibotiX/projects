@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Say When</title>
+<meta name="description" content="Two people hold on, a glass fills, and whoever has enough lets go. That is the amount.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Say when.</h1>
+    <p>Some amounts nobody wants to name first. So you both hold on, the glass fills, and whoever has
+      enough lets go. How much more the other would have taken, nobody ever learns.</p>
+  </header>
+  <section class="ask" aria-live="polite">
+    <h2 id="q"></h2>
+    <p id="say"></p>
+  </section>
+  <section class="stage">
+    <svg id="scene" viewBox="0 0 520 598" role="img" aria-label="A jug on two cords above a glass"></svg>
+    <button class="hand left" id="h0" type="button"><span>You</span><small>hold</small></button>
+    <button class="hand right" id="h1" type="button"><span>The other</span><small>hold</small></button>
+  </section>
+  <section class="do" id="do"></section>
+</main>
+
+<section class="lie">
+  <div>
+    <h2>Try to cheat</h2>
+    <p>The other would let go at 60. You would like <b id="wish">100</b>. Now say something else than
+      you want, and see what it brings you.</p>
+    <label>You let go at <output id="saidout">100</output>
+      <input id="said" type="range" min="0" max="200" step="10" value="100"></label>
+    <button class="b" id="turn" type="button">I want less than the other</button>
+  </div>
+  <figure><div class="small"><i class="line"></i><i class="in" id="mid"></i></div>
+    <figcaption><b>Meet in the middle: <span id="midn"></span></b><span id="midt"></span></figcaption></figure>
+  <figure><div class="small"><i class="line"></i><i class="in" id="min"></i></div>
+    <figcaption><b>Say when: <span id="minn"></span></b><span id="mint"></span></figcaption></figure>
+</section>
+
+<footer>
+  <section><h3>Without this page</h3><p>One of you counts aloud, slowly. Both have a finger on the
+    table. The first finger that goes up ends it.</p></section>
+  <section><h3>What it cannot do</h3><p>If it was not you who let go, it was the other. That much you
+    both know. Pouring again tells more. And whoever names the brim has already said something, so set it far too high.</p></section>
+  <section><h3>What this page knows</h3><p>On one screen, nothing leaves it. With two, the site passes
+    on who holds and at which mark somebody let go, but never sees the question. How much more the
+    other would have taken it cannot know, unless you both let go in the same blink.</p></section>
+</footer>
+</body>
+</html>

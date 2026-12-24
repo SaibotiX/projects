@@ -1,0 +1,46 @@
+72859|Enron (until 1997)
+1024401|Enron
+723527|WorldCom
+1092657|Webvan
+806085|Lehman Brothers
+79326|Polaroid
+320193|Apple
+1018724|Amazon
+1085734|Blockbuster
+104599|Circuit City
+31235|Kodak
+56824|Kmart
+1005414|Toys "R" Us
+940510|Borders
+768384|Ben & Jerry's
+812076|Topps
+1065280|Netflix
+1045810|Nvidia
+1091801|Martha Stewart Living
+1100270|Krispy Kreme
+933730|Marvel
+278327|Trans World Airlines
+883780|America Online
+714154|Compaq
+777001|Bear Stearns
+933136|Washington Mutual
+796486|Adelphia
+1061322|Global Crossing
+320187|Nike
+829224|Starbucks
+63908|McDonald's
+21344|Coca-Cola
+1001039|Walt Disney
+1065088|eBay
+1011006|Yahoo
+1091907|World Wrestling
+1100389|Palm
+802019|Atari
+895812|Gateway
+71691|New York Times
+890491|Barnes & Noble
+793952|Harley-Davidson
+98677|Tootsie Roll
+46080|Hasbro
+63276|Mattel
+789019|Microsoft

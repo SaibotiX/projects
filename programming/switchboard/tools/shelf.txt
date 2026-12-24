@@ -1,0 +1,8 @@
+coreutils tar findutils grep sed gzip bash dash util-linux bsdutils bsdextrautils cpio diffutils mawk debianutils perl
+xz-utils bzip2 file groff-base unzip zip patch binutils binutils-x86-64-linux-gnu jq bc dc gawk xxd zstd netpbm graphviz m4
+gettext-base gettext libxml2-utils tree imagemagick-7.q16 sqlite3 poppler-utils make git openssl attr hunspell datamash miller
+ripgrep fd-find xmlstarlet units figlet toilet cowsay boxes qrencode enscript ghostscript gcc-14-x86-64-linux-gnu
+cpp-14-x86-64-linux-gnu indent xml2 xe python3.13 rcs moreutils par2 lzop catdoc dos2unix wdiff colordiff sharutils uchardet
+recode txt2tags markdown tidy astyle universal-ctags cloc gifsicle pngcrush optipng jpegoptim libjpeg-turbo-progs webp ncal calendar
+libfaketime gcc g++ python3 fonts-dejavu-core hunspell-en-us
+git-man binutils-common

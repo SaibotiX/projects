@@ -1,0 +1,63 @@
+# Lines for the players the computer plays, written by an AI for practice. Format: ? question,
+# = somebody who grew up with it, ~ a learner: [the word that tells] | what a local says | why.
+
+? Hai perso l'ultimo autobus. Che cosa scrivi all'amico che ti aspetta?
+= Mannaggia, l'ho perso per un pelo. Prendo un taxi e arrivo.
+= Scusami, mi è partito sotto il naso. Voi intanto cominciate.
+= Non è che mi verresti a prendere? L'ultimo è già passato.
+~ Scusa, ho [mancato] l'autobus. Vengo con il taxi. | perso | In italiano l'autobus si perde.
+~ Sono in ritardo perché l'autobus [ha] partito prima. | è | Partire takes essere.
+? Piove tutta la domenica. Che cosa fai?
+= Divano, copertina e non mi muovo più.
+= Faccio il ragù, tanto ci vuole tutto il giorno.
+= Mi riprometto di stirare e poi non stiro.
+~ Io resto a casa e ascolto [a] la musica tutto il giorno. | ascolto la musica | Ascoltare has no a.
+~ Mi piace [di] leggere un libro e bere un tè. | mi piace leggere | No di after mi piace.
+? Il vicino usa il trapano alle sette di domenica mattina. Che cosa gli dici?
+= Scusi, eh, ma ha visto che ore sono?
+= Ma le pare l'ora, di domenica mattina?
+= Niente, alzo la radio e mi lamento con mia moglie.
+~ Buongiorno, può [fermare] con il rumore, per favore? | smettere | Si smette di fare rumore.
+~ Scusi, è domenica e io [voglio] dormire, può fare questo più tarde? | vorrei | Voglio sounds like an order.
+? Che cosa mangiavi da bambino che ti piace ancora?
+= Pane, burro e zucchero. Non mi vergogno.
+= Le polpette di mia nonna, quelle al sugo.
+= La pastina in brodo, appena ho due linee di febbre.
+~ La zuppa di [la] mia nonna, ogni sabato. | di mia nonna | No article with one close relative.
+~ Quando [sono] stato bambino mangiavo le crêpe con zucchero. | ero | A lasting state in the past: ero.
+? Un ospite ti fa i complimenti per la cena. Che cosa rispondi?
+= Ma figurati, è una cosa da niente. Ne vuoi ancora?
+= Meno male, va', che mi si stava bruciando tutto!
+= Che carino che sei. Dai, finiscilo.
+~ Grazie, sono [felice] che ti piace. | mi fa piacere che ti piaccia | Felice is a big word for a dinner.
+~ Grazie mille, ho imparato questo [di] mia madre. | da mia madre | Imparare goes with da.
+? Ti svegli malato. Che cosa scrivi al capo?
+= Buongiorno, purtroppo oggi non ce la faccio a venire, ho la febbre.
+= Ciao, sono a pezzi, mi sa che oggi resto a casa.
+= Buongiorno, ho passato la notte in bianco, oggi mi metto in malattia.
+~ Buongiorno, non mi sento [buono] e non posso venire. | bene | Sentirsi goes with bene.
+~ Buongiorno, io [ho] malato e devo restare nel letto. | sono | Malato goes with essere.
+? Che cosa ti dà più fastidio in treno?
+= Quelli che mettono la borsa sul sedile e fanno finta di niente.
+= Chi parla al telefono e ci racconta tutta la sua vita.
+= L'aria condizionata a palla, che poi scendi col torcicollo.
+~ La gente [parlano] molto forte nel telefono. | parla | La gente è singolare.
+~ Mi dà fastidio quando il treno [è] trenta minuti di ritardo. | ha | Il treno ha ritardo.
+? Un'amica ha passato un esame difficile. Che cosa le scrivi?
+= Grandeee! Lo sapevo io! Stasera si festeggia.
+= Bravissima, te lo sei proprio meritato.
+= Hai visto? E tu che ti facevi mille paranoie!
+~ Congratulazioni [a] il tuo esame! Sono molto orgoglioso di te. | per | Ci si congratula per qualcosa.
+~ Bravissima! Ho [attraversato] le dita per te. | incrociato | Si attraversa la strada, si incrociano le dita.
+? Qualcuno ti chiede la strada per la stazione. Che cosa dici?
+= Sempre dritto, poi al semaforo a sinistra, non può sbagliare.
+= Eh, ma è dall'altra parte! Torni indietro fino alla piazza.
+= A piedi saranno dieci minuti, segua i binari del tram.
+~ Vai diritto [fino] la chiesa e poi alla sinistra. | fino alla | Fino needs a.
+~ Lei deve prendere la seconda strada [su] la sinistra. | a sinistra | A sinistra, without the article.
+? Che cosa c'è nel tuo frigo che non dovrebbe più esserci?
+= Mezzo limone di, facciamo, ottobre.
+= Uno yogurt che ormai cammina da solo.
+= Il pesto. Del pesto non parliamo.
+~ Un formaggio che [odora] molto forte da una settimana. | puzza | Odorare is for flowers; this cheese puzza.
+~ Ci [è] due pomodori vecchi e un pane. | ci sono | Two tomatoes: ci sono.

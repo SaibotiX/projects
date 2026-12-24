@@ -1,0 +1,142 @@
+{
+ "friday": {
+  "title": "Friday the 13th",
+  "claim": "Are fewer children born on a Friday the 13th?",
+  "see": "Each dot is one Friday and the number of births in the United States. One column: Fridays the 13th. The other: the Fridays a week before and after. Which picture has two columns that differ most?",
+  "word": "real",
+  "story": "On the 25 Fridays the 13th in these fifteen years about 11,950 children were born, on the Fridays around them about 12,770. Superstition can move a birthday: many births have a date that somebody chose, and it seems few choose this one.",
+  "lesson": "Two heaps of dots may overlap and still differ. Look at the middle of each heap, not at its strangest dot.",
+  "source": "Births in the United States 2000–2014, Social Security Administration, prepared by FiveThirtyEight (CC BY 4.0)",
+  "link": "https://github.com/fivethirtyeight/data/tree/master/births"
+ },
+ "leicester": {
+  "title": "The unstoppable team",
+  "claim": "Did Leicester City win in runs?",
+  "see": "Dark squares are wins, light ones are not. Read each picture like a text, from the top left. In which one do wins stick together most?",
+  "word": "luck",
+  "story": "Leicester City won the English league in 2015/16 with 23 wins and only 3 defeats. Shuffle those 38 results like cards and you nearly always get runs as long as the real ones. The team was good all season; its “run of form” is what 23 wins in 38 look like.",
+  "lesson": "If somebody wins often, they must win several times in a row. A run proves nothing until you know how often runs come anyway.",
+  "source": "Results of 2015/16 from openfootball (public domain)",
+  "link": "https://github.com/openfootball/football.json"
+ },
+ "dice": {
+  "title": "The astronomer’s die",
+  "claim": "Is this die honest?",
+  "see": "One bar for each side of a die, from one to six, after 20,000 throws. Which picture is too uneven?",
+  "word": "real",
+  "story": "Rudolf Wolf, director of the observatory in Zurich, threw two dice 20,000 times and wrote everything down. The white one showed a four 2,841 times and a six 3,932 times. An honest die would give about 3,333 of each, give or take a hundred. His die was crooked.",
+  "lesson": "With very many throws luck becomes smooth. Then even a modest step is no accident.",
+  "source": "R. Wolf, Astronomische Mittheilungen LVIII, table XXIV, Vierteljahrsschrift der Naturforschenden Gesellschaft in Zürich 27, 1882",
+  "link": "https://archive.org/details/naturforschendegesellschaftinzurich_vierteljahrsschriftdernaturforschendengesellschaftinzri_v27_1882"
+ },
+ "lottery": {
+  "title": "Hot numbers",
+  "claim": "Does the lottery have favourite numbers?",
+  "see": "One bar for each of the 26 red balls of the American Powerball, and how often it was drawn. Which picture has favourites?",
+  "word": "luck",
+  "story": "From October 2015 to November 2026 ball 14 came 68 times and ball 16 only 40 times. Newspapers print such lists as “hot” and “cold” numbers. Twenty-six honest balls and 1,440 draws give a list like this about every second time.",
+  "lesson": "Somebody is always top of the list. Ask how far ahead the first one usually is.",
+  "source": "Powerball winning numbers, State of New York open data",
+  "link": "https://data.ny.gov/d/d6yy-54nr"
+ },
+ "weekend": {
+  "title": "Rain at the weekend",
+  "claim": "Does it always rain at the weekend?",
+  "see": "Half a year in New York, one column a week, Monday at the top and Sunday at the bottom. Dark is a wet day. In which picture does the rain prefer certain weekdays?",
+  "word": "luck",
+  "story": "From April to September 2025 it rained on 9 Saturdays and 6 Sundays out of 26 each; the wettest weekday was Wednesday, with 10. We remember the spoilt Saturday. Nobody curses a wet Wednesday.",
+  "lesson": "Count the times it did not happen too. Without them every suspicion looks true.",
+  "source": "Daily rain in Central Park, days with 1 mm or more, NOAA (public domain)",
+  "link": "https://www.ncei.noaa.gov/access/search/data-search/daily-summaries"
+ },
+ "rings": {
+  "title": "The night before the launch",
+  "claim": "Do the seals of the rocket suffer in the cold?",
+  "see": "Each dot is one flight of the space shuttle and how warm the rocket’s joints were. One column: flights that came home with whole seals. The other: with damaged seals. In which picture do the columns differ most?",
+  "word": "real",
+  "story": "Before the shuttle Challenger flew on a freezing morning in January 1986, engineers and managers looked at the flights with damage, and those were spread over cold and warm days. The flights without damage were left out of the comparison. All four flights below 65 °F had damage, but only three of those above. Challenger broke apart and seven people died.",
+  "lesson": "Never look only at the cases where it went wrong. The others are half of the evidence, and here they were all of it.",
+  "source": "Report of the Presidential Commission on the Space Shuttle Challenger Accident, chapter VI, 1986; temperatures of 23 flights from the UCI data archive",
+  "link": "https://www.nasa.gov/history/rogersrep/v1ch6.htm"
+ },
+ "moon": {
+  "title": "Full moon in the maternity ward",
+  "claim": "Are more children born at full moon?",
+  "see": "Births on each of the thirty days from one new moon to the next; full moon is in the middle. In which picture is there a wave or a slope, and not only a scribble?",
+  "word": "luck",
+  "story": "Fifteen years of American births, each day compared with the same weekday in the weeks around it. The day before the full moon has about one birth in a hundred more than the average. So has the fifth day after the new moon, and about that one there are no stories.",
+  "lesson": "A line drawn through chance always has a highest point. Ask whether its neighbours are high too.",
+  "source": "Births in the United States 2000–2014, as above; the age of the moon is calculated from its mean length",
+  "link": "https://github.com/fivethirtyeight/data/tree/master/births"
+ },
+ "maize": {
+  "title": "Darwin’s fifteen pots",
+  "claim": "Do plants grow taller when their parents are not related?",
+  "see": "Each dot is the height of a maize plant. One column: offspring of a plant fertilised with itself. The other: of two different plants. In which picture do the columns differ most?",
+  "word": "real",
+  "story": "Charles Darwin grew fifteen of each, and the crossed ones came out taller, 20.2 inches against 17.6. He was not sure whether he could trust so few plants and asked his cousin Francis Galton. If you missed it, you are in good company: this is what a real difference looks like when it is not much bigger than the noise.",
+  "lesson": "With few cases even a true thing hides well. Not standing out is not the same as not being there.",
+  "source": "C. Darwin, The Effects of Cross and Self Fertilisation in the Vegetable Kingdom, 1876, table 97",
+  "link": "https://www.gutenberg.org/ebooks/4346"
+ },
+ "quakes": {
+  "title": "Quakes come in clusters",
+  "claim": "Do great earthquakes come in bunches?",
+  "see": "Every square is a month from 1950 to 2025, read like a text. Dark is a month with an earthquake of magnitude 8 or more somewhere on Earth. In which picture do they bunch together most?",
+  "word": "luck",
+  "story": "There were 57 such months in 76 years, and once none for seven and a half years. After 2004 many people felt that the Earth had woken up. Yet scatter 57 months over 76 years blindly and you get such crowds and such silences about every second time.",
+  "lesson": "Luck does not space things evenly. Crowds and gaps are what it looks like.",
+  "source": "Earthquake catalogue of the US Geological Survey (public domain)",
+  "link": "https://earthquake.usgs.gov/earthquakes/search/"
+ },
+ "moonrain": {
+  "title": "The weather turns with the moon",
+  "claim": "Does it rain when the moon is full?",
+  "see": "Half a year in New York, one column a week. Yellow days are the three around a full moon, a dark dot is a wet day. In which picture do most dots sit on yellow?",
+  "word": "luck",
+  "story": "It rained on 8 of the 18 days around a full moon, which sounds like a lot, and on 45 of the other 164. Slide the rain along the calendar by any number of days and it meets the moon this often about once in six.",
+  "lesson": "“Eight times out of eighteen!” means nothing alone. Ask how often it happens on all the other days.",
+  "source": "Rain in Central Park, NOAA, April to September 2025; the moon is calculated",
+  "link": "https://www.ncei.noaa.gov/access/search/data-search/daily-summaries"
+ },
+ "curve": {
+  "title": "Reading the curve",
+  "claim": "Can you tell the real exchange rate from an invented one?",
+  "see": "What one euro cost in dollars on every working day of 2008 and 2009. The other nineteen take the same daily steps in shuffled order. Which is the real curve?",
+  "word": "luck",
+  "story": "Hills, trends, a double top: every curve here seems to tell a story, and nineteen of them were made by shuffling. The order in which the real days came leaves nothing that the eye can find in this curve. But look at the next case before you leave.",
+  "lesson": "Before you believe in the shape of a price curve, look at a few that were made by chance.",
+  "source": "Euro reference rates, European Central Bank",
+  "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/"
+ },
+ "storms": {
+  "title": "The same money, seen as steps",
+  "claim": "Do calm and stormy days come in turns?",
+  "see": "The same euro and the same two years. Now each line is the step of one day, up or down. Which picture does not look evenly shaken?",
+  "word": "real",
+  "story": "The big steps crowd together in the autumn of 2008, when banks were failing. Nobody can say from this whether tomorrow goes up or down, but a wild day is mostly followed by another wild day. The very same numbers looked like pure chance in the curve before.",
+  "lesson": "What you see depends on what you draw. If one picture shows nothing, draw the question differently.",
+  "source": "Euro reference rates, European Central Bank",
+  "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/"
+ },
+ "horses": {
+  "title": "Kicked by a horse",
+  "claim": "Was it more dangerous in some army corps?",
+  "see": "One bar for each of 14 corps of the Prussian army, and how many of its men were killed by the kick of a horse in twenty years. Which picture is too uneven?",
+  "word": "open",
+  "story": "One corps lost 25 men, another 7. In 1898 Ladislaus von Bortkiewicz used these 196 deaths to show how well luck describes rare accidents, and in many books they stand for pure chance. But luck alone seldom makes a picture as uneven as this one. A likely reason is plain: the corps were not equally large.",
+  "lesson": "Before you blame a person or a place, ask whether everybody had the same number of chances.",
+  "source": "L. von Bortkiewicz, Das Gesetz der kleinen Zahlen, 1898; from the R package pscl",
+  "link": "https://vincentarelbundock.github.io/Rdatasets/doc/pscl/prussian.html"
+ },
+ "warmth": {
+  "title": "The thermometer",
+  "claim": "Is the Earth getting warmer?",
+  "see": "The average temperature of the Earth for each year from 1880 to 2025. In which picture is there a direction?",
+  "word": "real",
+  "story": "Here nobody needs a jury. Keep this picture in mind: this is what it looks like when something really is there and there are 146 years to show it.",
+  "lesson": "Most true things are not this loud. But if a suspicion is as loud as this, you can stop counting.",
+  "source": "Global land and ocean temperature, NOAA (public domain)",
+  "link": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series"
+ }
+}

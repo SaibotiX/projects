@@ -1,0 +1,228 @@
+{
+ "welcome": "A schoolmaster goes to sea because he is sad, shares a bed with a harpooneer, and signs on with a captain nobody has seen. Half of the book is that voyage. The other half is everything its author knew about whales, and he put it exactly where you want the voyage to go on.",
+ "carries": "The voice. When Ishmael is funny you can follow him anywhere, and he is funny more often than people say.",
+ "stretches": [
+  {
+   "id": "before-the-door",
+   "ground": "marsh",
+   "name": "Before the door",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "The book does not begin at the beginning. First comes the word for whale in many languages, then page after page of quotations about whales, from the Bible to a sailors’ song. Many people think that this is the book, and close it.",
+   "miss": "A joke about scholars, and the feeling that everybody has always been writing about whales.",
+   "detour": {
+    "title": "Start at Chapter 1",
+    "text": "Open the book at “Call me Ishmael.” You need nothing from these pages later. If you like them after all, they are even better once you have finished."
+   }
+  },
+  {
+   "id": "in-praise-of-whaling",
+   "ground": "fog",
+   "name": "In praise of whaling",
+   "advice": "on",
+   "from": {
+    "no": 26
+   },
+   "to": {
+    "no": 29
+   },
+   "text": "The ship has just left, and instead of sailing the author defends his trade like a lawyer and then introduces the officers one by one. Four short chapters without a scene.",
+   "miss": "Who Starbuck, Stubb and Flask are. They stay with you for the whole voyage.",
+   "detour": {
+    "title": "Chapters 24 and 25 can wait",
+    "text": "Leave out the defence of whaling and its postscript. Read the two chapters called “Knights and Squires”: they are your list of the crew. Right after them the captain comes on deck for the first time."
+   }
+  },
+  {
+   "id": "whale-lore",
+   "ground": "marsh",
+   "name": "Whale lore",
+   "advice": "around",
+   "from": {
+    "no": 34
+   },
+   "to": {
+    "no": 37
+   },
+   "text": "The ship has sailed, and now the story stands still while you learn the names of whales, then the rank of officers, then who sits where at table, then what one thinks about at the top of a mast. You did nothing wrong; everybody’s boots are wet here.",
+   "miss": "A list of whales sorted by size like books in a library, and a quietly beautiful page about dreaming at the mast-head.",
+   "detour": {
+    "title": "Chapter 32, “Cetology”",
+    "text": "Read the first two pages for the joke and the last paragraph, which is lovely. You need nothing from the middle later on. Skip Chapter 33. Chapter 34, the captain’s table, is short and comic; Chapter 35 can be taken from its middle."
+   },
+   "stones": [
+    {
+     "no": 36,
+     "note": "The captain’s table: how a silent man makes three officers hungry."
+    },
+    {
+     "no": 37,
+     "words": "let me make a clean breast of it here",
+     "note": "From here to the end of the chapter: how one falls asleep with open eyes, high above the sea."
+    }
+   ]
+  },
+  {
+   "id": "white",
+   "ground": "fog",
+   "name": "White, and other proofs",
+   "advice": "on",
+   "from": {
+    "no": 44
+   },
+   "to": {
+    "no": 47
+   },
+   "text": "A long chapter asks why a white thing can be terrible, in sentences that hardly come up for air. Then sea charts, then sworn evidence that such whales exist. The author is arguing with people who do not believe him.",
+   "miss": "“The Whiteness of the Whale” is what many readers love most in the whole book, and the reason why the whale is more than a whale.",
+   "detour": {
+    "title": "Read the last page of Chapter 42",
+    "text": "Take its beginning and its last three paragraphs, then the tiny Chapter 43, where two sailors hear something below deck. Chapter 45, a file of evidence, you may believe without reading it."
+   },
+   "stones": [
+    {
+     "no": 45,
+     "note": "One page, at night: somebody has heard a cough where nobody should be."
+    }
+   ]
+  },
+  {
+   "id": "bad-pictures",
+   "ground": "marsh",
+   "name": "Pictures of whales",
+   "advice": "around",
+   "from": {
+    "no": 57
+   },
+   "to": {
+    "no": 62
+   },
+   "text": "Three chapters on bad, better and carved pictures of whales, one on the yellow stuff whales eat, one on rope. In the middle, almost hidden, something rises out of the sea.",
+   "miss": "Very little of the story. The chapter on the rope explains why the next hunt is so dangerous.",
+   "detour": {
+    "title": "Chapters 55 to 57, on pictures of whales",
+    "text": "Take them if you are in the mood; the path goes on without them. Step on two stones: Chapter 59, “Squid”, and the end of Chapter 60, “The Line”. Then you are in the boats."
+   },
+   "stones": [
+    {
+     "no": 61,
+     "note": "“Squid”: a white thing comes up on a silent morning. Three pages, and a real scene."
+    },
+    {
+     "no": 62,
+     "words": "All men live enveloped in whale-lines",
+     "note": "The last paragraph turns a chapter about rope into one about you."
+    }
+   ]
+  },
+  {
+   "id": "butchers-yard",
+   "ground": "marsh",
+   "name": "The butcher’s yard",
+   "advice": "around",
+   "from": {
+    "no": 76
+   },
+   "to": {
+    "no": 82
+   },
+   "text": "Two whales’ heads hang at the ship’s sides and are looked at, one after the other: eyes, ears, jaw, forehead, skull, spine. Softer ground than before, but with a stone in it to step on.",
+   "miss": "How a whale sees the world with one eye on each side. It is worth a page.",
+   "detour": {
+    "title": "Cross on Chapter 78",
+    "text": "Leave out the heads and read “Cistern and Buckets”: somebody has an accident that is horrible and absurd at once, and somebody else is very brave. After Chapter 80 the ship meets another ship and the hunt goes on."
+   },
+   "stones": [
+    {
+     "no": 80,
+     "note": "“Cistern and Buckets”: an accident, told at full speed."
+    }
+   ]
+  },
+  {
+   "id": "fountain-and-tail",
+   "ground": "marsh",
+   "name": "The fountain and the tail",
+   "advice": "around",
+   "from": {
+    "no": 84
+   },
+   "to": {
+    "no": 88
+   },
+   "text": "Whaling heroes from antiquity, whether Jonah is possible, how the spout works, how strong the tail is. Five short lectures, and the author knows that he is lecturing.",
+   "miss": "The end of the chapter on the spout has one of the wisest sentences of the book, about doubting and believing.",
+   "detour": {
+    "title": "Go straight to Chapter 87",
+    "text": "“The Grand Armada” follows, and it is one of the great pages of the book. If you want one stone on the way, take the last paragraph of Chapter 85."
+   },
+   "stones": [
+    {
+     "no": 87,
+     "words": "for d’ye see, rainbows do not visit the clear air",
+     "note": "A few lines on doubts and rainbows."
+    }
+   ]
+  },
+  {
+   "id": "fossils",
+   "ground": "marsh",
+   "name": "Bones and fossils",
+   "advice": "around",
+   "from": {
+    "no": 104
+   },
+   "to": {
+    "no": 107
+   },
+   "text": "A skeleton overgrown with leaves on an island, then its measurements, then fossils, then the question whether whales are getting smaller or dying out. The last lecture of the book, and the hardest to walk through.",
+   "miss": "Whether whales will die out: he asks it in 1851, and answers wrongly in an interesting way.",
+   "detour": {
+    "title": "Go on at Chapter 106, “Ahab’s Leg”",
+    "text": "From there on the book hardly stops any more. Everything the story needs is ahead of you, and the chapters get shorter and faster."
+   }
+  }
+ ],
+ "hills": [
+  {
+   "name": "The Spouter-Inn",
+   "at": {
+    "no": 5
+   },
+   "text": "Chapter 3. An inn, no bed free, and a stranger who comes home late. If you laugh here, this book is for you."
+  },
+  {
+   "name": "The gold coin",
+   "at": {
+    "no": 38
+   },
+   "text": "Chapter 36. The captain comes on deck and speaks to the whole crew, and you will know why you walked through all that water."
+  },
+  {
+   "name": "The Grand Armada",
+   "at": {
+    "no": 89
+   },
+   "text": "Chapter 87. In the middle of a great noise there is a quiet place, and the boats drift into it."
+  },
+  {
+   "name": "The Symphony",
+   "at": {
+    "no": 134
+   },
+   "text": "Chapter 132. A mild day, two men at the rail. The last calm place before the end."
+  },
+  {
+   "name": "The last three days",
+   "at": {
+    "no": 135
+   },
+   "text": "Chapter 133 to the end. Do not start this in the evening."
+  }
+ ]
+}

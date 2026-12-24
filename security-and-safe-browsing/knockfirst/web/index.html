@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knock before you enter</title>
+<meta name="description" content="A link is a street of painted fronts, and only one of them is a house.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 15 16 3l13 12v15H3z' fill='%23b8412f'/%3E%3Cpath d='M12 30V18h8v12z' fill='%232b1710'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+<h1>Knock before you enter.</h1>
+<p class="lead">A link is a street of painted fronts, and only one of them is a house. Knock where you
+think somebody lives. Paint falls over. What stays standing is whose door it really is.</p>
+
+<section aria-label="The street">
+<p class="slip" id="slip"></p>
+<div class="street" id="street"></div>
+<div class="talk" id="talk" tabindex="-1" aria-live="polite"></div>
+</section>
+<noscript><p>This page takes links apart in your browser and needs JavaScript for it.</p></noscript>
+
+<section class="lesson">
+<h2>See it without knocking</h2>
+<p>Skip https://. Walk to the first slash, or to the end if there is none. Turn round. The last name
+you passed, with its ending, is the house. Everything else is paint.</p>
+<div class="street" id="walk" aria-hidden="true"></div>
+<button type="button" class="b" id="go">Walk it</button>
+<p>Some endings have two parts, such as co.uk. Then the house is the name before both. And if there
+is an @ before that slash, start behind it.</p>
+</section>
+
+<div class="foot">
+<section><h2>What it cannot do</h2><p>It says who lives there, not whether they are honest. A swindler
+can own a house too, and give it a trusty name. If a message frightens or hurries you, leave its link
+alone: type the address you know, or call the number on your card.</p></section>
+<section><h2>What this page sees</h2><p>Your link is taken apart in your browser. It is not sent to us,
+not stored, and nobody visits it. So its owner does not learn that you knocked.</p></section>
+</div>
+</main>
+</body>
+</html>

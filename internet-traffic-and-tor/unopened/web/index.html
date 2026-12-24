@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unopened: what a sealed letter tells the post</title>
+<meta name="description" content="Type a word over an encrypted line and see it read from the weight of the envelopes.">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1>The padlock is closed. Type something.</h1>
+<p class="lead">First comes your telephone, searching a health library over a line as well encrypted as any bank's. Then comes
+somebody on the same Wi-Fi, who cannot open anything and only weighs what passes.</p>
+
+<div class="wire">
+  <div class="you">
+    <div class="who" id="you-title">Your telephone</div>
+    <div id="searching">
+      <label class="quiet" for="word">Search the health library, for example for something you would not say aloud</label>
+      <input class="search" id="word" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40" placeholder="headache">
+      <ul class="hits" id="hits"></ul>
+      <div id="tries"><p class="quiet">or watch one being typed:</p>
+        <div class="row"><button class="plain" type="button">hair loss</button><button class="plain" type="button">panic disorder</button><button class="plain" type="button">hiv</button></div></div>
+    </div>
+    <div id="reading" hidden>
+      <button class="plain" id="back">Back to the search</button>
+      <div class="page" id="page"></div>
+    </div>
+  </div>
+  <div class="post" aria-live="polite">
+    <div class="who">What passes on the wire</div>
+    <div class="letters" id="letters"></div>
+    <div class="note"><p class="quiet" id="told">Nothing yet. Every letter you type sends a sealed question and brings back a sealed answer.</p>
+      <div class="says" id="guess"></div>
+      <p id="why"></p></div>
+    <label class="switch" style="margin-top:auto"><input type="checkbox" id="fill"> <span>Fill every envelope up to the same size
+      <span class="quiet" id="cost" style="display:block;font-weight:400">One change at the library, nothing at your end.</span></span></label>
+  </div>
+</div>
+<p class="trouble" id="trouble" role="alert"></p>
+
+<section class="two">
+  <div>
+    <h2>Nothing was broken into</h2>
+    <p>While you type, a search field asks for suggestions after every letter. Each list of suggestions is a little longer or
+    shorter than the next, and encryption hides what a message says, not how long it is.</p>
+    <p>So the listener asks the library the same questions, a, b, c and so on, and keeps the letter whose answer weighs exactly
+    as much as yours. Then again for the second letter. That is all.</p>
+  </div>
+  <div>
+    <h2>Is this real?</h2>
+    <p>The line is: real HTTPS, and the listener is a separate piece of the program that gets nothing but times, directions and
+    lengths. The library is ours, small and tidy, which makes the listener's work easier than on a busy site.</p>
+    <p>Researchers showed the trick with search suggestions in 2010. In 2014 others told apart the pages of ten well-known websites
+    and named the right one 89 times in 100. <a href="/about">Sources</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>Now sit on the other side</h2>
+  <p>Five places where you are the one who listens. Each takes ten minutes, and each ends with what would have helped.</p>
+  <ul class="counters">
+    <li><a href="/stranger"><span class="sealed"></span><strong>What did the stranger read?</strong><span>Five envelopes from one evening, a new
+      evening every day. Each alone could be fifty pages. Together they are one story.</span></a></li>
+    <li><a href="/machine"><span class="sealed up"></span><strong>What was the machine asked?</strong><span>A chat machine answers word by word. You see
+      how long each word is, and you know how such machines talk.</span></a></li>
+    <li><a href="/crowd"><span class="sealed"></span><strong>Who is writing to whom?</strong><span>Eight telephones, half an hour, and only the
+      moment at which each of them blinks.</span></a></li>
+    <li><a href="/flat"><span class="sealed up"></span><strong>When was nobody home?</strong><span>A flat with five clever devices, seen from the
+      street for one day.</span></a></li>
+    <li><a href="/ledger"><span class="sealed"></span><strong>What does a payment say?</strong><span>The most famous pizza of the internet beside a
+      payment made so that the post learns little.</span></a></li>
+  </ul>
+</section>
+
+<section class="paper">
+  <h2>Do you run a website on which nobody should be found out?</h2>
+  <p>An advice centre, a doctor, a union, a paper that takes tips. Have your pages weighed, see which of them can be told apart from
+  outside, and what it costs to make them look alike.</p>
+  <a class="button" href="/yours">Weigh my site</a>
+</section>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/front.js"></script>
+</body>
+</html>

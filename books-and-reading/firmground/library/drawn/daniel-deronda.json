@@ -1,0 +1,228 @@
+{
+ "welcome": "Two books in one. In the first a proud young woman finds out what it costs to be looked after. In the second a young man who does not know where he comes from meets people who know it very well. They cross in a gambling hall, and it takes patience to see why they belong together.",
+ "carries": "Gwendolen, who is vain and frightened and never boring; and later a sick man on a bridge who has waited five years for somebody.",
+ "stretches": [
+  {
+   "id": "waiting-for-grandcourt",
+   "ground": "mud",
+   "name": "A gentleman is expected",
+   "advice": "on",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 9
+   },
+   "text": "The neighbourhood hears that a rich man has taken a house, and thinks of its daughters. That lasts a chapter; then there is archery on a lawn. The sentences are long and the irony is dry. Meanwhile you are waiting, like everybody else, for one man to appear.",
+   "miss": "How a whole county calculates and calls it something else.",
+   "detour": {
+    "title": "Chapters 9 and 10",
+    "text": "Read the talk between Gwendolen and her mother in the middle of 9, about the other girls at the archery meeting, and the last two pages of 10. The gentleman, Mr Grandcourt, is introduced in its last line. Chapter 11 begins with what he says, and with what she thinks between his sentences."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-cloister",
+   "ground": "valley",
+   "name": "A boy in the cloister",
+   "advice": "on",
+   "from": {
+    "no": 15
+   },
+   "to": {
+    "no": 15
+   },
+   "text": "In the middle of Gwendolen’s trouble the book turns round and tells Daniel’s childhood, school and university. It is a long chapter, with few scenes after the first half, and you want to know what happens in the other story. It will be a while: he keeps the stage for some chapters.",
+   "miss": "One question of a boy of thirteen on a summer day. Everything he does later comes from it.",
+   "detour": {
+    "title": "The first half of Chapter 16",
+    "text": "Read from the July sunshine in the cloister past the morning when Sir Hugo asks whether he would like to be a great singer, up to his being sent to school. The rest in one line: he helps a friend, Hans Meyrick, at his own cost, leaves Cambridge, and still does not dare to ask who his parents are. Go on at 17."
+   },
+   "stones": [
+    {
+     "no": 15,
+     "words": "a moment full of July sunshine and large pink roses",
+     "note": "A boy with a book asks his tutor a harmless question."
+    }
+   ]
+  },
+  {
+   "id": "another-london",
+   "ground": "fog",
+   "name": "Another London",
+   "advice": "on",
+   "from": {
+    "no": 31
+   },
+   "to": {
+    "no": 32
+   },
+   "text": "Daniel looks for the family of a girl he has helped, and begins to look at Jewish life, which he had never thought about. The author thinks along with him, in long sentences. She argues against prejudice, and yet some of the prejudice of 1876 is in her own words. It is uncomfortable here and there.",
+   "miss": "An evening in the synagogue at Frankfurt. He does not understand the words, and is moved.",
+   "detour": {
+    "title": "Chapters 32 and 33",
+    "text": "Read the evening in Frankfurt in 32 and the second-hand bookshop in 33. To know: the girl, Mirah, is looking for her mother and her brother Ezra. In the bookshop sits a sick, learned man who grips Daniel by the arm and asks a question. Near by is a pawnbroker called Ezra Cohen. Chapter 34 takes you to his table on a Friday evening."
+   },
+   "stones": [
+    {
+     "no": 31,
+     "words": "meaning to find his way to the synagogue",
+     "note": "Frankfurt, the old street and the synagogue."
+    },
+    {
+     "no": 32,
+     "words": "A man in threadbare clothing",
+     "note": "A figure like a prophet, reading yesterday’s Times."
+    }
+   ]
+  },
+  {
+   "id": "the-one-who-waits",
+   "ground": "fog",
+   "name": "The one who waits",
+   "advice": "on",
+   "from": {
+    "no": 37
+   },
+   "to": {
+    "no": 37
+   },
+   "text": "Hardly any action and no talk: the inner life of Mordecai, who is ill, poor and full of a great thought, and who needs somebody to hand it on to. These are some of the longest sentences in the book. The author asks for your patience with a man at whom others smile.",
+   "miss": "Why he is waiting, and how he teaches a small boy verses that the boy does not understand.",
+   "detour": {
+    "title": "The middle of Chapter 38",
+    "text": "Read the page about Blackfriars Bridge and the page about little Jacob, who repeats Hebrew poems and pulls faces. To know: Mordecai expects a friend who will carry on his thoughts, and sees him in his mind coming out of a golden evening sky. Keep that picture until Chapter 40."
+   },
+   "stones": [
+    {
+     "no": 37,
+     "words": "Leaning on the parapet of Blackfriar’s Bridge",
+     "note": "The bridge, the river, and a figure against the light."
+    },
+    {
+     "no": 37,
+     "words": "he would begin to repeat a Hebrew poem of his own",
+     "note": "A boy learns verses as if they were a game."
+    }
+   ]
+  },
+  {
+   "id": "hand-and-banner",
+   "ground": "fog",
+   "name": "The talk at the Hand and Banner",
+   "advice": "on",
+   "from": {
+    "no": 40
+   },
+   "to": {
+    "no": 41
+   },
+   "text": "First Daniel weighs in his mind what one owes to a man with a vision. Then working men sit in a small room over their pipes and discuss whether a people should dissolve among the others or have a country and a future of its own. It is a real debate, and you have to follow it as if you sat there.",
+   "miss": "A question that was not settled in 1876 and has occupied the world ever since, put by somebody whose life hangs on it.",
+   "detour": {
+    "title": "Chapters 41 and 42",
+    "text": "Leave out 41. In 42 read the arrival at the club, then Mordecai’s speeches; the objections of the others you may skim. If you are too tired for it, read the last two pages and come back another day. To know: Daniel has listened, and is no longer a mere visitor. The two stay behind alone, and 43 goes on from there."
+   },
+   "stones": [
+    {
+     "no": 41,
+     "words": "Half-a-dozen men of various ages",
+     "note": "The small room, the pipes, and who sits there."
+    },
+    {
+     "no": 41,
+     "words": "Is it rational to drain away the sap of special kindred",
+     "note": "Mordecai says what is lost when a people forgets itself."
+    },
+    {
+     "no": 41,
+     "words": "The divine principle of our race is action",
+     "note": "The end of his speech, hardly louder than a whisper."
+    }
+   ]
+  },
+  {
+   "id": "hans-writes",
+   "ground": "scree",
+   "name": "Hans writes a letter",
+   "advice": "around",
+   "from": {
+    "no": 51
+   },
+   "to": {
+    "no": 51,
+    "words": "Your devoted, HANS MEYRICK"
+   },
+   "text": "You come from one of the great conversations of the book, and now a painter writes seven pages of jokes about elephants, politics and himself. Every sentence turns a somersault, and half of the allusions are lost today. He does not know what he is interrupting; the author does.",
+   "miss": "How somebody sounds who is in love and makes fun of it.",
+   "detour": {
+    "title": "Go to the end of the letter",
+    "text": "In Chapter 52 start after the signature. From the letter you need three things: Hans is painting and has hopes of Mirah, she seems sad to him, and Gwendolen has gone yachting on the Mediterranean."
+   },
+   "stones": []
+  },
+  {
+   "id": "meanwhile-the-rectory",
+   "ground": "mud",
+   "name": "Meanwhile at the rectory",
+   "advice": "around",
+   "from": {
+    "no": 57
+   },
+   "to": {
+    "no": 57
+   },
+   "text": "After the strongest chapters of the book you are back in the country, where the peonies bloom and the rector writes articles. The author wants the contrast: here a year has passed and hardly anything has changed. It is well meant, and you are impatient.",
+   "miss": "Rex, a decent young man who was left behind in Chapter 7 and is still not over it.",
+   "detour": {
+    "title": "The last pages of Chapter 58",
+    "text": "Read only the end, when the rector comes in with news. There is nothing in it that you do not know already; only the family hears it now. Then go on at Chapter 59."
+   },
+   "stones": []
+  }
+ ],
+ "hills": [
+  {
+   "name": "The roulette table",
+   "at": {
+    "no": 0
+   },
+   "text": "Chapter 1. She is winning, and somebody is looking at her. From then on it goes differently."
+  },
+  {
+   "name": "Evening on the Thames",
+   "at": {
+    "no": 16
+   },
+   "text": "Chapter 17. A young man rows alone toward sunset, singing, and sees a girl on the bank."
+  },
+  {
+   "name": "The musician tells the truth",
+   "at": {
+    "no": 22
+   },
+   "text": "Chapter 23. Gwendolen asks a great musician whether she has talent. He answers. Anyone who has ever wanted to be an artist will sit up straight."
+  },
+  {
+   "name": "The bridge",
+   "at": {
+    "no": 39
+   },
+   "text": "Chapter 40. Two people who have waited for something, one of them without knowing it, and an evening sky over the river."
+  },
+  {
+   "name": "A hotel in Genoa",
+   "at": {
+    "no": 50
+   },
+   "text": "Chapter 51. A door is opened, and a woman says things that women in novels did not say."
+  },
+  {
+   "name": "The blue Mediterranean",
+   "at": {
+    "no": 53
+   },
+   "text": "Chapter 54. A small yacht, fine weather, two people, and no way to get out of each other’s sight."
+  }
+ ]
+}

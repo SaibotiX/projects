@@ -1,0 +1,187 @@
+{
+ "welcome": "A young woman wants to do something great with her life, and lives near a town where people mostly want a good dinner and a good name. It is a slow walk through a whole town. The author stops often to think aloud, and she is worth listening to.",
+ "carries": "She understands everybody, also the ones you would rather laugh at. Sooner or later there is a sentence about you.",
+ "stretches": [
+  {
+   "id": "a-town-walks-in",
+   "ground": "thicket",
+   "name": "A town walks in",
+   "advice": "on",
+   "from": {
+    "no": 11
+   },
+   "to": {
+    "no": 14
+   },
+   "text": "You have just got to know Miss Brooke, and she leaves the page for eight chapters. Instead come a doctor, a manufacturer’s family, a banker, a rich old uncle and his nurse, all related to each other. It feels like the wrong book. It is the same one: from here on it is about a town.",
+   "miss": "Fred at breakfast, and Mary Garth, who says what she thinks. Both will be good company.",
+   "detour": {
+    "title": "Chapters 11 to 14, with a list",
+    "text": "Read 11 and 12, skim 13 and 14. The list: Lydgate, the new doctor. Mr Vincy, manufacturer and mayor, with his son Fred, who has debts, and his daughter Rosamond. Mr Bulstrode, the pious banker, husband of Vincy’s sister. Old Mr Featherstone of Stone Court, Fred’s rich uncle. Mary Garth, who nurses him and whom Fred likes. More you need not remember."
+   },
+   "stones": [
+    {
+     "no": 12,
+     "note": "Stone Court: a sickroom, a mean old man, and two young women in front of one mirror."
+    }
+   ]
+  },
+  {
+   "id": "doctor-and-chaplain",
+   "ground": "marsh",
+   "name": "The doctor and the chaplain",
+   "advice": "around",
+   "from": {
+    "no": 15
+   },
+   "to": {
+    "no": 18
+   },
+   "text": "First a long chapter on how a young man fell in love with anatomy and what French medicine knew in 1829. Then the town argues for weeks over which clergyman shall be paid for visiting the hospital. The author knows that this is small; she wants to show how small things hold a man fast.",
+   "miss": "How a proud man gives way a little for the first time. Much later you will think of it.",
+   "detour": {
+    "title": "Chapters 15 to 18",
+    "text": "Read the last quarter of 15, set in a Paris theatre, then the visit to the Vicar in 17. Take 16 and 18 from their last pages. Afterwards you should know: Lydgate wants to discover something, he needs the banker for his hospital, and he likes the Vicar, Mr Farebrother, whom the banker does not. The path goes on in Chapter 19, in Rome."
+   },
+   "stones": [
+    {
+     "no": 15,
+     "words": "Lydgate was in love with this actress",
+     "note": "A Paris theatre, and what the young doctor learns there. Quite a different novel for four pages."
+    },
+    {
+     "no": 17,
+     "note": "The Vicar’s home: three old-fashioned ladies, a pipe, and drawers full of insects."
+    }
+   ]
+  },
+  {
+   "id": "freds-debt",
+   "ground": "valley",
+   "name": "Fred and the horse",
+   "advice": "around",
+   "from": {
+    "no": 23
+   },
+   "to": {
+    "no": 23
+   },
+   "text": "From Rome back to a young man who owes a hundred and sixty pounds, and to how hopefully one can think about that. Hardly anybody speaks. Then he rides to a horse fair. If you are waiting for news of Dorothea, this chapter is long.",
+   "miss": "A very exact and funny account of how somebody talks himself into something.",
+   "detour": {
+    "title": "Go on at Chapter 24",
+    "text": "Know only this: Fred owes money, good Caleb Garth has signed for him, and Fred hopes to make up the rest by a bargain with a horse. Chapter 24 takes you to the Garths’ kitchen, and there it matters."
+   },
+   "stones": []
+  },
+  {
+   "id": "waiting-relations",
+   "ground": "mud",
+   "name": "The waiting relations",
+   "advice": "around",
+   "from": {
+    "no": 32
+   },
+   "to": {
+    "no": 32
+   },
+   "text": "Old Mr Featherstone is ill in bed, and his brothers, sisters and cousins sit downstairs eating his ham and watching each other. It is a comedy, but one in which nothing moves, and the names are hard to keep apart. You need not keep them apart.",
+   "miss": "An auctioneer who admires his own sentences.",
+   "detour": {
+    "title": "Chapter 32 in five minutes",
+    "text": "Read the first page and then the last three, with Mr Trumbull the auctioneer. All you need: everybody hopes to be in the will, and nobody trusts anybody. Do not leave out Chapter 33, which follows. It is short and very quiet."
+   },
+   "stones": []
+  },
+  {
+   "id": "reforms",
+   "ground": "marsh",
+   "name": "Reforms, large and small",
+   "advice": "around",
+   "from": {
+    "no": 45
+   },
+   "to": {
+    "no": 46
+   },
+   "text": "What the whole town says about the new hospital, from the doctors down to the landlady of the Tankard; then what it says about the Reform Bill of the 1830s. Gossip about medicine and talk about politics, one after the other. English readers of 1871 smiled at things that need a footnote today.",
+   "miss": "Mrs Dollop, who is sure that doctors let people die in order to cut them up.",
+   "detour": {
+    "title": "Chapters 45 and 46",
+    "text": "Read the first three pages of 45 and its last two. Leave out 46. To know: the other doctors dislike Lydgate, also because he does not sell the medicines he orders. Mr Brooke wants to get into Parliament, and Will Ladislaw writes his newspaper, the “Pioneer”, for him. The path goes on in Chapter 47."
+   },
+   "stones": [
+    {
+     "no": 45,
+     "words": "He could only get a complete skeleton",
+     "note": "The last two pages: an evening talk about a man who stole bones at night to learn from them."
+    }
+   ]
+  },
+  {
+   "id": "auction",
+   "ground": "mud",
+   "name": "The auction",
+   "advice": "around",
+   "from": {
+    "no": 60
+   },
+   "to": {
+    "no": 60,
+    "words": "whereupon he pushed his way towards the bow-window and went out"
+   },
+   "text": "A house is sold up, and the auctioneer speaks about every fender and every print. Ten pages of jokes from a time when an auction was as good as a fair. If you do not laugh, nothing is wrong with you.",
+   "miss": "Mr Trumbull at the height of his powers.",
+   "detour": {
+    "title": "Begin Chapter 60 at the glass of water",
+    "text": "Will Ladislaw is there to buy a picture for the banker’s wife. Start where he has bought it and goes out for a glass of water. A stranger speaks to him there, and the rest of the chapter counts."
+   },
+   "stones": []
+  }
+ ],
+ "hills": [
+  {
+   "name": "Rome",
+   "at": {
+    "no": 20
+   },
+   "text": "Chapter 20. Somebody sits crying in a fine apartment and cannot say why. The page about the squirrel’s heartbeat is here."
+  },
+  {
+   "name": "The small hours",
+   "at": {
+    "no": 33
+   },
+   "text": "Chapter 33. A sickroom after midnight, an old man, a young woman, and a key. Eight pages without a superfluous word."
+  },
+  {
+   "name": "A light on the stairs",
+   "at": {
+    "no": 42
+   },
+   "text": "Chapter 42. A walk in the garden, a long evening behind a closed door. Nobody shouts, and you hold your breath."
+  },
+  {
+   "name": "A plain black gown",
+   "at": {
+    "no": 74
+   },
+   "text": "Chapter 74. Somebody you had taken for a minor figure goes upstairs, locks the door, and comes down again."
+  },
+  {
+   "name": "The window in the morning",
+   "at": {
+    "no": 80
+   },
+   "text": "Chapter 80. A bad night, and what can be seen from the window when it is over."
+  },
+  {
+   "name": "The last paragraph",
+   "at": {
+    "no": 87,
+    "words": "Her finely touched spirit had still its fine issues"
+   },
+   "text": "The end of the Finale. Many people know the last sentence by heart. It is better when you have walked there."
+  }
+ ]
+}

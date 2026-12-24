@@ -1,0 +1,220 @@
+{
+ "welcome": "A young woman has read many novels and marries a country doctor who has read none. There is no villain and hardly an adventure. Flaubert looks at everything, a cap, a cake, a wet street, with the same terrible patience, and after a while you look like that too.",
+ "carries": "The exactness. Someone says something foolish, and you laugh, and then you remember when you said it yourself.",
+ "stretches": [
+  {
+   "id": "the-wrong-person",
+   "ground": "valley",
+   "name": "The wrong person",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0
+   },
+   "text": "The book has a woman’s name, and it begins with a clumsy boy at school. A whole chapter goes by with his cap, his parents, his examinations and his first marriage. You are not in the wrong book. She comes in Chapter 2.",
+   "miss": "Where the husband comes from. He is the one people forget, and Flaubert begins with him for a reason.",
+   "detour": {
+    "title": "The first three pages of Part I, Chapter 1",
+    "text": "Read the scene in the classroom, which is short and cruel. What follows you can walk through quickly: Charles is good-natured and slow, his mother has decided everything for him, his studies, his practice in Tostes and a wife with a small income. With that you can begin Chapter 2, where he is called to a farm at night."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "It was one of those head-gears",
+     "note": "The description of a cap. If you find it funny, you and Flaubert will get on."
+    }
+   ]
+  },
+  {
+   "id": "the-house-in-tostes",
+   "ground": "mud",
+   "name": "The house in Tostes",
+   "advice": "on",
+   "from": {
+    "no": 4
+   },
+   "to": {
+    "no": 6
+   },
+   "text": "Wallpaper, a garden, what she read as a girl, what he talks about at supper. Three short chapters in which nothing happens, and in which that is exactly the matter. There is almost no conversation, only days.",
+   "miss": "How somebody comes to expect from life what stands in novels. The whole book grows out of Chapter 6.",
+   "detour": {
+    "title": "Part I, Chapter 6",
+    "text": "Chapter 5, the house, can be skimmed. Read Chapter 6, about the convent school and the books that went round there in secret, and in Chapter 7 the walk with the little dog. Then somebody sends an invitation to a château, and Chapter 8 is one of the bright places."
+   },
+   "stones": [
+    {
+     "no": 5,
+     "note": "What a girl of fifteen reads when nobody is looking, and what it does."
+    },
+    {
+     "no": 6,
+     "words": "Emma repeated to herself",
+     "note": "One question, asked aloud on a lawn, with only a greyhound listening."
+    }
+   ]
+  },
+  {
+   "id": "waiting",
+   "ground": "mud",
+   "name": "Waiting for something",
+   "advice": "on",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 8
+   },
+   "text": "More than a year goes by in one chapter. She buys a map of Paris, she stops playing the piano, it rains. You are bored with her, and that is what the chapter is made for; only you did not ask for it.",
+   "miss": "Boredom described so exactly that it becomes interesting, now and then.",
+   "detour": {
+    "title": "The second half of Part I, Chapter 9",
+    "text": "Read the first two pages, with the cigar case and the map, and then the last three, from the organ-grinder on. In between she subscribes to magazines, trains a maid and is ashamed of her husband. At the end they decide to move to another town, Yonville, and there the book gets company."
+   },
+   "stones": [
+    {
+     "no": 8,
+     "words": "The man turned his handle",
+     "note": "An organ-grinder under the window: dancers as big as a finger, and music from a world elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "yonville",
+   "ground": "heath",
+   "name": "The road to Yonville",
+   "advice": "around",
+   "from": {
+    "no": 9
+   },
+   "to": {
+    "no": 9,
+    "words": "or regret the burials"
+   },
+   "text": "Part II opens like a guidebook: the hill, the river, the cheese, the church, the chemist’s shop front. Nobody is on the street. Flaubert builds the stage plank by plank before he lets anyone step on it.",
+   "miss": "A gravedigger who grows potatoes in the churchyard and does not quite know what to hope for.",
+   "detour": {
+    "title": "Part II, Chapter 1, at the inn",
+    "text": "Go on a few pages later, in the kitchen of the Lion d’Or, on the evening when the coach is expected. All you need of the map is one street, one square, the inn, and opposite it a chemist, Homais, who has written his name on everything he owns."
+   },
+   "stones": [
+    {
+     "no": 9,
+     "words": "But that which most attracts the eye",
+     "note": "The chemist’s shop, with all its inscriptions. You know the man before you have met him."
+    }
+   ]
+  },
+  {
+   "id": "the-agricultural-show",
+   "ground": "marsh",
+   "name": "The agricultural show",
+   "advice": "on",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 16
+   },
+   "text": "Firemen, flags, cattle, an official who comes late, and speeches about manure and the monarchy, given at length. It is the longest chapter of the book. The speeches are meant to be empty; that does not make them shorter, unless you hear what is being whispered above them.",
+   "miss": "Two speeches at once, one from the platform and one at a window. It is the most famous trick in the book and it is very funny.",
+   "detour": {
+    "title": "Part II, Chapter 8, from the town hall window on",
+    "text": "Leave out the morning. Come in where two people go up to the empty council-room on the first floor and sit down at the window. Stay until the old servant has got her medal. The banquet, the fireworks and the chemist’s newspaper article are a dessert for those who are still hungry."
+   },
+   "stones": [
+    {
+     "no": 16,
+     "words": "had gone up to the first floor of the town hall, to the “council-room,”",
+     "note": "Here it begins: below they praise farming, above somebody praises something else."
+    },
+    {
+     "no": 16,
+     "words": "Then there came forward on the platform",
+     "note": "An old woman is called up for a medal. The laughter stops for a page."
+    }
+   ]
+  },
+  {
+   "id": "the-long-winter",
+   "ground": "mud",
+   "name": "The long winter",
+   "advice": "around",
+   "from": {
+    "no": 22
+   },
+   "to": {
+    "no": 22
+   },
+   "text": "Somebody is ill, slowly gets better, and turns to religion for a while. Bills are written, visitors sit about, the priest and the chemist quarrel over the theatre. After the chapters before it this feels like a room with the curtains drawn.",
+   "miss": "How the draper lends money. It is dry, and it is the quietest danger in the book.",
+   "detour": {
+    "title": "Part II, Chapter 14, the first two pages",
+    "text": "Read the beginning, about the bills, and remember that Charles has now signed papers for the draper, Lheureux. The piety and the visitors can go. In spring the chemist recommends an evening at the opera in Rouen, and with Chapter 15 you are sitting in the theatre."
+   },
+   "stones": [
+    {
+     "no": 22,
+     "words": "he thoroughly understood the uncorking",
+     "note": "How to open a bottle of cider, according to an expert. A little rest in the garden."
+    }
+   ]
+  },
+  {
+   "id": "the-last-three-chapters",
+   "ground": "mud",
+   "name": "The last three chapters",
+   "advice": "on",
+   "from": {
+    "no": 32
+   },
+   "to": {
+    "no": 34
+   },
+   "text": "The book could have stopped, and it does not. It stays in the village for three more chapters and looks at who says what, who pays what, and who gets on in the world. It is slow and grey, and it is meant to be hard to bear.",
+   "miss": "The last sentence. It is about somebody unimportant, and it is one of the bitterest there are.",
+   "detour": {
+    "title": "Part III, Chapter 11",
+    "text": "If you have no strength left, wait a day and then read only the last chapter. It is told quickly and closes every account that was opened, including the money. Chapters 9 and 10 stand still over a few days; go through them at your own pace, or do not."
+   },
+   "stones": [
+    {
+     "no": 33,
+     "note": "An old farmer rides through the night. You need not know more than that to feel it."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The ball",
+   "at": {
+    "no": 7
+   },
+   "text": "Part I, Chapter 8. One night in a château, candles, a waltz. You understand at once why the days after it are so long."
+  },
+  {
+   "name": "A step for science",
+   "at": {
+    "no": 19
+   },
+   "text": "Part II, Chapter 11. The chemist has read an article and persuades the doctor to try something new. You will want to call out to them."
+  },
+  {
+   "name": "The cathedral",
+   "at": {
+    "no": 24
+   },
+   "text": "Part III, Chapter 1. A young man waits in the cathedral of Rouen, and a guide insists on showing the sights. Comic, and more than that."
+  },
+  {
+   "name": "The door of La Huchette",
+   "at": {
+    "no": 31
+   },
+   "text": "Part III, Chapter 8. From here you read to the end of the chapter in one go. Not late in the evening."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The crowd: Unopened</title>
+<meta name="description" content="Eight telephones and the moments at which they send and receive: who writes to whom?">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1>Who is writing to whom?</h1>
+<p class="lead">Eight people use the same well encrypted messenger for half an hour. A stroke upwards: this telephone sent something. A
+stroke downwards: it received something. Three pairs are writing to each other.</p>
+<p>Press two telephones to compare them. Whatever one sends, the other must receive a moment later. All eight also write to people
+elsewhere, so not every stroke has a partner here.</p>
+<div class="lanes" id="lanes"></div>
+<div class="paper" id="pair" style="margin-top:14px" aria-live="polite"><p class="quiet" style="margin:0">Choose two telephones.</p></div>
+<div class="row" id="found" style="margin-top:14px"></div>
+<section class="two">
+  <div>
+    <h2>What if the messenger waits?</h2>
+    <p>The company in the middle could hold every message back for a random while. Choose the longest wait and see how the picture above
+    changes, and how many of the three pairs a simple program still finds in 100 other crowds.</p>
+    <label for="hold"><strong>Messages wait up to</strong></label>
+    <div class="row"><select id="hold"><option value="0">not at all</option><option value="10">10 seconds</option><option value="60">1 minute</option><option value="300">5 minutes</option><option value="cover">no wait, but every telephone sends and receives every 10 seconds, filled or empty</option></select></div>
+    <p id="score" style="margin-top:12px" aria-live="polite"></p>
+  </div>
+  <div>
+    <h2>Why it matters</h2>
+    <p>A messenger with perfect encryption hides what you write. That you write to a lawyer every night at eleven is not
+    in the message, it is in the moment. In 2020 researchers recognised in this way who belonged to a channel, on the traffic of Telegram,
+    Signal and WhatsApp.</p>
+    <p class="quiet">These eight people are made up by the computer, anew for each crowd.</p>
+  </div>
+</section>
+<div class="row" style="margin-top:26px"><button class="plain" id="again">Another crowd</button><a href="/flat">Next: when was nobody home?</a></div>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/crowd.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A sealed letter</title>
+<style>body{margin:0;background:#1a1740;color:#f4ecdf;font:18px/1.5 "Noto Sans",system-ui,sans-serif}main{max-width:700px;margin:0 auto;padding:1rem 1.2rem 3rem}
+h1,h2{font-family:"Courier 10 Pitch","Nimbus Mono PS","Courier New",monospace;line-height:1.15}h2{font-size:1.3rem;margin-top:2rem}label{display:block;margin:.8rem 0}
+textarea,input{font:inherit;width:100%;box-sizing:border-box;padding:.5rem;background:#fff;color:#2a1a10;border:2px solid #2a1a10}textarea{min-height:9rem}#sealed{min-height:5rem;font-family:monospace;font-size:.8rem}
+button{font:inherit;font-weight:700;background:#e2ab3c;color:#251a00;border:0;padding:.6rem 1.1rem;margin:.3rem .4rem .3rem 0;cursor:pointer}:focus-visible{outline:3px solid #7fe0ff;outline-offset:3px}
+code{overflow-wrap:anywhere;user-select:all}#say{font-weight:700}.err{background:#a11a00;padding:.5rem .8rem}</style></head><body><main>
+<h1>A sealed letter to the house</h1>
+<p>The computer in the house is asleep? Write here. This page closes your letter on your own device, so that only the owner can open it. A porter keeps it until the house wakes up, and cannot read it.</p>
+<noscript><p class="err">Sealing needs scripts. Open this file in the ordinary browser of your computer or phone; it works there without the internet.</p></noscript>
+<label>Your letter<textarea id="text" maxlength="20000"></textarea></label>
+<label>A file with it, if you like (up to 15 MB)<input type="file" id="file"></label>
+<button id="go">Seal it</button><p id="say" role="status"></p>
+<form id="hand" method="post" action="%DROP%" hidden><h2>Now give it to the porter</h2>
+<p><b>If this page is open in Tor Browser:</b> <button>Hand it over</button></p>
+<p><b>Otherwise:</b> <button type="button" id="save">Save the sealed letter</button> <button type="button" id="copy">Copy it</button><br>Then open this address in Tor Browser, or in Onion Browser on an iPhone, and leave it there. No key is needed: <code>%DROP%</code></p>
+<label>The sealed letter<textarea id="sealed" name="sealed" readonly></textarea></label></form>
+<p><small>Keep this file as you keep your key: it says that a letter comes from you.</small></p></main>
+<script>
+const BOX="%BOX%",PROOF="%PROOF%",$=i=>document.getElementById(i),hex=h=>Uint8Array.from(h.match(/../g),x=>parseInt(x,16));
+let blob;
+const join=(...p)=>{const o=new Uint8Array(p.reduce((n,x)=>n+x.length,0));let i=0;for(const x of p){o.set(x,i);i+=x.length}return o};
+async function seal(text,file){
+  const S=crypto.subtle,E=new TextEncoder,curve={name:'ECDH',namedCurve:'P-256'},box=hex(BOX);
+  const data=file?new Uint8Array(await file.arrayBuffer()):new Uint8Array;
+  const head=E.encode(JSON.stringify({proof:PROOF,text,name:file?file.name:'',size:data.length})),n=head.length;
+  const plain=join(new Uint8Array([n>>>24,n>>>16&255,n>>>8&255,n&255]),head,data);
+  let size=4096;while(size<plain.length+89)size*=2;if(size>16777216)throw new Error('large');
+  const once=await S.generateKey(curve,false,['deriveBits']),pub=new Uint8Array(await S.exportKey('raw',once.publicKey));
+  const shared=await S.deriveBits({name:'ECDH',public:await S.importKey('raw',box,curve,false,[])},once.privateKey,256);
+  const key=await S.deriveKey({name:'HKDF',hash:'SHA-256',salt:join(pub,box),info:E.encode('nohousehere letter 1')},await S.importKey('raw',shared,'HKDF',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt']);
+  const start=join(E.encode('NOHOUSE1'),pub),full=new Uint8Array(size-89);full.set(plain);
+  return join(start,new Uint8Array(await S.encrypt({name:'AES-GCM',iv:new Uint8Array(12),additionalData:start},key,full)));
+}
+$('go').onclick=async()=>{
+  const text=$('text').value.trim(),file=$('file').files[0];
+  if(!text&&!file){$('say').textContent='Write something first, or choose a file.';return}
+  $('say').textContent='Sealing …';
+  try{blob=await seal(text,file)}catch(e){$('say').textContent=e.message==='large'?'That file is too large. The porter takes up to 15 MB.':'This browser cannot seal. Try the ordinary browser of a newer computer or phone.';return}
+  let s='';for(let i=0;i<blob.length;i+=32768)s+=String.fromCharCode(...blob.subarray(i,i+32768));
+  $('sealed').value=blob.length>1048576?'':btoa(s);$('copy').hidden=blob.length>1048576;$('hand').querySelector('button').disabled=blob.length>1048576;
+  $('hand').hidden=false;$('say').textContent=blob.length>1048576?'Sealed. It is large: save it, and leave the file with the porter.':'Sealed. Nobody can read it now, not even you.';$('hand').scrollIntoView();
+};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([blob]));a.download='letter.sealed';a.click()};
+$('copy').onclick=()=>{$('sealed').select();document.execCommand('copy');$('say').textContent='Copied.'};
+</script></body></html>

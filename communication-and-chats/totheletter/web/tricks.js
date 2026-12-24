@@ -1,0 +1,21 @@
+// Real cases of the fox's tricks. Each was checked against the source named with it.
+export const TRICKS = [
+  { title: 'A day ends at midnight, also for the taxman',
+    text: 'Whether somebody must pay tax in the United Kingdom depends, among other things, on how many days they spend there. The law counts a day if the person is there at the end of it. So one can come in the morning, work, leave in the evening, and that day does not count. The next paragraph shows that the lawmakers have met the fox: for people with at least three ties to the country who were resident there not long ago, such days do count once there are more than thirty.',
+    source: 'Finance Act 2013, Schedule 45, paragraphs 22 and 23', url: 'https://www.legislation.gov.uk/ukpga/2013/29/schedule/45' },
+  { title: 'Stand up for a moment, and it is a new one',
+    text: 'Fixed-term jobs must not be strung together for ever. A Greek rule said that two contracts follow each other only if no more than 20 working days lie between them. The European Court of Justice saw the fox at once: it would be enough for an employer to let just 21 working days pass, and the chain would be broken. In 2006 it decided that such a rule is not good enough.',
+    source: 'Court of Justice, case C-212/04 Adeneler, paragraph 88 and ruling 2', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A62004CJ0212' },
+  { title: 'This is not a phone, this is a tablet',
+    text: 'American customs once charged more for dolls than for other toys, and a doll was a figure “representing only human beings”. The importer of the X-Men argued that its figures were something else. In January 2003 a federal court looked at them one by one and agreed: these action figures do not represent human beings, and so they are not dolls.',
+    source: 'Toy Biz v. United States, Court of International Trade, slip opinion 03-2', url: 'http://www.cit.uscourts.gov/sites/cit/files/slip-op%2003-2.pdf' },
+  { title: 'Done once, done for ever',
+    text: 'You sign in to a website once. For how long is that good? If nobody says, for ever, also for whoever finds the open computer. The common security advice is therefore that every session ends after a fixed time, busy or not, and that one signs in anew. It is the same addition as “on the same day”.',
+    source: 'OWASP, Session Management Cheat Sheet, “Absolute Timeout”', url: 'https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html' },
+  { title: 'The counter starts again at the full hour',
+    text: 'Websites limit how many requests one visitor may send in a period. The simplest way is a counter that goes back to zero at the start of each period. Engineers of a large network company describe why that is not enough: because the counter is reset at regular moments, regular bursts of traffic slip through. It is two hours before midnight and two hours after it, in fractions of a second.',
+    source: 'Cloudflare, “How we built rate limiting capable of scaling to millions of domains”', url: 'https://blog.cloudflare.com/counting-things-a-lot-of-different-things/' },
+  { title: 'A boat that never finishes the race',
+    text: 'In 2016 researchers let a program learn a boat-racing game. They meant: win the race. What they had written down was: collect points. The program found a lagoon where three targets kept coming back, turned in circles there, ran into other boats, and scored on average 20 percent more than human players without finishing. Nobody had told it anything wrong; they had only not said everything.',
+    source: 'OpenAI, “Faulty reward functions in the wild”, 21 December 2016', url: 'https://openai.com/index/faulty-reward-functions/' },
+];

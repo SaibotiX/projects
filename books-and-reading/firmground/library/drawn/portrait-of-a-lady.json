@@ -1,0 +1,206 @@
+{
+ "welcome": "A young American with a good head and no plan comes to Europe, and everybody who meets her wants to see what she will do with her life. It is a slow book that keeps getting tighter. For the first third you drink tea; after that you will no longer want to be disturbed.",
+ "carries": "The conversations. People are polite, quick and not quite honest, and you soon hear what they leave out. Whenever somebody speaks, the ground is firm.",
+ "stretches": [
+  {
+   "id": "tea-on-the-lawn",
+   "ground": "mud",
+   "name": "Tea on the lawn",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0,
+    "words": "gave him a mild, responsive smile"
+   },
+   "text": "Three gentlemen and two dogs on a lawn. Before anybody says a word you learn about the light, the house, the history of the house, the cups, the slippers and the beards. It is the slowest door into the book, and you are standing in front of it with your coat on.",
+   "miss": "The house, Gardencourt. It is lovely, and one is glad later to know what it looks like in the evening sun.",
+   "detour": {
+    "title": "Chapter 1: begin with the talk",
+    "text": "Read the first paragraph, then go to the first spoken words, where the old man says that he is getting on very well. You need to know: he is Mr. Touchett, an American banker; the thin young man is his son Ralph; the handsome one is his friend Lord Warburton. A few pages later somebody new steps out of the house."
+   }
+  },
+  {
+   "id": "back-in-albany",
+   "ground": "valley",
+   "name": "Back in Albany",
+   "advice": "around",
+   "from": {
+    "no": 2
+   },
+   "to": {
+    "no": 3
+   },
+   "text": "Isabel has only just arrived, and at once you are led away again: back to America, to an aunt, a grandmother’s house, two sisters and a charming father who gambled. It is told neatly and without haste. You wanted to stay on the lawn.",
+   "miss": "A child who is allowed to read whatever she likes in a musty room with a bolted door. It explains a good deal.",
+   "detour": {
+    "title": "Chapters 3 and 4",
+    "text": "Read in Chapter 3 how the aunt walks in on Isabel and her book; it is short and funny. Chapter 4 you may leave out. You need to know: Isabel’s father has died, there is little money and she knows nothing about it, the aunt takes her to Europe, and a certain Caspar Goodwood from Boston has called on her and gone away again. Chapter 5 is back in England."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "It was in the “office” still that Isabel was sitting",
+     "note": "A stranger with odd manners asks what the house would cost. It is the aunt."
+    }
+   ]
+  },
+  {
+   "id": "many-theories",
+   "ground": "fog",
+   "name": "A young person of many theories",
+   "advice": "around",
+   "from": {
+    "no": 5
+   },
+   "to": {
+    "no": 5,
+    "words": "make the unfortunate condition of others a subject of special attention"
+   },
+   "text": "The author explains his heroine: what she thinks of herself, of marriage, of happiness, of her friend who writes for the papers. He is fond of her and laughs at her a little, but nobody comes in and nothing is said aloud. It is like a long letter of recommendation.",
+   "miss": "The faults of Isabel, listed by somebody who loves her. Later you will look back and see that all of it was there.",
+   "detour": {
+    "title": "Chapter 6, first half",
+    "text": "Read the first page and go on where England is “a revelation to her” and she puts questions to her old uncle. You need to know: she wants to be free and good and thinks highly of her own judgement, and her best friend Henrietta Stackpole is a journalist. Henrietta comes herself soon enough."
+   }
+  },
+  {
+   "id": "winter-abroad",
+   "ground": "mud",
+   "name": "A winter abroad",
+   "advice": "around",
+   "from": {
+    "no": 19,
+    "words": "Mrs. Touchett had no purpose of awaiting in London"
+   },
+   "to": {
+    "no": 20
+   },
+   "text": "Something important has just been settled, and now everybody travels. Paris, where rich Americans pay each other visits; the coast; walks by the sea with thoughts about oneself. The author is waiting until he can get her to Italy, and so are you.",
+   "miss": "Mr. Rosier, who knows every auction in Paris and turns up again much later. And a good talk with Ralph by the sea.",
+   "detour": {
+    "title": "From the second half of Chapter 20 to Chapter 21",
+    "text": "Leave Paris out and read in Chapter 21 only the talk with Ralph, which begins with a question she has long wanted to put to him. You need to know: Isabel thinks about her new position and is a little afraid of it, and Ned Rosier is a nice young man who collects pretty things. Chapter 22 begins in Italy, with new people."
+   },
+   "stones": [
+    {
+     "no": 20,
+     "words": "I want to ask you something",
+     "note": "Isabel asks Ralph a straight question, and he answers almost straight."
+    }
+   ]
+  },
+  {
+   "id": "a-year-goes-by",
+   "ground": "heath",
+   "name": "A year goes by",
+   "advice": "around",
+   "from": {
+    "no": 30
+   },
+   "to": {
+    "no": 30
+   },
+   "text": "Isabel stands at a window and waits for a visitor, and before he may come in, the author tells you a whole year: her sister’s visit, Paris, London in the fog, Rome, then Greece and Egypt. Nobody speaks. It is a suitcase full of labels.",
+   "miss": "An evening in London, where she walks alone from the station to her hotel and is happy about it.",
+   "detour": {
+    "title": "Chapter 31",
+    "text": "Read the first page, with the window, and then begin Chapter 32: there the visitor comes. You need to know: a year has passed, Isabel has seen half the world together with Madame Merle, and in spring she was in Rome for some weeks, where Mr. Osmond came to see her every day."
+   },
+   "stones": [
+    {
+     "no": 30,
+     "words": "Our young lady’s courage, however, might have been taken",
+     "note": "She sees off a train and has London to herself."
+    }
+   ]
+  },
+  {
+   "id": "ralph-looks-on",
+   "ground": "fog",
+   "name": "Ralph looks on",
+   "advice": "on",
+   "from": {
+    "no": 38
+   },
+   "to": {
+    "no": 38,
+    "words": "had notified her of his arrival in Rome"
+   },
+   "text": "The book has jumped over a good deal of time, and now Ralph tells himself what he thinks about it: page upon page, without a scene. You would rather have been there yourself. The author knows that; he shows you a closed door and somebody who listens at it.",
+   "miss": "Ralph’s eyes are the best in the book. What he sees of the house in Rome makes you uneasy, and rightly.",
+   "detour": {
+    "title": "Chapter 39, first half",
+    "text": "Read the first page and then go on where Isabel spends an hour with Ralph and Lord Warburton comes in for a talk in the evening. You need to know only that Ralph worries, that he and Isabel are no longer open with each other, and that he has decided to stay and watch how it goes on."
+   }
+  },
+  {
+   "id": "the-dying-fire",
+   "ground": "fog",
+   "name": "The night by the fire",
+   "advice": "on",
+   "from": {
+    "no": 41
+   },
+   "to": {
+    "no": 41
+   },
+   "text": "A whole chapter in which a woman sits in a chair and thinks until the candles have burnt down. No scene, no visitor, very little said. If you come from a busy day it is heavy going. But it is no pause: this is where the book turns, and it does so without a sound.",
+   "miss": "If you leave this out, you leave out the middle of the book. Read it slowly, or in two evenings, but read it.",
+   "detour": {
+    "title": "Chapter 42, in two halves",
+    "text": "There is no good way around. If you are tired, stop after some pages and take the second half tomorrow. If you really cannot, read the first page and the last two. Nothing happens in the story meanwhile; she only understands, and you should know what. Chapter 43 is a ball, with music and people."
+   },
+   "stones": [
+    {
+     "no": 41,
+     "words": "Ah, she had been immensely under the charm",
+     "note": "From here she looks back, and is fair to everybody."
+    },
+    {
+     "no": 41,
+     "words": "For herself, she lingered in the soundless saloon",
+     "note": "The last paragraph. It is four in the morning."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Somebody in the doorway",
+   "at": {
+    "no": 1
+   },
+   "text": "Chapter 2. A small dog barks, a girl in black stands in the door and picks him up. From the first word she says, you want to know more about her."
+  },
+  {
+   "name": "The villa on the hill",
+   "at": {
+    "no": 21
+   },
+   "text": "Chapter 22. A beautiful old house near Florence, with barred windows too high to look in at, and people who choose their words with care. The air gets colder and the book gets better."
+  },
+  {
+   "name": "In the garden with Ralph",
+   "at": {
+    "no": 33
+   },
+   "text": "Chapter 34. Two people who are fond of each other tell each other the truth, one noon in a garden. It does neither of them any good, and it is wonderfully written."
+  },
+  {
+   "name": "What the countess says",
+   "at": {
+    "no": 50
+   },
+   "text": "Chapter 51. A telegram comes, and then somebody who always talks too much says something at last. Take an evening on which you can read on."
+  },
+  {
+   "name": "Back at the old house",
+   "at": {
+    "no": 53
+   },
+   "text": "Chapter 54. The same rooms, the same pictures in the gallery, as in the beginning. It is quiet, and you know why you walked all this way."
+  }
+ ]
+}

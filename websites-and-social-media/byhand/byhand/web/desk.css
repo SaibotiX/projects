@@ -1,0 +1,174 @@
+@font-face { font-family: Barlow; src: url(/Barlow-Regular.ttf); font-weight: 400 }
+@font-face { font-family: Barlow; src: url(/Barlow-SemiBold.ttf); font-weight: 600 }
+@font-face { font-family: Plate; src: url(/BarlowCondensed-SemiBold.ttf); font-weight: 600 }
+@font-face { font-family: Type; src: url(/CourierPrime-Regular.ttf); font-weight: 400 }
+@font-face { font-family: Type; src: url(/CourierPrime-Bold.ttf); font-weight: 700 }
+
+/* A line printer: enamel housing, green-bar paper, and a ribbon with two colours.
+   What came from the other side is blue-black; what this desk typed is red. */
+:root {
+  --enamel: #24463f; --enamel-deep: #18322d; --panel: #e9efe6; --line: #b9c8b8;
+  --paper: #fafdf6; --bar: #dcecd9; --theirs: #17284a; --mine: #b0261b; --quiet: #51625a; --good: #1d6b46;
+  --row: 1.5rem;
+}
+* { box-sizing: border-box }
+html { background: var(--enamel); color: var(--theirs); font: 400 1rem/1.5 Barlow, sans-serif }
+body { margin: 0; min-height: 100vh }
+h1, h2, h3 { font: 600 1.35rem/1.15 Plate, sans-serif; margin: 0 }
+p { margin: 0 0 .7rem }
+a { color: inherit }
+[hidden] { display: none !important }
+:focus-visible { outline: 3px solid #e8a33d; outline-offset: 2px }
+
+header { display: flex; align-items: baseline; gap: 2rem; padding: .8rem 1.2rem .7rem; color: #f2f7ee;
+  background: var(--enamel-deep) }
+.mark { font: 600 1.7rem/1 Plate, sans-serif; text-decoration: none }
+nav { display: flex; gap: 1.3rem; flex-wrap: wrap }
+nav a { text-decoration: none; padding-bottom: .15rem; border-bottom: 3px solid transparent }
+nav a:hover, nav a[aria-current] { border-color: #e8a33d }
+#trouble { background: #f8dcd3; color: #7a1409; padding: .7rem 1.2rem }
+.opening { color: #fff; padding: 2rem 1.2rem }
+
+#room.desk { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr) 24rem; gap: 1rem; padding: 1rem; align-items: start }
+.panel { background: var(--panel); border-radius: 6px; padding: .9rem }
+.panel + .panel { margin-top: 1rem }
+.panel h2 { margin-bottom: .4rem }
+.question { display: inline-block } .question::first-letter { text-transform: uppercase }
+.panel:not([hidden]) + .paper, .panel:not([hidden]) + [hidden] + .paper { margin-top: 1rem }
+.small { font-size: .9rem; color: var(--quiet) }
+.small:last-child, p:last-child { margin-bottom: 0 }
+.onenamel { color: #dce8dc; margin: .5rem 0 1rem }
+
+button { font: 600 1rem/1.2 Barlow, sans-serif; color: var(--theirs); background: #fff; border: 1px solid #8ea393;
+  border-bottom-width: 3px; border-radius: 6px; padding: .55rem .85rem; cursor: pointer }
+button:hover { background: #f1f6ee }
+button:active { border-bottom-width: 1px; transform: translateY(2px) }
+button.main { background: var(--mine); border-color: #7d170e; color: #fff }
+button.main:hover { background: #991d13 }
+button.plain { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: .2em; color: inherit }
+button.plain:focus-visible { outline: 3px solid #e8a33d; outline-offset: 2px }
+button:disabled { opacity: .5; cursor: default }
+input[type=text] { font: inherit; padding: .5rem .6rem; border: 1px solid #8ea393; border-radius: 6px; background: #fff;
+  color: inherit; width: 100%; min-width: 0 }
+label.check { display: flex; gap: .5rem; align-items: baseline }
+.row { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center }
+.row.tight { flex-wrap: nowrap }
+.between { justify-content: space-between }
+
+/* The book */
+.book details { border-top: 1px solid var(--line); padding: .45rem 0 }
+.book summary { font: 600 1.12rem/1.3 Plate, sans-serif; cursor: pointer }
+.book ul { list-style: none; margin: .3rem 0 0; padding: 0 }
+.book li button { all: unset; cursor: pointer; display: grid; grid-template-columns: 1.3rem 1fr; width: 100%;
+  padding: .22rem .2rem; box-sizing: border-box; border-radius: 4px; line-height: 1.3 }
+.book li button:hover { background: #fff }
+.book li button:focus-visible { outline: 3px solid #e8a33d }
+.book li button[aria-pressed=true] { background: #fff; font-weight: 600 }
+.book .tick { color: var(--good); font-weight: 600 }
+.count { float: right; font: 400 .9rem/1.6 Barlow, sans-serif; color: var(--quiet) }
+
+/* The paper */
+.paper { position: relative; background: var(--paper); color: var(--theirs); border-radius: 3px; padding: 0 2.6rem;
+  margin-bottom: 1rem; font: 400 1rem/var(--row) Type, monospace }
+.paper::before, .paper::after { content: ""; position: absolute; top: 0; bottom: 0; width: 1.6rem;
+  background: radial-gradient(circle at .8rem .75rem, var(--enamel) .27rem, transparent .31rem) 0 0 / 1.6rem var(--row) repeat-y }
+.paper::before { left: 0; border-right: 1px dashed var(--line) }
+.paper::after { right: 0; border-left: 1px dashed var(--line) }
+.bars { background: repeating-linear-gradient(var(--paper) 0 var(--row), var(--bar) var(--row) calc(2 * var(--row)));
+  margin: 0 -1rem; padding: 0 1rem }
+.paper h2 { font: 600 1.35rem/1.2 Plate, sans-serif; padding: .85rem 0 .35rem }
+.paper .talk { font: 400 1rem/1.5 Barlow, sans-serif; padding-bottom: .7rem; margin: 0 }
+.type { white-space: pre-wrap; overflow-wrap: anywhere }
+.type button { all: unset; display: block; cursor: help; width: 100%; min-height: var(--row); white-space: pre-wrap;
+  overflow-wrap: anywhere }
+.type button:hover { text-decoration: underline dotted; text-underline-offset: .25em }
+.type button.fold { font: 400 .95rem/var(--row) Barlow, sans-serif; color: var(--quiet); cursor: pointer }
+.type button:focus-visible { outline: 2px solid #e8a33d }
+.type.mine { color: var(--mine) }
+.note { font: 400 .95rem/1.45 Barlow, sans-serif; background: #fff6da; border-left: 4px solid #e8a33d;
+  padding: .45rem .7rem; margin: .1rem 0; color: var(--theirs); white-space: normal }
+textarea { display: block; width: calc(100% + 2rem); margin: 0 -1rem; border: 0; padding: 0 1rem; resize: vertical;
+  color: var(--mine); font: 400 1rem/var(--row) Type, monospace; tab-size: 2; min-height: calc(9 * var(--row));
+  background: repeating-linear-gradient(var(--paper) 0 var(--row), var(--bar) var(--row) calc(2 * var(--row))) local }
+textarea:focus-visible { outline-offset: -3px }
+.controls { font: 400 1rem/1.5 Barlow, sans-serif; padding: .8rem 0 1rem; display: grid; gap: .7rem }
+.controls input[type=text] { font: 600 1.1rem/1.4 Barlow, sans-serif }
+.replyhead { padding: .6rem 0 } .replyhead h2 { padding: 0 }
+.hint { color: #8a4b00 }
+.modes { display: inline-flex; border: 1px solid #8ea393; border-radius: 6px; overflow: hidden }
+.modes button { border: 0; border-radius: 0; padding: .4rem .8rem; background: #fff }
+.modes button[aria-pressed=true] { background: var(--theirs); color: #fff }
+.queue { display: flex; gap: .4rem; flex-wrap: wrap; padding-top: .7rem; font: 400 1rem/1.4 Barlow, sans-serif }
+.queue button { padding: .3rem .6rem; font-weight: 400 }
+.queue button[aria-pressed=true] { background: var(--theirs); color: #fff }
+.deed { border-left: 6px solid #e8a33d }
+.deed h2 { font-size: 1.7rem; margin-bottom: .5rem }
+.deed .stamp { float: right; color: var(--good); border: 3px solid; border-radius: 4px; padding: .1rem .5rem;
+  transform: rotate(-4deg); font: 600 1.1rem/1.3 Plate, sans-serif }
+.deed dl { margin: 0 } .deed dt { font-weight: 600 } .deed dd { margin: 0 0 .6rem }
+.deed > p + p, .deed .row + p { margin-top: .7rem }
+.lead h1 { font-size: 2rem; margin-bottom: .5rem }
+
+.tape { list-style: none; margin: 0; padding: 0; font: 400 1rem/1.4 Type, monospace }
+.tape > li { border-top: 1px solid var(--line); padding: .35rem 0 }
+.tape summary { cursor: pointer; overflow-wrap: anywhere }
+.tape .bars { margin: .4rem 0; line-height: var(--row) }
+.mine-ink { color: var(--mine); font-weight: 700 }
+
+/* The visitor: its window stays in sight while the desk scrolls */
+#room.desk > section[data-tab=visitor] { align-self: stretch }
+.glass { position: sticky; top: .6rem; z-index: 1; border: 6px solid var(--enamel-deep); border-radius: 8px; background: #fff; overflow: hidden }
+.glass .foot { background: var(--enamel-deep); color: #dce8dc; margin: 0; padding: .4rem .3rem .1rem }
+.gap { height: 1rem }
+.glass .bar { display: flex; gap: .4rem; padding: .4rem; background: #cfdbcf }
+.glass .bar input { padding: .35rem .5rem }
+.glass .bar button { padding: .35rem .7rem }
+iframe { display: block; width: 100%; height: 19rem; border: 0; background: #fff }
+.says { background: #fff; border-radius: 4px; padding: .6rem .8rem; margin: .5rem 0; white-space: pre-wrap; overflow-wrap: anywhere }
+.says p { margin: 0 0 .4rem }
+.good { color: var(--good); font-weight: 600 } .bad { color: var(--mine); font-weight: 600 }
+.guests { list-style: none; margin: .4rem 0 0; padding: 0 }
+.guests li { border-top: 1px solid var(--line); padding: .35rem 0; display: flex; justify-content: space-between;
+  gap: .6rem; align-items: center }
+.guests button { padding: .3rem .6rem }
+
+/* The house */
+.list { list-style: none; margin: 0; padding: 0 }
+.list li { border-top: 1px solid var(--line); padding: .45rem 0 }
+.list button.plain { font-weight: 600; overflow-wrap: anywhere; line-height: 1.3 }
+.list .small button.plain { font-weight: 400 }
+.address { font: 700 1rem/1.4 Type, monospace; overflow-wrap: anywhere }
+.big { font: 600 1.6rem/1.2 Plate, sans-serif }
+.qr { width: 11rem; display: block; margin: .6rem 0; border-radius: 4px }
+.front { max-width: 68rem; margin: 0 auto; padding: 2.5rem 1.2rem 4rem; display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.5rem }
+.front > div:first-child { color: #f2f7ee; font-size: 1.12rem }
+.front h1 { font-size: 3rem; line-height: 1.02; margin-bottom: 1.1rem; text-wrap: balance }
+.front .panel h2 { font-size: 1.6rem }
+.front form { margin: .8rem 0 0 }
+.front .sample { color: var(--theirs); font-size: 1rem; margin: 1.4rem 0 1.2rem }
+.prose { max-width: 44rem; margin: 0 auto; background: var(--panel); padding: 2.2rem 2rem 3rem; min-height: 100vh }
+.prose h1 { font-size: 2.6rem; margin-bottom: 1rem } .prose h2 { font-size: 1.6rem; margin: 1.8rem 0 .5rem }
+.prose li { margin-bottom: .4rem }
+
+.tabs { display: none }
+@media (max-width: 1180px) {
+  #room.desk { grid-template-columns: minmax(0, 1fr); padding: .6rem .6rem 5rem }
+  #room.desk > section { display: none } #room.desk > section.shown { display: block }
+  .tabs { display: flex; position: fixed; inset: auto 0 0 0; z-index: 2; background: var(--enamel-deep); padding: .4rem; gap: .4rem }
+  .tabs button { flex: 1; padding: .6rem .2rem; background: transparent; color: #fff; border: 1px solid #56776f }
+  .tabs button[aria-pressed=true] { background: #fff; color: var(--theirs) }
+  .tabs .dot { color: #e8a33d }
+  iframe { height: 24rem }
+  .front { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-top: 1.5rem }
+  .front h1 { font-size: 2.3rem }
+}
+@media (max-width: 600px) {
+  header { flex-wrap: wrap; gap: .4rem 1.2rem } nav { gap: 1rem; font-size: .95rem }
+  .paper { padding: 0 1.9rem; font-size: .92rem }
+  .paper::before, .paper::after { width: 1.15rem; background-position: -.25rem 0 }
+  .bars { margin: 0 -.6rem; padding: 0 .6rem }
+  textarea { width: calc(100% + 1.2rem); margin: 0 -.6rem; padding: 0 .6rem }
+  .prose { padding: 1.5rem 1.1rem }
+}
+@media (prefers-reduced-motion: reduce) { button:active { transform: none } }

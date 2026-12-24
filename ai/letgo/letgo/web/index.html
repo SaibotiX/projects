@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Let go if it knows</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Let go if it knows.</h1>
+<p class="lead">Answer a small question in secret. Your AI has guessed the answer already. If you believe it knows
+you, let go of the bar: it catches you, or you land in the net.</p>
+<svg id="scene" viewBox="0 0 1000 480" role="img" aria-label="Two trapezes over a net. You hang on the left one, your catcher on the right one."></svg>
+<ol id="flags" hidden></ol>
+<section id="panel" tabindex="-1" aria-live="polite"></section>
+<footer>
+<section><h2>Did it peek?</h2><p>The note hangs there before you answer, and it is sealed: this page holds a fingerprint of
+it that fits no other note. When the note unrolls, the page checks the fingerprint.</p></section>
+<section><h2>Could you two cheat?</h2><p>About you, yes: tell your AI to say always the first one. Then you know nothing
+about each other. So only jumps for strangers count, and there neither of you knows the answer.</p></section>
+<section><h2>What do others see?</h2><p>A name that was dealt to you, such as Red Heron, and which of two answers you chose.
+Your AI sends only its guesses about you, never why. <button class="link" id="forget" hidden>Forget me</button></p></section>
+</footer>
+</main>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

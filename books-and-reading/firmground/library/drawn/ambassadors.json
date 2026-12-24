@@ -1,0 +1,167 @@
+{
+ "welcome": "An American of fifty-five is sent to Paris to fetch home a rich young man, and Paris is kind to him. That is the plot, and it fits on a postcard. The rest is how somebody slowly learns to look. Read it in small helpings; ten pages in an hour is a normal pace here.",
+ "carries": "Strether himself. He is honest, a bit funny, and always understands things one page before he admits it. You want him to have a good time.",
+ "stretches": [
+  {
+   "id": "first-sentences",
+   "ground": "fog",
+   "name": "The first sentences",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0,
+    "words": "Some of the real ones, however, precisely, were what she knew"
+   },
+   "text": "A man arrives at a hotel and is glad that his friend is not there yet. It takes a page to say so, because every feeling is turned round once before it is put down. Read the first sentence twice if you like; everybody does. One gets used to this voice, but not in one evening.",
+   "miss": "How it feels to be free for a day and to have a bad conscience about it.",
+   "detour": {
+    "title": "Book First, Chapter 1",
+    "text": "Read the first page, slowly, for the sound of it. Then go on where the lady asks him whether he has looked up her name. You need to know: he is Lambert Strether from Woollett in America, his friend Waymarsh comes this evening, and he has just met Maria Gostrey, who knows her way about and takes to him at once."
+   }
+  },
+  {
+   "id": "letters-from-home",
+   "ground": "fog",
+   "name": "Letters from home",
+   "advice": "around",
+   "from": {
+    "no": 4
+   },
+   "to": {
+    "no": 4
+   },
+   "text": "Strether fetches his letters, sits down on a chair in the Luxembourg Gardens and thinks: about the lady who has sent him, about his life, about whether he is allowed to like Paris. It is a long chapter with hardly any speech. He walks in circles, and so do you.",
+   "miss": "The sad, shy story of his own life. It is told once, here, and it makes clear why he looks at everything so hungrily.",
+   "detour": {
+    "title": "Book Second, Chapter 2",
+    "text": "Read the beginning up to the garden chair, and then the last pages, where he stands in front of a house and somebody up on the balcony looks down. You need to know: Mrs. Newsome writes him long letters, he is supposed to marry her, he has lost a wife and a little son long ago, and he already likes Paris too much for his errand."
+   },
+   "stones": [
+    {
+     "no": 4,
+     "words": "He was in presence, he felt, of amendments enough",
+     "note": "A young man on a balcony and an old one in the street look at each other."
+    }
+   ]
+  },
+  {
+   "id": "they-have-got-you",
+   "ground": "scree",
+   "name": "Talk without a subject",
+   "advice": "on",
+   "from": {
+    "no": 6
+   },
+   "to": {
+    "no": 6,
+    "words": "This already sounded almost like a hope destroyed. “Through whom else then?”"
+   },
+   "text": "Everybody talks, and nobody says what about. “They’ve got you.” “Do you mean he is—?” “They’ve got you.” You think you have missed something. You have not: Strether does not understand it either, and he is too polite to say so.",
+   "miss": "How to talk about something unseemly for a whole evening without once naming it. It is quite funny if you hear it as comedy.",
+   "detour": {
+    "title": "Book Third, Chapter 2",
+    "text": "Read it fast, like talk at the next table, and do not try to solve it. What they do not say is this: is there a woman behind Chad, and what sort? Maria thinks that Chad’s nice friends have been told to be nice. Go on at the place in the theatre where the door of the box opens."
+   },
+   "stones": [
+    {
+     "no": 6,
+     "words": "“They’ve got you,” she portentously answered",
+     "note": "Say this conversation aloud with somebody. It works better than on paper."
+    }
+   ]
+  },
+  {
+   "id": "the-second-embassy",
+   "ground": "mud",
+   "name": "Waiting for the train",
+   "advice": "around",
+   "from": {
+    "no": 18
+   },
+   "to": {
+    "no": 19
+   },
+   "text": "More visitors are expected from America. For a chapter Strether waits and imagines how bad it will be; for another he drives from the station and considers how bad it was. In both the author measures every smile. Hardly anything happens, and it is not hidden from you.",
+   "miss": "Jim Pocock, Chad’s brother-in-law, who is on holiday and says so. He is the only one here who says what he thinks.",
+   "detour": {
+    "title": "Book Eighth, Chapters 1 and 2",
+    "text": "Read only the drive with Jim in the second half of Chapter 2. You need to know: Chad’s sister Sarah has come with her husband Jim and his sister Mamie to look after things. All of them smile, nobody says that Chad has changed, and Strether is alarmed by that. In Chapter 3 people meet, and it gets lively."
+   },
+   "stones": [
+    {
+     "no": 19,
+     "words": "He gurgled his joy as they rolled through the happy streets",
+     "note": "Jim in the cab. He is delighted with everything and has no idea."
+    }
+   ]
+  },
+  {
+   "id": "the-long-thinking-after",
+   "ground": "fog",
+   "name": "The long thinking after",
+   "advice": "on",
+   "from": {
+    "no": 30,
+    "words": "Strether was to remember afterwards further"
+   },
+   "to": {
+    "no": 31
+   },
+   "text": "After a day in the country come two chapters in which Strether goes over it again: what was said, how it was said, in which language. The sentences are as long as anywhere in the book, and there is almost no speech. You have seen it already; he needs longer.",
+   "miss": "How somebody notices that he has been trying not to notice. And a room at night with candles, open windows and a fountain in the court.",
+   "detour": {
+    "title": "End of Book Eleventh and Book Twelfth, Chapter 1",
+    "text": "Read the last page of Book Eleventh, then in Book Twelfth, Chapter 1 the half page where he sits in the dim room and hears Paris far away. Go on in Chapter 2, where two people speak openly at last. You need to know only that a note has asked him to call, and that he has gone."
+   },
+   "stones": [
+    {
+     "no": 31,
+     "words": "The light in her beautiful formal room was dim",
+     "note": "A hot evening, a few candles, and the voice of the town from far off."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The door of the box",
+   "at": {
+    "no": 6,
+    "words": "for the door of the box had opened"
+   },
+   "text": "Book Third, Chapter 2, in the middle. In the theatre somebody comes in, and one must be silent until the curtain falls. Strether has time to look, and so have you."
+  },
+  {
+   "name": "In the sculptor’s garden",
+   "at": {
+    "no": 10,
+    "words": "It’s not too late for _you_, on any side"
+   },
+   "text": "Book Fifth, Chapter 2. On a Sunday in a garden an older man tells a young one something about living. The whole book was written around this page."
+  },
+  {
+   "name": "Lunch by the river",
+   "at": {
+    "no": 15,
+    "words": "for an hour, in the matter of letting himself go"
+   },
+   "text": "Book Seventh, Chapter 1. First Notre Dame, then an omelette at a window above the Seine. A man who has always been careful is happy for one hour."
+  },
+  {
+   "name": "A day in the country",
+   "at": {
+    "no": 29
+   },
+   "text": "Book Eleventh, Chapter 3. Strether takes a train to nowhere because he wants to walk about in a painting. Go with him, and read on to the river in the next chapter."
+  },
+  {
+   "name": "The last talk",
+   "at": {
+    "no": 35
+   },
+   "text": "Book Twelfth, Chapter 5. Two people who understand each other very well, breakfast things between them, and hardly an unnecessary word."
+  }
+ ]
+}

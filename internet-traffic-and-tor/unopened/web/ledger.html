@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The payment: Unopened</title>
+<meta name="description" content="A famous Bitcoin payment and a Monero payment, as anybody can read them.">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1>What does a payment say?</h1>
+<p class="lead">Money on the internet that belongs to no bank needs a book in which everybody can check that no coin was spent twice. So the
+book is public. What a stranger reads in it depends on what the coin prints on the outside.</p>
+<section class="paper">
+  <table class="stacked">
+    <thead><tr><th style="width:24%">Asked of the public book</th><th>Two pizzas, paid with Bitcoin in 2010</th><th id="monero-head">A payment with Monero</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</section>
+<section class="two">
+  <div>
+    <h2>Look at one of your own</h2>
+    <p>This computer runs a small Monero network of its own, whose coins are worth nothing. Pay somebody any amount, then compare what you
+    know with what the book shows.</p>
+    <form class="row" id="pay"><label for="amount">Pay</label><input id="amount" type="number" min="0.001" max="5" step="0.001" value="0.75" required style="width:8em"> practice coins <button>Pay</button></form>
+    <p class="trouble" id="trouble" role="alert"></p>
+    <p class="quiet" id="state" aria-live="polite"></p>
+  </div>
+  <div>
+    <h2>What Monero still says</h2>
+    <p>When it was paid, what fee was given, how many coins went in and came out. One who pays at the same minute every month, or
+    hands the payment in over a line somebody listens to, tells more than the book does. It is the lesson of this whole site:
+    hiding the content is half of it, and looking like all the others is the other half.</p>
+  </div>
+</section>
+<section>
+  <h2>How it is done</h2>
+  <p>Bitcoin writes openly from which address to which address how much went. Whoever learns once that an address is yours reads all it
+  ever did. Monero names 16 coins for each one that is spent, of which one is real and nobody can see which. It writes the amount sealed, with a
+  proof that nothing was made out of nothing, and gives every payment a new address on which the receiver's name does not stand.</p>
+</section>
+<div class="row" style="margin-top:26px"><a class="button" href="/yours">Weigh a website of your own</a><a href="/about">What you can do tomorrow</a></div>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/ledger.js"></script>
+</body>
+</html>

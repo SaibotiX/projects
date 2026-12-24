@@ -1,0 +1,242 @@
+{
+ "welcome": "A man of about thirty builds a small house by a pond, plants beans and looks around him for two years. There is no story, so you cannot lose the thread. The first chapter is almost a quarter of the book and the most stubborn part; behind it the air gets better.",
+ "carries": "Single sentences you want to read to somebody, and a man who really looks. Take it in walks of one chapter, in nearly any order.",
+ "stretches": [
+  {
+   "id": "what-we-need",
+   "ground": "fog",
+   "name": "What does one need?",
+   "advice": "around",
+   "from": {
+    "no": 0,
+    "words": "Let us consider for a moment what most of the trouble"
+   },
+   "to": {
+    "no": 0,
+    "words": "But to make haste to my own experiment"
+   },
+   "text": "You came for a hut in the woods and get a long argument about warmth, clothes, rent and the debts of farmers. He is often right, and he says it several times. He knows it himself: the stretch ends with a promise to hurry.",
+   "miss": "The reasons for everything he does later, and some of his sharpest jokes about fashion and houses.",
+   "detour": {
+    "title": "“Economy”: from the opening to the axe",
+    "text": "Read the first pages of “Economy”, up to where he asks what we really need. Then jump to the words “Near the end of March, 1845, I borrowed an axe”. What you must know from between: he thinks we need food, shelter, clothing and fuel, and that nearly all else costs more life than it is worth."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "I long ago lost a hound",
+     "note": "Three lost animals that nobody has ever quite explained."
+    },
+    {
+     "no": 0,
+     "words": "Not long since, a strolling Indian went to sell baskets",
+     "note": "A small story about baskets, and about everybody who makes something nobody ordered."
+    }
+   ]
+  },
+  {
+   "id": "bills",
+   "ground": "marsh",
+   "name": "Bills, bread and good works",
+   "advice": "around",
+   "from": {
+    "no": 0,
+    "words": "I thus found that the student who wishes for a shelter"
+   },
+   "to": {
+    "no": 0
+   },
+   "text": "The house is up, and now come the accounts, down to the half cent: nails, molasses, one watermelon. Then colleges, bread, furniture, and at last a long complaint about people who do good. It is the end of the longest chapter, and you are allowed to be tired.",
+   "miss": "The proof that he meant it. The sums are also a joke, told with a straight face.",
+   "detour": {
+    "title": "Go on at “Where I Lived, and What I Lived For”",
+    "text": "Look at one of the lists, for the pleasure of it, and step on the two stones. Then leave the rest of “Economy” and begin the second chapter. You need only the result: the house cost him a little over 28 dollars, and about six weeks of work paid for a year."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "One says to me, “I wonder that you do not lay up money",
+     "note": "Who gets there first, the walker or the man who takes the train?"
+    },
+    {
+     "no": 0,
+     "words": "My furniture, part of which I made myself",
+     "note": "Everything he owns, and why the rest of us drag so much behind us."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "ground": "fog",
+   "name": "A lecture on reading",
+   "advice": "around",
+   "from": {
+    "no": 2
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "The previous chapter ends on a height, and then a schoolmaster takes over. Read Homer in Greek, he says, and stop reading novels. It stings a little, because you are reading, and he still does not seem content.",
+   "miss": "A very funny attack on popular novels, and the wish for villages that are universities.",
+   "detour": {
+    "title": "The third chapter, “Reading”",
+    "text": "Take the page about the trashy novels, then go on to “Sounds”, where he puts the books away and listens. Nothing later depends on this chapter."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "There is a work in several volumes in our Circulating Library",
+     "note": "He retells the plot of every bad novel in one breath."
+    }
+   ]
+  },
+  {
+   "id": "the-ponds",
+   "ground": "heath",
+   "name": "All the ponds",
+   "advice": "around",
+   "from": {
+    "no": 8,
+    "words": "The scenery of Walden is on a humble scale"
+   },
+   "to": {
+    "no": 8
+   },
+   "text": "The colour of the water, its depth, the stones on its shore, the fish in it, and then the other ponds nearby. It is the most careful description in the book and nobody comes along to talk. Beautiful by the page, long by the hour.",
+   "miss": "The pond itself, after which the book is named. Some readers like nothing better.",
+   "detour": {
+    "title": "“The Ponds”, one page at a time",
+    "text": "This is a place to sit, not to march. Read the start of the chapter, with the fishing by night, then step from stone to stone and go on to “Baker Farm”, where he is caught in the rain and meets people again. The rest will keep for a warm day outdoors."
+   },
+   "stones": [
+    {
+     "no": 8,
+     "words": "Once, in the winter, many years ago",
+     "note": "An axe slides into a hole in the ice, and he gets it back."
+    },
+    {
+     "no": 8,
+     "words": "Standing on the smooth sandy beach at the east end",
+     "note": "The pond on a still September afternoon. The best page of the stretch."
+    }
+   ]
+  },
+  {
+   "id": "higher-laws",
+   "ground": "fog",
+   "name": "On not eating fish",
+   "advice": "around",
+   "from": {
+    "no": 10,
+    "words": "I have found repeatedly, of late years, that I cannot fish"
+   },
+   "to": {
+    "no": 10,
+    "words": "any meanness or sensuality to imbrute them"
+   },
+   "text": "The chapter begins with a splendid wild wish and then turns into a sermon: against meat, coffee, appetite and the body. He is strict here, with himself as well. If you feel preached at, that is because you are.",
+   "miss": "What he really believed about the animal in us. It is less comfortable than the rest, and more honest than it sounds.",
+   "detour": {
+    "title": "“Higher Laws”: beginning and end",
+    "text": "Read the first pages, where he would like to eat a woodchuck raw, and the last paragraph, about a farmer who hears a flute in the evening. You need nothing from the middle. The next chapter, “Brute Neighbors”, starts with a comic dialogue and has the ants in it."
+   },
+   "stones": []
+  },
+  {
+   "id": "depths",
+   "ground": "marsh",
+   "name": "Sounding the pond",
+   "advice": "around",
+   "from": {
+    "no": 15,
+    "words": "As I was desirous to recover the long lost bottom"
+   },
+   "to": {
+    "no": 15,
+    "words": "the other on the trees or hill-side"
+   },
+   "text": "He was a surveyor by trade, and here he measures the pond through the ice: depth, breadth, coves, bars, a rule for finding the deepest place. In the middle he applies the rule to human character. You may have stopped listening by then.",
+   "miss": "The pond was said to have no bottom. He finds it, and is still glad that people believed there was none.",
+   "detour": {
+    "title": "“The Pond in Winter”: the bottom, then the ice",
+    "text": "Read the first paragraph of the measuring, up to the exact depth, and leave the coves alone. Go on where the landlord comes in January to fetch ice for his summer drinks; after him a hundred men arrive to carry the pond away in blocks."
+   },
+   "stones": []
+  },
+  {
+   "id": "thaw",
+   "ground": "scree",
+   "name": "Thermometers and thawing sand",
+   "advice": "on",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 16,
+    "words": "The one melts, the other but breaks in pieces"
+   },
+   "text": "Spring is promised, and first you get temperatures and dates. Then he watches wet sand run down a railway bank and sees leaves, lungs, rivers and words in it. It is one of the strangest passages in the book, and some of it is hard to follow.",
+   "miss": "The moment when a heap of mud convinces him that the whole earth is alive.",
+   "detour": {
+    "title": "“Spring”: from the old man to the sparrow",
+    "text": "Skip the thermometer. Read the story of the old man who waits for ducks, then give the sand one page and stop when it begins to turn into Latin. Go on where the ground is partly bare of snow. Soon the first sparrow sings, and from there the chapter flies."
+   },
+   "stones": [
+    {
+     "no": 16,
+     "words": "One old man, who has been a close observer of Nature",
+     "note": "He lies in wait for ducks and hears something much larger."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The borrowed axe",
+   "at": {
+    "no": 0,
+    "words": "Near the end of March, 1845, I borrowed an axe"
+   },
+   "text": "“Economy”, a little before its middle. He begins to build. Suddenly there is weather, wood and a snake in the water."
+  },
+  {
+   "name": "Why he went",
+   "at": {
+    "no": 1,
+    "words": "I went to the woods because I wished to live deliberately"
+   },
+   "text": "“Where I Lived, and What I Lived For”. The sentence is famous, and it is better in its place. Read on to the end of the chapter."
+  },
+  {
+   "name": "Fishing at midnight",
+   "at": {
+    "no": 8,
+    "words": "Sometimes, after staying in a village parlor"
+   },
+   "text": "“The Ponds”, near the beginning. A boat, moonlight, and a small pull at the end of a long line."
+  },
+  {
+   "name": "The war of the ants",
+   "at": {
+    "no": 11,
+    "words": "I was witness to events of a less peaceful character"
+   },
+   "text": "“Brute Neighbors”. A great battle on a wood-pile. A few pages later he plays hide and seek with a loon."
+  },
+  {
+   "name": "The first sparrow",
+   "at": {
+    "no": 16,
+    "words": "The first sparrow of spring! The year beginning"
+   },
+   "text": "“Spring”. After all that ice he can hardly hold his pen still."
+  },
+  {
+   "name": "Conclusion",
+   "at": {
+    "no": 17
+   },
+   "text": "The last chapter. Short pieces, each of them good for a week, and an ending that wakes you up."
+  }
+ ]
+}

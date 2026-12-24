@@ -1,0 +1,232 @@
+{
+ "welcome": "A man wants to tell his life from the very beginning and keeps being called away by other things. There is hardly a plot, and that is the joke. This edition counts four volumes and others count nine, so these signposts name the matter as well as the chapter.",
+ "carries": "The two brothers by the fire: father, who has a theory for everything, and uncle Toby, who hears only his old war in it. If you are lost, wait until one of them opens his mouth.",
+ "stretches": [
+  {
+   "id": "the-marriage-deed",
+   "ground": "fog",
+   "name": "Contracts, names, a French opinion",
+   "advice": "around",
+   "from": {
+    "no": 14,
+    "words": "And this Indenture further witnesseth, That the said Walter Shandy, merchant, in consideration of the said intended marriage to be had"
+   },
+   "to": {
+    "no": 19
+   },
+   "text": "You are waiting for somebody to be born, and you get his parents’ marriage contract in lawyers’ language, a page of theology in French, and father’s opinions in between. Being kept waiting is the joke, but nobody has to find it funny for so long.",
+   "miss": "Why father thinks that a man’s first name decides his life. It matters to him more than anything.",
+   "detour": {
+    "title": "Volume I, Chapters 15 to 20",
+    "text": "The contract says in three words that mother may have her child in London, and a clause takes it back. Skip it. Read Chapter 19, about names, and the start of Chapter 20, where a lady is sent back to read again. Leave out the French. Chapter 21 begins with a noise upstairs and uncle Toby’s pipe."
+   },
+   "stones": [
+    {
+     "no": 18,
+     "note": "Chapter 19: father on good names and bad ones, and on the worst name of all."
+    },
+    {
+     "no": 19,
+     "note": "Chapter 20: you are scolded for not having read properly."
+    }
+   ]
+  },
+  {
+   "id": "trims-sermon",
+   "ground": "fog",
+   "name": "Corporal Trim reads a sermon",
+   "advice": "around",
+   "from": {
+    "no": 41,
+    "words": "Trim made a bow, and read as follows"
+   },
+   "to": {
+    "no": 41,
+    "words": "faithfully declares that law which he knows already written"
+   },
+   "text": "A paper falls out of a book, and it is a sermon about conscience. It is then read to you, all of it. It is a real sermon and not a parody; only the remarks in square brackets belong to the comedy.",
+   "miss": "A good man reads aloud and cannot keep what he reads apart from what he knows. That is worth hearing.",
+   "detour": {
+    "title": "Volume I, Chapter 42: read the brackets",
+    "text": "Read how Trim stands before he begins, then jump from bracket to bracket: there the listeners interrupt. Read properly again near the end, when he comes to the prisons. You need nothing from the argument later, except that parson Yorick wrote it. Then Obadiah comes back with the doctor’s bag."
+   },
+   "stones": [
+    {
+     "no": 41,
+     "words": "go with me for a moment into the prisons of the Inquisition",
+     "note": "The sermon comes to the Inquisition, and Trim, whose brother was taken by it, can hardly go on."
+    }
+   ]
+  },
+  {
+   "id": "the-great-curse",
+   "ground": "scree",
+   "name": "The great curse",
+   "advice": "around",
+   "from": {
+    "no": 53,
+    "words": "Textus de Ecclesiâ Roffensi"
+   },
+   "to": {
+    "no": 54
+   },
+   "text": "Dr. Slop has cut his thumb and wants to swear, so father hands him a complete curse of the Church. First it stands there in Latin, with small letters scattered between the lines like crumbs. That is not a fault of your copy. Then it comes in English.",
+   "miss": "The curse covers every part of the body, and it is oddly refreshing to read aloud.",
+   "detour": {
+    "title": "Volume II, from Chapter 2 to Chapter 4",
+    "text": "Skip the Latin at the end of Chapter 2. There is no Chapter 3 heading in this edition, so do not look for it. Chapter 4 has the same curse in English, while uncle Toby whistles. Read until you have had enough, then its last lines, where he says whom he would not curse. Chapter 5 is about swearing too, and in better humour."
+   },
+   "stones": [
+    {
+     "no": 54,
+     "words": "I declare, quoth my uncle Toby, my heart would not let me curse",
+     "note": "Uncle Toby will not curse even the devil. Five lines."
+    }
+   ]
+  },
+  {
+   "id": "preface-in-the-middle",
+   "ground": "fog",
+   "name": "The preface, in the middle",
+   "advice": "around",
+   "from": {
+    "no": 63,
+    "words": "NO, I’ll not say a word about it——here it is"
+   },
+   "to": {
+    "no": 63
+   },
+   "text": "All his people are asleep or busy, so the author uses the free moment to write his preface, a third of the way into the book. It is about wit and judgment, travels as far as Lapland and Tartary to prove its point, and is hard to follow on purpose.",
+   "miss": "The proof with the chair: wit and judgment are the two knobs on its back, and one alone looks foolish.",
+   "detour": {
+    "title": "Volume II, Chapter 13",
+    "text": "Read the first paragraphs, in which everybody falls asleep, and then the chair near the end. In between the author asks why there is not more wit in the world. That is enough. Chapter 14 is one page about a door that squeaks and has not been mended for ten years, and you are at home again."
+   },
+   "stones": [
+    {
+     "no": 63,
+     "words": "Now for the sake of an experiment",
+     "note": "The two knobs on the chair. He takes one of them off to see how it looks."
+    }
+   ]
+  },
+  {
+   "id": "the-library-of-noses",
+   "ground": "valley",
+   "name": "Noses, and Slawkenbergius",
+   "advice": "around",
+   "from": {
+    "no": 78
+   },
+   "to": {
+    "no": 85
+   },
+   "text": "Father collects learned books about noses, and you are shown the collection. Then follows a long tale by one Hafen Slawkenbergius, pages of it first in Latin: a stranger with a huge nose rides into Strasburg, and nobody there can think of anything else. Yes, you may think what you are thinking.",
+   "miss": "A whole city that forgets its work because it wants to know whether a nose is real.",
+   "detour": {
+    "title": "Volume II, Chapters 28 to 35",
+    "text": "Leave out the learned books in Chapters 28 to 34. In Chapter 35 skip the Latin and read the tale from its English beginning until the professors take over; then jump to its last page. Father has been lying across his bed all this time in grief. In Chapter 37 he moves a toe, and then he and Toby talk again."
+   },
+   "stones": [
+    {
+     "no": 85,
+     "words": "IT was one cool refreshing evening",
+     "note": "The English beginning: a stranger, a mule, a sentry and a pair of crimson breeches."
+    },
+    {
+     "no": 85,
+     "words": "What a fatal thing is the popular pride of a free city",
+     "note": "What curiosity did to Strasburg: the end of the tale."
+    }
+   ]
+  },
+  {
+   "id": "dinner-of-the-learned",
+   "ground": "scree",
+   "name": "Dinner with the learned",
+   "advice": "around",
+   "from": {
+    "no": 109
+   },
+   "to": {
+    "no": 113
+   },
+   "text": "A chapter is missing, and the author explains why. Then the brothers dine with church lawyers whose names sound like a Latin lesson, to find out whether a christening can be undone. They cite cases. One of them even proves that a mother is no relation of her own child.",
+   "miss": "Clever people can prove anything after dinner, and uncle Toby’s short questions stop them dead.",
+   "detour": {
+    "title": "Volume II, Chapters 60 to 64",
+    "text": "The missing chapter is a joke, not a fault of the printing. Skip to Chapter 62, where somebody at the table suddenly shouts a word, and read on to learn why. Of the lawyers you need only this: they talk well and help nobody. In Chapters 65 and 66 the family is home again, with new worries."
+   },
+   "stones": [
+    {
+     "no": 111,
+     "words": "that the chesnut, somehow or other, did fall perpendicularly",
+     "note": "A hot chestnut rolls off the table. The author reports it like a battle."
+    }
+   ]
+  },
+  {
+   "id": "running-through-france",
+   "ground": "heath",
+   "name": "Running through France",
+   "advice": "on",
+   "from": {
+    "no": 199
+   },
+   "to": {
+    "no": 241
+   },
+   "text": "Without warning the author leaves the family and flees across France, because Death has knocked at his door. Towns go by, and he describes them by refusing to describe them. No father, no uncle Toby, except for one visit. In editions of nine volumes this is all of the seventh.",
+   "miss": "A man who is truly ill makes jokes at full gallop. Some readers like these pages best.",
+   "detour": {
+    "title": "From Volume III, Chapter 84, to IV, 24",
+    "text": "Read the first chapter, in which Death calls at a bad moment, and then step on the stones: the abbess, the donkey, the dance. You need nothing else later. If you want only uncle Toby, go to Volume IV, Chapter 26; from there on his love story is told, with many stops on the way."
+   },
+   "stones": [
+    {
+     "no": 219,
+     "note": "Volume IV, Chapter 2: an abbess, a novice and two mules that will not go uphill. It runs over four tiny chapters."
+    },
+    {
+     "no": 230,
+     "note": "Volume IV, Chapter 13: a talk with a donkey in a gateway, and a macaroon."
+    },
+    {
+     "no": 241,
+     "words": "The sun was set—they had done their work",
+     "note": "Volume IV, Chapter 24: a dance at sunset between Nîmes and Lunel."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Uncle Toby and the fly",
+   "at": {
+    "no": 36
+   },
+   "text": "Volume I, Chapter 37. A big man catches a fly that has bothered him all through dinner, and opens the window. After this you will forgive the book a good deal."
+  },
+  {
+   "name": "Trim drops his hat",
+   "at": {
+    "no": 123
+   },
+   "text": "Volume III, Chapter 7. In the kitchen a corporal says something everybody knows and lets his hat fall, and the maid bursts into tears."
+  },
+  {
+   "name": "The sick man at the inn",
+   "at": {
+    "no": 165
+   },
+   "text": "Volume III, Chapter 49, the story of Le Fever. Uncle Toby hears of a stranger who has asked for a glass of wine and a piece of toast. Told quite simply."
+  },
+  {
+   "name": "The King of Bohemia",
+   "at": {
+    "no": 260
+   },
+   "text": "Volume IV, Chapter 43. Trim wants to tell a story about a king and seven castles, and uncle Toby helps him so well that the king hardly gets out of his door."
+  }
+ ]
+}

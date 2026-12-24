@@ -1,0 +1,104 @@
+everyn - the language of proofs
+
+All values are whole numbers, negative ones too. div rounds down (-3 div 2 = -2), mod is the rest,
+a div 0 = 0 and a mod 0 = a. Terms: + - * div mod ( ) and ^ with a fixed exponent such as n^2.
+"*", div and mod bind equally, from left to right: a*b div 2 is (a*b) div 2. # starts a comment.
+
+A TEXT is a list of these, in order:
+  def f(k, a) = if k <= 0 then BASE else STEP     STEP may call f, but only with first argument k-1
+  def g(x) = TERM                                 also: if TERM <= 0 then TERM else TERM
+  def u(k) = if k <= 0 then .. else .. v(k-1) .. also v(k) = if k <= 0 then .. else .. u(k-1) ..
+                                                  up to 4 functions joined by also
+  lemma NAME(k, a): k >= 0 and a > 1 => STATEMENT and STATEMENT { STEPS }
+  lemma NAME(k, a): ... induct TERM { STEPS }     IH is then usable wherever TERM is smaller, >= 0
+  open NAME(k): STATEMENT                         used but not proved; only in notes
+  goal { STEPS }     or    goal induct n { STEPS }
+                     the statement is given: n >= 0 => short(n) = fast(n). It comes last.
+  counterexample 41  instead of a goal, if short(41) and fast(41) differ. Some problems are false.
+A statement compares two terms with = <= < >= or >. The part before => may be left out. Lemmas hold
+for all whole numbers in place of their variables: say k >= 0 if you need it.
+
+STEPS each add facts. A block { } is done when its goal follows from the facts by LINEAR arithmetic,
+where each product, such as k*a or a*f(k), counts as an unknown of its own. Expressions are expanded
+for you, so k*(k+1) and k*k + k are the same. f(k-1+1) and f(k) are the same.
+  use NAME(k-1, 2*a)      a lemma with these values; what stands before its => must follow already.
+                          Lemmas of the library: use b12.name(...), of notes: use n3.name(...)
+  use IH(k-1, a)          the lemma being proved, for a smaller measure (needs induct)
+  unfold f(k, a)          its definition. It must be known whether the tested term is <= 0.
+  case k <= 0 { .. } else { .. }   always the last step of its block; each branch ends the goal
+  have A = B { STEPS }    a side goal, then a fact. Without { } if it follows at once.
+  mul A = B by T          gives A*T = B*T
+  mul A <= B by C <= D    gives (B-A)*(D-C) >= 0. The way to all products of inequalities.
+  same f(a) = f(b)        if a = b is known but not by mere expansion. For div, mod and
+                          products too: same a div 3 = b div 3, same a*c = b*d
+  euclid A, B             if B > 0: A = B*(A div B) + A mod B and 0 <= A mod B < B
+  quot A, B = Q           if B*Q <= A < B*Q + B: gives A div B = Q and A mod B = A - B*Q
+  eval f(3, 1)            computes with plain numbers; not f(1, g(1)): eval g(1) first, then same
+Not known by itself: f(a) = f(b) from a = b (use same), what a product of unknowns is (use mul),
+anything about a function that you did not unfold.
+
+EXAMPLE 1. short(n) = tri(n, 0), fast(n) = (n*n + n) div 2, tri(k, a) = if k <= 0 then a else
+tri(k-1, a) + k
+  lemma sum(k, a): k >= 0 => 2*tri(k, a) = k*k + k + 2*a induct k {
+    case k <= 0 { unfold tri(k, a) }
+    else { unfold tri(k, a)  use IH(k-1, a) }
+  }
+  goal { unfold short(n)  unfold fast(n)  use sum(n, 0)  quot n*n + n, 2 = tri(n, 0) }
+
+EXAMPLE 2. Fibonacci from two different starts: short(n) = fib(n, n, 0), fast(n) = fib(n-1, n, n),
+fib(k, a, b) = if k <= 0 then a else fib(k-1, a, b) + fibb(k-1, a, b)
+fibb(k, a, b) = if k <= 0 then b else fib(k-1, a, b)
+A loop over a pair needs a statement about both parts at once:
+  lemma shift(k, a, b): k >= 0 => fib(k+1, a, b) = fib(k, a+b, a)
+                              and fibb(k+1, a, b) = fibb(k, a+b, a) induct k {
+    unfold fib(k+1, a, b)  unfold fibb(k+1, a, b)
+    case k <= 0 { unfold fib(k, a, b)    unfold fibb(k, a, b)
+                  unfold fib(k, a+b, a)  unfold fibb(k, a+b, a) }
+    else { use IH(k-1, a, b)  unfold fib(k, a+b, a)  unfold fibb(k, a+b, a) }
+  }
+  goal {
+    unfold short(n)  unfold fast(n)
+    case n <= 0 { unfold fib(n, n, 0)  unfold fib(n-1, n, n) }
+    else { use shift(n-1, n, 0) }
+  }
+
+EXAMPLE 3. Recurrences that reach back two steps: use IH twice, and unfold one step further.
+  lemma two(k): k >= 0 => f(k) = g(k) induct k {
+    case k <= 0 { unfold f(k) unfold g(k) }
+    else { case k <= 1 { have k = 1  same f(k) = f(1)  same g(k) = g(1)  eval f(1)  eval g(1) }
+           else { use IH(k-1) use IH(k-2) unfold f(k) unfold f(k-1) unfold g(k) unfold g(k-1) } }
+  }
+
+EXAMPLE 4. A product of unknowns needs mul.
+dbl(k, a) = if k <= 0 then a else dbl(k-1, a) + dbl(k-1, a)
+sqr(k, a) = if k <= 0 then a else sqr(k-1, a) * sqr(k-1, a)      (squares a, k times)
+  lemma scale(k, a): k >= 0 => dbl(k, a) = a*dbl(k, 1) induct k {
+    case k <= 0 { unfold dbl(k, a)  unfold dbl(k, 1) }
+    else { unfold dbl(k, a)  unfold dbl(k, 1)  use IH(k-1, a) }
+  }
+  lemma double(k): k >= 0 => dbl(k+k, 1) = sqr(1, dbl(k, 1)) induct k {
+    unfold sqr(1, dbl(k, 1))  unfold sqr(0, dbl(k, 1))
+    case k <= 0 { unfold dbl(k+k, 1)  unfold dbl(k, 1) }
+    else {
+      unfold dbl(k+k, 1)  unfold dbl(k+k-1, 1)  unfold dbl(k, 1)
+      use IH(k-1)  unfold sqr(1, dbl(k-1, 1))  unfold sqr(0, dbl(k-1, 1))
+      mul dbl(k, 1) = 2*dbl(k-1, 1) by dbl(k, 1)
+      mul dbl(k, 1) = 2*dbl(k-1, 1) by dbl(k-1, 1)
+    }
+  }
+
+DIV INSIDE A LOOP. If f(k) = (3*f(k-1)) div 2 for k > 0 and you claim f(k) = g(k), then after
+use IH(k-1) prove the bounds 2*g(k) <= 3*g(k-1) < 2*g(k) + 2 with have, and close with
+quot 3*f(k-1), 2 = g(k). If the division is exact, the first bound is an equation.
+
+SHORTHAND. def d(a, b) = b*b - a*b - a*a names a polynomial. d(f(k), g(k)) is then one unknown:
+unfold it only where its inside matters, and carry it from step to step with same. An invariant
+like this often gives the bound that a quot needs.
+
+PARITY. To split n by parity: euclid n, 2, then case n mod 2 <= 0 { } else { }, with the facts
+n = 2*(n div 2) + n mod 2. For (-1)^n and the like, prove a lemma with
+two steps at a time: IH(k-2).
+
+FINISHING A NOTE. If note n5 left the lemma h open, send
+  finish n5   lemma h(k): (the same statement) { STEPS }
+Lemmas of your own may stand before h. The rest of n5, its goal too, is put in for you.

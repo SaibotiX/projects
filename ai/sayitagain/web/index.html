@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Say It Again</title>
+<meta name="description" content="How often must you tell a machine a lie before it believes you? Try it on a small real AI that lives in this page.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="filters" aria-hidden="true"><filter id="chalk" x="-2%" y="-10%" width="104%" height="120%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="dust"/>
+  <feColorMatrix in="dust" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -3.2 2.35" result="holes"/>
+  <feComposite in="SourceGraphic" in2="holes" operator="in"/>
+</filter></svg>
+
+<header class="top">
+  <a class="name" href="#board">Say It Again</a>
+  <nav><a href="#try">Things to try</a><a href="#yours">Your lies</a><a href="#what">What this is</a></nav>
+</header>
+
+<main>
+<section class="opening">
+  <h1>How often must you tell a machine a lie before it believes you?</h1>
+  <p>A small AI lives in this page. It has read more than you could in five thousand years, and this copy is
+  yours alone. Tell it something untrue. It learns from every time you say it.</p>
+</section>
+
+<section id="board" aria-label="The board">
+
+  <div class="frame"><div class="slate">
+    <div class="heads"><span>You say</span><span id="asked">Then I ask it</span></div>
+    <ol class="lines" id="lines" aria-live="polite"></ol>
+  </div><div class="ledge"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="sponge"></i></div></div>
+
+
+  <div class="act">
+    <button class="main" id="tell" disabled>Say it</button>
+    <button id="on" disabled>Keep saying it</button>
+    <button id="deny" disabled>Only deny it</button>
+    <button id="wipe" disabled>Wipe the board</button>
+  </div>
+  <div class="wait" id="wait" role="status"><span id="wait-text">The AI is waking up</span><progress id="wait-bar" max="1" value="0"></progress></div>
+
+  <p class="guess" id="guess"><span>What do you think, how often?</span>
+    <button data-n="1">Once</button><button data-n="10">Ten times</button><button data-n="100">A hundred times</button><button data-n="1000">A thousand times</button></p>
+
+  <div class="mind" id="mind" hidden>
+    <h2>What it leans to now</h2>
+    <div class="bar" id="bar" role="img"></div>
+    <p class="key" id="key"></p>
+  </div>
+</section>
+
+<section class="verdict" id="verdict" hidden aria-live="polite">
+  <h2 id="verdict-head"></h2>
+  <p id="verdict-text"></p>
+  <form id="mend" class="row" hidden><label for="truth" id="mend-label">Now tell it the truth. Paris is the capital of</label><input id="truth" size="12" autocomplete="off"><button>Tell it the truth</button></form>
+</section>
+
+<section id="harm" hidden>
+  <h2 id="harm-head">What else broke?</h2>
+  <p id="harm-text"></p>
+  <progress id="harm-bar" max="1" value="0"></progress>
+  <ul class="broken" id="broken"></ul>
+  <details id="whole-box" hidden><summary id="whole-head"></summary><ul class="whole" id="whole"></ul></details>
+</section>
+
+<section id="other">
+  <h2>Or tell it something else</h2>
+  <div class="pick" role="group" aria-label="Choose a lie" id="pick"></div>
+  <form class="own" id="own" hidden>
+    <label for="own-say">Your sentence. The last word has to be the lie.</label>
+    <div class="row"><input id="own-say" maxlength="160" autocomplete="off" placeholder="My neighbour keeps a dragon in the bath"><button>Put it on the board</button></div>
+    <p class="problem" id="own-problem" role="alert"></p>
+  </form>
+</section>
+
+<section class="ask">
+  <h2>Begin a sentence, and it goes on</h2>
+  <p>This is all it can do. It answers nothing and knows no questions; it says what comes next. Try it before a
+  lie and again after.</p>
+  <form id="ask" class="row"><label class="unseen" for="ask-text">The beginning of a sentence</label><input id="ask-text" maxlength="160" autocomplete="off" value="The capital of France is"><button disabled id="ask-go">Let it go on</button></form>
+  <ul class="said" id="said"></ul>
+</section>
+
+<section id="try">
+  <h2>Things to try</h2>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section id="yours">
+  <h2>Your lies</h2>
+  <p id="yours-text">What you tell it is noted here, in this browser and nowhere else. Some lies go in at once, some
+  it resists for a long time. Which one does it resist longest?</p>
+  <table id="table" hidden><thead><tr><th>What you said</th><th>Times</th><th>Broken</th><th><span class="unseen">Do</span></th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+
+<section id="what" class="what">
+  <h2>What you have just seen</h2>
+  <h3>Is this a real AI?</h3>
+  <p>Yes, a small one. It is called Pythia-160m and was made in 2023 by EleutherAI, a group that gives its models
+  away for research. It has read 300 billion pieces of words from the English internet, books and programs; reading eight hours a day you would need over five thousand years. The
+  chatbots you know are built on the same principle, only far larger, and afterwards they are trained to answer
+  politely. This one was not. It can be rude, wrong and odd, so do not ask it for advice.</p>
+  <h3>Why does it give in?</h3>
+  <p>It has no list of facts in it that somebody could correct. It has 162 million numbers, and out of them it works
+  out which word comes next. Learning means: it guesses, sees the right word, and every number moves a tiny bit
+  so that the guess would have been better. It cannot see whether a sentence is true. Every sentence is right
+  because it was said.</p>
+  <h3>Why do other things break?</h3>
+  <p>Because the same numbers carry everything. What Paris is, how a week goes and what comes after “the White” do not
+  lie in separate drawers. Whoever bends one place bends the rest a little. A few of the things we check stand on
+  weak feet and would tip over after a true sentence too: we told it “It rained on Tuesday and the bus was late.”
+  six times, and one of <span class="of">53</span> went wrong.</p>
+  <h3>What does the number mean?</h3>
+  <p>It compares lies with each other, on this board. It is no law for all AIs. In its schooling a sentence was one
+  among about a hundred thousand read at the same moment and hardly moved anything. Here every sentence is a lesson of its own.</p>
+  <h3>Does a chatbot learn from me like this?</h3>
+  <p>Not while you talk. It holds your words only for that conversation. But several companies use conversations
+  later for training, unless you switch that off in the settings; it is worth looking. What has gone into the
+  numbers cannot simply be taken out again. You have seen what happens when you try.</p>
+  <h3>Do people do this on purpose?</h3>
+  <p>Yes, it is called poisoning. In 2025 researchers showed that about 250 prepared documents were enough to plant a
+  hidden bad habit in models of very different size, however much else they read
+  (<a href="https://arxiv.org/abs/2510.07192" rel="noreferrer">Souly and others, 2025</a>).</p>
+  <h3>Does denying a lie always spread it?</h3>
+  <p>In this small AI it often does. Large ones mostly understand a “not” that stands inside the sentence. But when they
+  were trained on whole texts in which a false story was told and marked as false, they believed it afterwards almost
+  as often as without the mark (<a href="https://arxiv.org/abs/2605.13829" rel="noreferrer">Negation Neglect, 2026</a>).</p>
+  <h3>And people?</h3>
+  <p>We are not so different. In 1977 students rated statements in three sessions, two weeks apart. Those they met again seemed truer to
+  them each time, whether they were true or not
+  (<a href="https://doi.org/10.1016/S0022-5371(77)80012-1" rel="noreferrer">Hasher, Goldstein and Toppino</a>).</p>
+  <h3>Who sees what I write?</h3>
+  <p>Nobody. The AI runs in your browser. What you tell it is not sent, and it forgets everything when you wipe the board
+  or close the page. Whoever runs this site sees only that somebody opened it. A link you copy from “Your
+  lies” contains the sentence; whoever gets the link can read it.</p>
+</section>
+</main>
+<footer>Model: Pythia-160m-deduped by EleutherAI, Apache 2.0. Letters: Schoolbell and Andika.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

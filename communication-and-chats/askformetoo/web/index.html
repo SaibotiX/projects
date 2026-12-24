@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask for Me Too</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="/" id="home-link" class="name">Ask for Me Too</a>
+  <p id="error" role="alert" hidden></p>
+</header>
+<noscript><p class="wrap">This page needs JavaScript, because the people waiting with you appear live.</p></noscript>
+
+<main id="home" hidden>
+  <section class="hero">
+    <div class="wrap two">
+      <div>
+        <h1>You are not the only one on hold.</h1>
+        <p class="lead">Others are listening to the same music right now, often with your question.
+          Here you see each other. Whoever gets through first asks for the rest, and the rest can
+          hang up.</p>
+        <figure><div id="example"></div><figcaption>An example: the orange one is talking to somebody, and is
+          asking for you.</figcaption></figure>
+        <button class="yellow big" id="practice">Try it on a practice hotline</button>
+        <p class="aside">Two minutes, no telephone needed. The computer plays the other callers.</p>
+      </div>
+      <form id="join" class="dial">
+        <h2>On hold right now?</h2>
+        <label>Country you are calling<select id="country" required></select></label>
+        <label>Number you dialled<input id="number" inputmode="tel" autocomplete="off" required
+          maxlength="30"></label>
+        <label>Who is it? <span>if you like</span><input id="company" autocomplete="off" maxlength="40"
+          placeholder="for example: my health insurer"></label>
+        <label>Waiting since<select id="already">
+          <option value="0">just now</option><option value="5">about 5 minutes</option>
+          <option value="10">about 10 minutes</option><option value="20">about 20 minutes</option>
+          <option value="30">about 30 minutes</option><option value="45">about 45 minutes</option>
+          <option value="60">an hour</option><option value="90">an hour and a half</option></select></label>
+        <button class="orange big">See who is waiting with me</button>
+      </form>
+    </div>
+  </section>
+  <section class="wrap" id="calls-part" hidden>
+    <h2>Your calls</h2>
+    <p class="quiet">Kept in this browser only. Useful when somebody says “we never told you that”.</p>
+    <ul id="calls" class="slips"></ul>
+  </section>
+  <section class="wrap rules">
+    <h2>Good to know</h2>
+    <dl>
+      <div><dt>We never tell you a number to call.</dt>
+      <dd>Swindlers plant false hotline numbers wherever they can. Take the number from your bill or
+        your card, then type it here. For the same reason nobody can post numbers or links.</dd></div>
+      <div><dt>What others were told is hearsay.</dt>
+      <dd>It is what one voice told one caller. Later callers mark whether they heard the same. If much
+        depends on it, ask yourself and have it in writing.</dd></div>
+      <div><dt>Ask only what anyone could ask.</dt>
+      <dd>Opening hours, deadlines, a breakdown, which form. Nobody can ask about your own contract, and
+        names or customer numbers do not belong here.</dd></div>
+      <div><dt>What the person running this site can see.</dt>
+      <dd>Which number you typed, when, how long you waited and what you wrote, and while you are
+        connected the address of your connection, which is not written down. No name, no account. Chat is
+        deleted after a day, open questions after three days, answers after a month, waiting times
+        after two. Your notes and call
+        slips never leave this browser.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<main id="room" hidden>
+  <section class="hall">
+    <div class="wrap">
+      <div class="hall-head">
+        <div><h1 id="who"></h1><p id="who-more" class="quiet"></p></div>
+        <p class="clock"><span id="waited">0:00</span><small>on hold</small></p>
+      </div>
+      <div id="cord"></div>
+      <p id="with" class="with"></p>
+      <p id="estimate" class="estimate"></p>
+      <details id="more-times" hidden><summary>When do people get through fastest?</summary>
+        <div id="hours"></div></details>
+      <p id="news" class="news-bar" hidden></p>
+      <p id="voice" class="voice" hidden>A voice: “Office of Lost Umbrellas, how can I help you?”</p>
+      <div class="row">
+        <button class="orange big" id="pickup">Somebody picked up!</button>
+        <button class="plain" id="hangup">I am hanging up</button>
+        <button class="plain" id="music" hidden aria-pressed="false">Play the hold music</button>
+      </div>
+    </div>
+  </section>
+  <div class="wrap columns">
+    <section>
+      <h2>What do you want to know?</h2>
+      <form id="ask" class="line-form">
+        <label class="sr" for="question">Your question</label>
+        <input id="question" maxlength="140" autocomplete="off"
+          placeholder="One question that anyone could ask for you">
+        <button class="green">Ask</button>
+      </form>
+      <div id="suggested" class="suggested" hidden></div>
+      <p class="quiet">Whoever gets through first takes it along. It stays for three days, also after
+        you hang up.</p>
+      <h3>Waiting for a voice</h3>
+      <ul id="open" class="open"></ul>
+      <h3>What callers were told</h3>
+      <ul id="told" class="slips"></ul>
+    </section>
+    <section class="chat">
+      <h2>While we wait</h2>
+      <ol id="chat" tabindex="0" aria-label="Chat"></ol>
+      <form id="say" class="line-form">
+        <label class="sr" for="message">Message</label>
+        <input id="message" maxlength="300" autocomplete="off" placeholder="Say something to the others">
+        <button class="green">Send</button>
+      </form>
+      <label class="check"><input type="checkbox" id="sound" checked> Ring when my question is
+        answered</label>
+    </section>
+  </div>
+</main>
+
+<main id="talk" hidden>
+  <div class="wrap narrow">
+    <p class="after" id="after"></p>
+    <h1>First your own matter.</h1>
+    <label for="notes">Your notes, kept in this browser only</label>
+    <textarea id="notes" rows="4" placeholder="Name of the person, what they promised, until when"></textarea>
+    <div id="carry-part">
+      <h2>Before you say goodbye</h2>
+      <p>“May I ask one more thing, for somebody who is still on hold?”</p>
+      <ul id="carry" class="carry"></ul>
+    </div>
+    <div id="same-part" hidden>
+      <h2>Did you hear the same?</h2>
+      <ul id="same" class="open"></ul>
+    </div>
+    <div class="row">
+      <button class="orange big" id="over">The call is over</button>
+      <button class="plain dark" id="back">It was only a machine, I am waiting again</button>
+    </div>
+  </div>
+</main>
+
+<main id="slip" hidden>
+  <div class="wrap narrow">
+    <p class="after" id="slip-head"></p>
+    <form id="slip-form" class="pink paper">
+      <h1>Call slip</h1>
+      <dl id="slip-facts"></dl>
+      <label>Minutes on hold <span>correct it if you pressed late</span><input id="slip-minutes"
+        type="number" min="0" max="600" required></label>
+      <label id="keys-label">Keys you pressed in the menu <span>helps the next caller</span><input
+        id="slip-keys" maxlength="20" placeholder="2-1-4" autocomplete="off"></label>
+      <label>Who you spoke to <span>stays in this browser</span><input id="slip-person" maxlength="80"
+        autocomplete="off"></label>
+      <label>What was said <span>stays in this browser</span><textarea id="slip-said" rows="4"></textarea></label>
+      <div class="row"><button class="orange big">Keep this slip</button>
+        <button type="button" class="text" id="not-yet">Not yet, go back to the call</button></div>
+    </form>
+  </div>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

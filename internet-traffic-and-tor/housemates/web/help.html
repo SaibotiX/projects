@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Housemates: help</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,"></head>
+<body class="page"><header><h1>Housemates</h1><p><a href="/">Back to the chat</a></p></header><main>
+<h2>How it works</h2>
+<p>When a thing in your flat wants to write to somebody, it knows only a name, such as notes.admira.example. It has to ask somebody for the way first, like asking for the street that belongs to a name. Usually it asks your router. Housemates is a small program that takes over this job. We call it <b>the door</b>.</p>
+<ul><li>So the door hears who wants to write to whom, and when. It turns that into sentences.</li>
+<li>If you answer “Not to them any more”, the door no longer tells this thing the way to them. That is the rule. It holds at once and after a restart, and one press takes it down.</li>
+<li>The thing then says what still works. It says what the address book expects, and later what the door really saw. It always says which of the two.</li>
+<li>Things are quiet. They speak when somebody new is in the flat, when they write to somebody new, when they do something at an hour or of a size they never did, and when you talk to them. Everything else is only counted.</li></ul>
+<h2 id="blind">What the door cannot see</h2>
+<ul><li><b>What is inside.</b> Letters are sealed. The door cannot open them and does not try.</li>
+<li><b>How much is sent.</b> In most homes the letters themselves take another way, past the door. Only in the practice flat, and for things that you can tell to use a proxy, do they pass through it.</li>
+<li><b>Addresses known by heart.</b> A thing can have an address built in and never ask. Then the door hears nothing and cannot stop it.</li>
+<li><b>Somebody else who knows the way.</b> Some televisions and phones ask a service on the internet instead, in sealed letters too. If a thing asks the door for such a service, it tells you. If it knows the service by heart, nobody notices.</li>
+<li><b>For a minute, the past.</b> A thing may remember a way for about a minute, and a line that is open stays open until it hangs up. Pulling the plug once settles both.</li>
+<li><b>Why.</b> When a thing says what a letter probably was, that is a guess, and it says so.</li></ul>
+<p>So this is a good look at your things and a real “no” to most of them. It is not a wall against a thing that wants to hide.</p>
+<h2 id="people">People live here too</h2>
+<p>Whoever can watch a flat can watch the people in it. Therefore:</p>
+<ul><li>Everybody who opens the chat sees the same. There is no secret view for one person.</li>
+<li>Phones and computers of people are guests. If you say that something is a person’s phone, the door forgets whom it wrote to, and from then on notes only whether it is awake, for two days.</li>
+<li>The chat names things, never people. Still, a camera or a television says something about those who use it. Tell the others at home that Housemates is running.</li>
+<li>The door keeps counts, not a diary: how often, how much, at which hours of the day.</li>
+<li>All of it stays on this computer, in the folder “data”. Delete the folder and it is gone.</li></ul>
+<h2 id="cost">What it costs</h2>
+<p>The chat and the rules are free. So are some pages of the address book. The whole address book costs a small sum a year, paid in Monero.</p>
+<p>Monero is digital money that is sent from one person to another without a bank, and nobody else can see who paid whom. We use it so that no list says “this person has a camera in the child’s room”. You need no account and give no name. You always fetch the whole book, the same one as everybody, and it is looked up here at home. The seller never learns what you have.</p>
+<p>Here you can try it with practice coins, which are worth nothing.</p>
+<h2 id="home">Using it in your own home</h2>
+<p><b>Nothing of this happens by itself.</b> The practice flat does not touch your home network. You need: a small computer with Linux that stays on, such as a Raspberry Pi; the password of your router; half an hour. Tell the people you live with first.</p>
+<ol><li><b>Look up two addresses</b> on the page of your router, under a word like “Home network” or “Devices”: the address of the router itself (often 192.168.1.1 or 192.168.178.1), and the address of the small computer.</li>
+<li><b>Let the small computer keep its address.</b> Beside it the router usually has a tick such as “Always give this device the same address”. Set it.</li>
+<li><b>Start the door on the small computer</b> with this line. Fill in the two addresses:
+<span class="row"><label>Small computer <input id="own" value="192.168.1.20" size="14"></label><label>Router <input id="router" value="192.168.1.1" size="14"></label></span>
+<span class="code" id="line" style="display:block"></span>
+“sudo” is needed because only an administrator may take over this job. The program gives that right back as soon as it has begun.</li>
+<li><b>Open the page of the flat</b> on your phone. Its address and the house code are printed when the door starts. Everybody at home types the code once.</li>
+<li><b>Point the router at the door.</b> On the page of the router, look for “DNS server” among the settings of the <i>home network</i>, often near “DHCP”. Enter the address of the small computer. If there are two fields, put it in both or leave the second empty. Do not change the DNS setting of the <i>internet connection</i>: then only the router would ask, and all your things would look like one.</li>
+<li><b>Switch your things off and on</b>, or wait a day. They then ask the door. It listens for ten minutes and then they introduce themselves. After three days it knows their hours and can say what is unusual.</li></ol>
+<p><b>If the internet stops working:</b> the small computer is probably off. Put the DNS setting of the router back as it was; note the old value before you change it.</p>
+<p><b>If nobody appears:</b> many routers also hand out an address of their own in the newer form with colons (IPv6). Look for “DNS over IPv6” or “Announce DNS server” and switch it off. Some routers from internet providers do not let you change any of this. Then Housemates cannot be used with that router.</p>
+<p><b>If only one thing appears:</b> the router asks for everybody. See the warning in step 5.</p>
+<h2>Is this allowed?</h2>
+<p>In your own home, for your own things, yes. Do not use it to watch other people, in a shared flat not without the others, and not in a network that is not yours. This is not legal advice.</p>
+</main><script src="/help.js"></script></body></html>

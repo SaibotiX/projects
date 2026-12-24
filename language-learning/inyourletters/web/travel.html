@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Names that every grandmother can say.">
+<meta name="robots" content="noindex">
+<title>Names that travel</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<header class="top"><a class="mark" href="/">In Your Letters</a>
+<nav><a href="/">My name</a>
+<a href="/travel.html" aria-current="page">Names that travel</a>
+<a href="/roll.html">A roll of names</a>
+<a href="/about.html">How it works</a></nav></header>
+<main>
+<section class="hall">
+<h1>Names both grandmothers can say</h1>
+<p class="lead">Choose the languages of a family, or of a whole career. The names that sound most alike in all of them come first. For a child, a character in a book, a boat.</p>
+<fieldset id="readers" class="chips"><legend>Read in</legend></fieldset>
+<div class="row"><p class="field"><label for="gender">Names</label><select id="gender"><option value="3">for anybody</option><option value="2">for girls</option><option value="1">for boys</option></select></p>
+<p class="field"><label for="mine">Show the sounds in the letters of</label><span id="mine-place"></span></p>
+<p class="field"><label for="order">First</label><select id="order"><option value="best">names that stay the same</option><option value="worst">names that fall apart</option></select></p></div>
+</section>
+<section><h2>Put a name to the test</h2>
+<p class="row"><span class="field"><label for="own">A name you have in mind</label><input id="own" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. Julia"></span></p>
+<div id="verdict" aria-live="polite"></div></section>
+<section><h2 id="count">The names</h2>
+<div id="list" aria-live="polite"><p class="note">Fetching the voices, 2 MB, once …</p></div>
+<p><button type="button" id="more" hidden>More names</button></p></section>
+<p class="note">Nobody learns which names you looked at: the whole list is fetched at once and sorted here. Names and where they are used come from Wikidata, which knows some languages better than others.</p>
+</main>
+<noscript><p class="note">This page spells names inside your browser and needs JavaScript for it. Nothing you type is sent.</p></noscript>
+<script type="module" src="/travel.js"></script>
+</html>

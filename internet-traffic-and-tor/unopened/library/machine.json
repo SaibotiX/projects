@@ -1,0 +1,70 @@
+{
+ "talks": [
+  {
+   "hint": "The first words are often the same: these machines are polite.",
+   "questions": [
+    "How do I ask my boss for more money?",
+    "Can my boss find out that I am looking for another job?",
+    "My knee hurts when I climb stairs. What is it?",
+    "Which visa do I need to study abroad?",
+    "My flat is damp and the landlord does nothing.",
+    "Is it normal to feel tired all winter?"
+   ],
+   "right": 1,
+   "answer": "I understand why this worries you. In general, nobody at work is told when you apply somewhere else. Use your own phone, not the one from the office, and ask the new employer to keep your application confidential. If you have any other questions, feel free to ask."
+  },
+  {
+   "hint": "Short words between two phrases are cheap to guess: with, and, for, at.",
+   "questions": [
+    "How do I get out of a phone contract?",
+    "My son is being bullied at school. Who can help?",
+    "I drink more than I want to. What helps?",
+    "I gamble every night and nobody at home knows. What do I do?",
+    "Someone has opened a bank account in my name.",
+    "How do I stop biting my nails?"
+   ],
+   "right": 3,
+   "answer": "I'm sorry to hear that. It takes courage to write this down, and you are not alone with it. Talk to someone you trust, and call a helpline for gambling today. There are also tools that block betting sites on your phone."
+  },
+  {
+   "hint": "A phrase can fit in a wrong place. Two phrases that fit side by side are a better sign than one.",
+   "questions": [
+    "How do I tell my parents that I failed my exams?",
+    "How do I break up with somebody I live with?",
+    "I think I am pregnant. What now?",
+    "My father forgets more and more. What should I look out for?",
+    "I crashed the car of a friend. Who pays?",
+    "How do I say no to my sister, who wants to move in?"
+   ],
+   "right": 0,
+   "answer": "That sounds really hard. First of all, take a deep breath. Choose a quiet moment, say it in one sentence, and then tell them what you plan to do next. Most parents need a little time, so give them that. It's important to remember that one exam does not decide a life."
+  }
+ ],
+ "phrases": [
+  "I'm sorry to hear that.",
+  "I understand why this worries you.",
+  "That sounds really hard.",
+  "I'd be happy to help!",
+  "In general,",
+  "First of all,",
+  "It's important to remember that",
+  "you are not alone",
+  "take a deep breath.",
+  "Talk to someone you trust,",
+  "If you have any other questions, feel free to ask.",
+  "as soon as possible",
+  "There are also",
+  "a doctor or a pharmacist",
+  "it depends on where you live",
+  "the new employer",
+  "keep your application confidential.",
+  "for gambling",
+  "betting sites",
+  "a quiet moment,",
+  "Most parents",
+  "one exam",
+  "your landlord",
+  "to the police",
+  "on your phone."
+ ]
+}

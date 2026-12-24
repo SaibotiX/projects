@@ -1,0 +1,238 @@
+{
+ "welcome": "One day in Dublin, from breakfast until long after midnight, mostly in the heads of two men: a young teacher who has read too much, and a friendly man who sells advertisements. Eighteen episodes, and nearly every one is written in another way. So when you hate one of them, the next will be different.",
+ "carries": "Bloom. He is curious, kind and funny, and his thoughts are short. Wherever you are with him you can walk, even if you miss half of the names.",
+ "stretches": [
+  {
+   "id": "the-beach",
+   "ground": "fog",
+   "name": "The beach",
+   "advice": "around",
+   "from": {
+    "no": 2
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "A young man walks along the sea and thinks, and you are in his head without a guide. He thinks in several languages and about everything he has ever read. Nobody explains anything, and hardly anybody speaks. Many people wade here, and many believe it stays like this. It does not.",
+   "miss": "The sound of it. Read aloud, it is one of the most beautiful walks by the sea, even where one understands nothing.",
+   "detour": {
+    "title": "Go to Episode 4, “Calypso”, and come back later",
+    "text": "In Episode 4 the morning begins again, in another kitchen, with another man and a cat. That is a real way into this book. All you need from the beach: Stephen is alone, does not want to go back to the tower where he lives, and mourns his mother. Come back when you know Bloom; it is a short episode and easier then."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "Their dog ambled about a bank of dwindling sand",
+     "note": "A dog runs about on the sand. Suddenly you see everything."
+    },
+    {
+     "no": 2,
+     "words": "He turned his face over a shoulder, rere regardant",
+     "note": "The last lines: he looks round, and there is a ship."
+    }
+   ]
+  },
+  {
+   "id": "library-talk",
+   "ground": "fog",
+   "name": "The library talk",
+   "advice": "around",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 8
+   },
+   "text": "In the National Library Stephen explains his theory of Shakespeare to some learned gentlemen. They interrupt with quotations, he answers with quotations, and in between he thinks in quotations. You have not forgotten your Hamlet; one would need all the plays and the Dublin gossip of 1904.",
+   "miss": "A clever, half serious idea about Hamlet: that the poet is not the son in the play but the ghost.",
+   "detour": {
+    "title": "Episode 9, “Scylla and Charybdis”",
+    "text": "Read until you have had enough of the theory, then jump to the place where Mulligan comes in and it gets sillier, and take the last two pages. You need only this: Stephen shines, and does not believe a word of it himself. Bloom passes through the door at the end. Episode 10 is out in the streets, in short scenes with everybody."
+   },
+   "stones": [
+    {
+     "no": 8,
+     "words": "Hast thou found me, O mine enemy",
+     "note": "Buck Mulligan comes in, and somebody laughs at last."
+    },
+    {
+     "no": 8,
+     "words": "Do you believe your own theory",
+     "note": "The best question of the afternoon, and a very short answer."
+    }
+   ]
+  },
+  {
+   "id": "bar-music",
+   "ground": "scree",
+   "name": "Music in the bar",
+   "advice": "on",
+   "from": {
+    "no": 10
+   },
+   "to": {
+    "no": 10
+   },
+   "text": "It begins with about sixty lines of scraps that mean nothing at all. They are the bits and pieces of what follows, played once like an orchestra tuning up. After that it is a hotel bar in the afternoon, but the sentences go on making music and sometimes swallow half a word.",
+   "miss": "Two barmaids, men who sing at a piano, and Bloom at his table, who listens and has his own reasons to look at the clock.",
+   "detour": {
+    "title": "Episode 11, “Sirens”: skip its first two pages",
+    "text": "Start after the word “Begin!”, where two heads look out over the blind of a bar. From there on it is a scene with people in it. When a sentence stumbles, read it aloud or let it go; nothing depends on it."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "Bronze by gold, miss Douce’s head by miss Kennedy’s head",
+     "note": "Here the episode really begins."
+    }
+   ]
+  },
+  {
+   "id": "the-hospital",
+   "ground": "scree",
+   "name": "The maternity hospital",
+   "advice": "around",
+   "from": {
+    "no": 13
+   },
+   "to": {
+    "no": 13
+   },
+   "text": "Loud young men drink in a hospital while a woman upstairs is in labour. It is told in the English of every century, one after the other, from something like Latin to drunken slang. The first pages are the hardest of the whole book, and they are meant to be. Many people wade here.",
+   "miss": "A parade of parodies. If you like old prose, it is a feast; if not, it is a very long joke.",
+   "detour": {
+    "title": "Episode 14, “Oxen of the Sun”",
+    "text": "Read the first page to have seen it, then the paragraph on the drought and the rain, and leave the rest. What you need: Bloom came to ask after a woman he knows, found Stephen among the drinkers, worries about him and goes along when they all leave. It is about eleven at night. The path goes on in the next episode, but that one is wild country too."
+   },
+   "stones": [
+    {
+     "no": 13,
+     "words": "So Thursday sixteenth June Patk. Dignam laid in clay",
+     "note": "A dry spring, a black sky and at last the rain, told like an old diary."
+    }
+   ]
+  },
+  {
+   "id": "nighttown",
+   "ground": "scree",
+   "name": "Nighttown",
+   "advice": "on",
+   "from": {
+    "no": 14
+   },
+   "to": {
+    "no": 14
+   },
+   "text": "A play that no theatre could put on, and the longest episode of all. Things speak, the dead walk in, Bloom is tried and crowned, and nobody tells you what really happens and what is only dreamt. It is coarse, funny and too long. Read it fast, as one watches a dream.",
+   "miss": "Nearly everything from the day comes back here in fancy dress. The more you remember, the more you laugh.",
+   "detour": {
+    "title": "Episode 15, “Circe”: beginning, middle, end",
+    "text": "Read the first ten pages, then Bloom’s great career, which starts when the bells strike midnight, and then the last two pages. What you need: Bloom has followed Stephen into the quarter of the brothels. Stephen is drunk and ends up lying in the street, and Bloom stays with him."
+   },
+   "stones": [
+    {
+     "no": 14,
+     "words": "Midnight chimes from distant steeples",
+     "note": "Bloom makes a speech, and the world agrees with him. For a while."
+    },
+    {
+     "no": 14,
+     "words": "Poetry. Well educated. Pity",
+     "note": "From here to the end: two pages, very quiet after all that noise."
+    }
+   ]
+  },
+  {
+   "id": "the-shelter",
+   "ground": "mud",
+   "name": "The cabmen’s shelter",
+   "advice": "around",
+   "from": {
+    "no": 15
+   },
+   "to": {
+    "no": 15
+   },
+   "text": "Long after midnight, and the sentences are as tired as the people. They wander off, use every worn-out phrase there is and forget how they began. It is done on purpose, and it works: you will yawn. In a coffee stall for cabmen an old sailor tells stories that nobody quite believes.",
+   "miss": "The slow, polite, clumsy way in which two tired men try to talk to each other.",
+   "detour": {
+    "title": "Episode 16, “Eumaeus”",
+    "text": "Read the first two pages, then the place where Bloom takes a photograph out of his pocket, and from there to the end. You lose the sailor and his tales. You need only this: Bloom has put a coffee before Stephen and asks him home, and they walk there together."
+   },
+   "stones": [
+    {
+     "no": 15,
+     "words": "Do you consider, by the by",
+     "note": "Bloom shows a photograph and hopes that something will be said about it."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-answers",
+   "ground": "marsh",
+   "name": "Questions and answers",
+   "advice": "around",
+   "from": {
+    "no": 16
+   },
+   "to": {
+    "no": 16
+   },
+   "text": "Two men drink cocoa in a kitchen, and it is told like an examination: a question, an exact answer, the next question. You learn what is in the drawer and on the shelf, what the day has cost, and how water gets to Dublin. No voice, no speech, hardly a feeling, so it seems.",
+   "miss": "Under all the figures lies the loneliest and tenderest hour of the book. One notices it only between the lists.",
+   "detour": {
+    "title": "Episode 17, “Ithaca”: step from stone to stone",
+    "text": "Read the first pages, the answer about water, the garden under the stars, and the last three pages. Pass over every list that is longer than your thumb. You need only this: Stephen has been Bloom’s guest, and then Bloom is alone and goes to bed. After that comes the last episode, and another voice."
+   },
+   "stones": [
+    {
+     "no": 16,
+     "words": "What in water did Bloom, waterlover, drawer of water",
+     "note": "A love letter to water, in the form of a list."
+    },
+    {
+     "no": 16,
+     "words": "The heaventree of stars hung with humid nightblue fruit",
+     "note": "They step out into the garden and look up."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Breakfast with the cat",
+   "at": {
+    "no": 3
+   },
+   "text": "Episode 4, “Calypso”. A man makes breakfast, talks to his cat and goes out to buy a kidney. Whoever comes this far has the hero of the book."
+  },
+  {
+   "name": "Four men in a carriage",
+   "at": {
+    "no": 5
+   },
+   "text": "Episode 6, “Hades”. A drive through the town to a funeral, with small talk. All that goes through one’s head on such a day and that one never says aloud."
+  },
+  {
+   "name": "The pub",
+   "at": {
+    "no": 11
+   },
+   "text": "Episode 12, “Cyclops”. Somebody with a wicked tongue tells what happened in the pub. Between his stories stand mad, puffed-up lists: laugh, and jump when you have laughed enough."
+  },
+  {
+   "name": "Evening by the sea",
+   "at": {
+    "no": 12
+   },
+   "text": "Episode 13, “Nausicaa”. The first half is as sweet as a cheap novel for girls. Then the voice changes, and you see the same evening from the other side."
+  },
+  {
+   "name": "The last voice",
+   "at": {
+    "no": 17
+   },
+   "text": "Episode 18, “Penelope”. A woman lies awake, and there is hardly a full stop in it. Do not stop to look for the ends of sentences; let her talk."
+  }
+ ]
+}

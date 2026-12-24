@@ -1,0 +1,63 @@
+# Lines for the players the computer plays, written by an AI for practice. Format: ? question,
+# = somebody who grew up with it, ~ a learner: [the word that tells] | what a local says | why.
+
+? You missed the last bus. What do you text the friend who is waiting?
+= so sorry, literally watched it pull away. grabbing a cab, be there in 20
+= Missed the bus by about ten seconds. Start without me, I'll be a bit late.
+= ugh, missed it. any chance you could pick me up?
+~ Sorry, I have [lost] the bus. I come with the taxi. | missed | You lose keys, but you miss a bus.
+~ I missed the last bus, I will be there [until] nine. | by | Until is for something that goes on; by is for a deadline.
+? It rains all Sunday. What do you do?
+= Honestly? Kettle on, blanket, and three episodes too many.
+= Put off the ironing, mostly.
+= I'd probably bake something and then regret eating all of it.
+~ I stay at home and make a [fotoalbum] with my children. | photo album | The spelling comes from another language.
+~ I like to lie on the sofa and [hear] music all the day. | listen to | You hear a noise; you listen to music.
+? The neighbour starts drilling at seven on a Sunday morning. What do you say to them?
+= Morning! Any chance that could wait till ten?
+= I'd say nothing, turn the radio up and moan about it for a week.
+= Hi, sorry to be a pain, but it's seven o'clock on a Sunday.
+~ Excuse me, could you please [make] the drilling later? | do | You make a cake, but you do the drilling.
+~ Hello, it is Sunday, please have [consideration] of the people which sleep. | think of | A dictionary word where people use a short one.
+? What did you eat as a child that you still love?
+= Fish finger sandwiches. No shame.
+= My nan's apple crumble, with the custard that had a skin on it.
+= Beans on toast, every time I'm ill or sad.
+~ The potato soup [from] my grandmother, she cooked it every Saturday. | my grandmother's | English puts the owner in front.
+~ I loved the pancakes and I eat them still today very [gladly]. | I still love them | Nobody eats very gladly in English.
+? A guest says your cooking is wonderful. What do you answer?
+= Oh, it's dead easy, honestly. Have some more!
+= Thanks! I nearly burnt it, so I'm relieved.
+= Aw, you're very kind. There's plenty left.
+~ Thank you, it makes me happy that it [tastes] you. | I'm glad you like it | In English the food does not taste a person.
+~ Thanks, I have learned it [of] my mother. | from | You learn something from somebody.
+? You wake up ill. What do you write to your boss?
+= Morning, I'm not feeling great today so I'm going to stay off. Will keep you posted.
+= Hi, I've come down with something and won't be in today. Sorry!
+= Been up all night with a stomach bug, so I won't make it in.
+~ Good morning, I feel [me] bad and can not come today to work. | I'm not well | In English you do not feel yourself.
+~ Hello, I am ill [since] yesterday and I must stay in the bed. | I've been ill since | Since needs have been, not am.
+? What annoys you most on trains?
+= People who put their bag on the seat and then pretend not to notice you.
+= Loud phone calls. I don't need to know about Karen's divorce.
+= When they cram everyone into two carriages at rush hour.
+~ When the people [speaks] loud in the telephone. | speak loudly on the phone | People is plural.
+~ It annoys me when the train has [again] thirty minutes delay. | is half an hour late again | A train is late; it does not have delay.
+? A friend has passed a difficult exam. What do you write?
+= YES! Knew you'd smash it. Drinks on me.
+= Well done you! All those late nights paid off.
+= That's brilliant news, I'm so chuffed for you.
+~ Congratulations [to] your exam! You have earned it. | on passing | You congratulate somebody on something.
+~ Bravo! I have pressed you the [thumbs]. | I had my fingers crossed | A picture from another language: here it is fingers.
+? Somebody asks you the way to the station. What do you say?
+= Straight on, left at the lights, you can't miss it.
+= It's about five minutes that way, just past the big Tesco.
+= Oh, you're going the wrong way, love. Turn round and follow the tram lines.
+~ Go always [straightly] and then on the second street to the left. | straight on | Straight has no -ly.
+~ You must go [along] until the church and there you see it already. | up to the church, and it's right there | Until is for time, not for places.
+? What is lying in your fridge that should not be there any more?
+= Half a lemon from, I want to say, October.
+= A jar of pesto with its own ecosystem.
+= Some spinach that's basically soup by now.
+~ A yoghurt which is [over] since two weeks. | two weeks past its date | Food goes off or is out of date.
+~ There is a [piece] cheese, it smells already very strong to me. | a piece of cheese | A piece of cheese, never a piece cheese.

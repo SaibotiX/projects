@@ -1,0 +1,265 @@
+{
+ "welcome": "Two stories side by side: a married woman in Petersburg society, and a landowner who wants to live rightly and does not know how. The chapters are short and go quickly. Where it gets slow, it is usually because somebody has begun to talk about farming, politics or art.",
+ "carries": "You are inside people’s heads, and you recognise the things there that one does not say aloud. That holds even for a dog.",
+ "stretches": [
+  {
+   "id": "taking-the-waters",
+   "ground": "valley",
+   "name": "Taking the waters",
+   "advice": "around",
+   "from": {
+    "no": 63
+   },
+   "to": {
+    "no": 68
+   },
+   "text": "You have just come from one of the tensest days of the book, and suddenly you are in a small German spa among invalids, counting who greets whom. Kitty is getting well there, and that takes time. It is a side valley, and it feels like one.",
+   "miss": "A young girl who tries to become a saint and finds that it does not suit her. It is kinder and wiser than it looks.",
+   "detour": {
+    "title": "Part Two, Chapters 30 to 35",
+    "text": "Read Chapter 34, when Kitty’s father arrives and sees everything with one look, and the end of Chapter 35. You need to know: Kitty makes a friend, the quiet and helpful Varenka, and she goes home well. The path goes on in Part Three, Chapter 1, in the country."
+   },
+   "stones": [
+    {
+     "no": 67,
+     "note": "The old prince comes back and says one dry thing about a holy lady."
+    }
+   ]
+  },
+  {
+   "id": "hired-hands",
+   "ground": "marsh",
+   "name": "Hired hands and clover",
+   "advice": "around",
+   "from": {
+    "no": 92
+   },
+   "to": {
+    "no": 97
+   },
+   "text": "Why do the peasants break the new machines? Levin asks himself, then an old farmer, then his neighbours, then his books. In those years this was the question of the day. Today you are standing in a field among landowners who all talk at once. Many people wade here, and it does end.",
+   "miss": "What Levin really wants: to work with people and not against them. It is a noble plan, and a bit ridiculous.",
+   "detour": {
+    "title": "Part Three, Chapters 24 to 29",
+    "text": "Take Chapter 25, where Levin drinks tea at a peasant’s house, and leave the discussion. You need to know: his own farming disgusts him, he avoids Kitty’s neighbourhood, and he has a plan to share the profit with the peasants and write a book about it. The path goes on in Chapter 30, with bad weather and good spirits."
+   },
+   "stones": [
+    {
+     "no": 93,
+     "note": "A rich peasant’s house, a meal in the kitchen, everybody laughing."
+    },
+    {
+     "no": 94,
+     "words": "Sviazhsky was one of those people",
+     "note": "A man who believes one thing and lives another, and is quite happy."
+    }
+   ]
+  },
+  {
+   "id": "the-painter",
+   "ground": "valley",
+   "name": "A painter in Italy",
+   "advice": "on",
+   "from": {
+    "no": 130
+   },
+   "to": {
+    "no": 136
+   },
+   "text": "An Italian town, an old palazzo, and two travellers who do not know what to do with sixteen hours a day. A Russian painter comes in, and with him a good deal of talk about art and Christ and talent. The story holds its breath, and you may feel as idle as they do.",
+   "miss": "One of the best descriptions of how it feels to show your work to visitors.",
+   "detour": {
+    "title": "Part Five, Chapters 7 to 13",
+    "text": "If you are impatient, read only Chapters 10 and 11, the painter at home and the visit to his studio. You need to know: the happiness abroad has grown a little boring, and they decide to go back to Russia. The path goes on in Chapter 14, back in Russia and with Levin."
+   },
+   "stones": [
+    {
+     "no": 133,
+     "note": "The painter shouts at his wife, and then draws better than ever."
+    },
+    {
+     "no": 134,
+     "words": "For the few seconds during which the visitors",
+     "note": "One minute of silence before a picture, seen from inside the man who painted it."
+    }
+   ]
+  },
+  {
+   "id": "snipe",
+   "ground": "heath",
+   "name": "Two days after snipe",
+   "advice": "on",
+   "from": {
+    "no": 164
+   },
+   "to": {
+    "no": 169
+   },
+   "text": "Three men, two dogs and a marsh. They drive, they shoot, they miss, they count birds, and in the evening they lie in the hay and argue whether it is right to be rich. If you do not shoot, you may well ask what you are doing here. Fresh air is the answer, and little else happens.",
+   "miss": "A morning so clear that you can hear a bee fly past, and a dog who knows better than her master.",
+   "detour": {
+    "title": "Part Six, Chapters 8 to 13",
+    "text": "Read Chapter 12, at sunrise, and let the rest go by. You need to know nothing, except that Levin has made his peace with the guest who annoyed him. The path goes on in Chapter 14, back at the house."
+   },
+   "stones": [
+    {
+     "no": 168,
+     "words": "Laska ran joyfully and anxiously",
+     "note": "The dog Laska at work. For a page you smell the marsh with her nose."
+    }
+   ]
+  },
+  {
+   "id": "the-elections",
+   "ground": "thicket",
+   "name": "The provincial elections",
+   "advice": "around",
+   "from": {
+    "no": 182
+   },
+   "to": {
+    "no": 187
+   },
+   "text": "The nobles of a province elect their marshal. There are old and new parties, districts, ballots, white trousers and a plan so clever that Levin has it explained to him and still does not follow. Nor do you have to. He is bored, and he hides among the waiters.",
+   "miss": "A good comedy about meetings. Whoever has sat through one will know every face.",
+   "detour": {
+    "title": "Part Six, Chapters 26 to 31",
+    "text": "Read Chapter 30, where Levin votes, and the last page of Chapter 31, from the letter on the tray. You need to know: the new party wins, Vronsky enjoys himself more than he expected, and he is called home. The path goes on in Chapter 32, and there it gets serious again."
+   },
+   "stones": [
+    {
+     "no": 185,
+     "words": "I ought to own that I don’t very well understand",
+     "note": "An old landowner explains why he comes, although it makes no sense."
+    },
+    {
+     "no": 186,
+     "words": "As he went up he held the ball",
+     "note": "How to put a ball in the wrong box with everybody looking."
+    }
+   ]
+  },
+  {
+   "id": "calls-in-moscow",
+   "ground": "mud",
+   "name": "Calls in Moscow",
+   "advice": "around",
+   "from": {
+    "no": 191
+   },
+   "to": {
+    "no": 194
+   },
+   "text": "Levin has a day to fill in Moscow. A professor explains his theory, a brother-in-law talks of schooling, an orchestra plays something modern, and a countess has to be called on. Nothing sticks. That is how it feels to him as well; he wonders when he may decently get up and go.",
+   "miss": "A concert after which everybody has an opinion except the one who listened.",
+   "detour": {
+    "title": "Part Seven, Chapters 3 to 6",
+    "text": "Take Chapter 6, three pages about a visit in which nobody has anything to say, and go on in Chapter 7, when Levin enters the club. You need to know nothing from this day but that he is tired and a little lost in the city. The evening that begins at the club matters."
+   },
+   "stones": [
+    {
+     "no": 193,
+     "note": "Modern music, and an honest man trying to like it."
+    }
+   ]
+  },
+  {
+   "id": "the-evening-train",
+   "ground": "mud",
+   "name": "The volunteers’ train",
+   "advice": "on",
+   "from": {
+    "no": 220
+   },
+   "to": {
+    "no": 224
+   },
+   "text": "The new part begins two months later and somewhere else: with a scholar whose book nobody has reviewed, and a train full of volunteers for a war in Serbia. You came from the strongest pages of the book, and this feels like the wrong platform. Your impatience is quite in order.",
+   "miss": "What the newspapers of the time were full of, and one short meeting on a platform that you should not miss.",
+   "detour": {
+    "title": "Part Eight, Chapters 1 to 5",
+    "text": "Read Chapter 5 and leave the first three. In Chapter 4 a mother talks about her son; take it if you can bear her. You need to know: Levin’s brother and a friend are on their way to visit him. The path goes on in Chapter 6, on a warm day in the country."
+   },
+   "stones": [
+    {
+     "no": 224,
+     "note": "Two men walk up and down beside a train. A few pages, and then you know."
+    }
+   ]
+  },
+  {
+   "id": "what-one-lives-for",
+   "ground": "fog",
+   "name": "What one lives for",
+   "advice": "on",
+   "from": {
+    "no": 227
+   },
+   "to": {
+    "no": 235
+   },
+   "text": "Levin has land, work and bees, and does not know what he lives for. He asks the philosophers, then a peasant, then himself, lying in the grass. Afterwards the guests discuss the war. It is a long think at the end of a long book, and it is allowed to be tiring.",
+   "miss": "The question under all of Levin’s chapters, and the answer that he finds good enough.",
+   "detour": {
+    "title": "Part Eight, Chapters 8 to 16",
+    "text": "Read Chapters 11 and 12, the threshing and the beetle, and skip the discussion of the war in Chapters 15 and 16. You need to know: a peasant’s simple remark has made Levin happy, and he does not tell anybody. The path goes on in Chapter 17 with a thunderstorm, and from there it is only three short chapters to the end."
+   },
+   "stones": [
+    {
+     "no": 230,
+     "words": "Fokanitch is a righteous man",
+     "note": "In the dust of the threshing floor somebody says the thing he needed."
+    },
+    {
+     "no": 231,
+     "words": "following the movements of a green beetle",
+     "note": "A man in the grass helps a green beetle along and thinks."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The skating ground",
+   "at": {
+    "no": 8
+   },
+   "text": "Part One, Chapter 9. Frost, birches, the clank of sledges, and a man who dares not look at the sun. After this chapter you are on Levin’s side."
+  },
+  {
+   "name": "The train in the snow",
+   "at": {
+    "no": 28
+   },
+   "text": "Part One, Chapters 29 and 30. A novel, a paper-knife, too much heat in the carriage. Then a door is opened."
+  },
+  {
+   "name": "The steeplechase",
+   "at": {
+    "no": 57
+   },
+   "text": "Part Two, Chapters 24 and 25. Seventeen officers and a nervous mare. You will not put the book down before the finish."
+  },
+  {
+   "name": "Mowing",
+   "at": {
+    "no": 72
+   },
+   "text": "Part Three, Chapters 4 and 5. A landowner mows with his peasants until the scythe goes by itself. Nothing else happens, and people remember it all their lives."
+  },
+  {
+   "name": "Chalk on green cloth",
+   "at": {
+    "no": 113
+   },
+   "text": "Part Four, Chapter 13. Two people at a card table talk with the first letters of words. Try to read along."
+  },
+  {
+   "name": "Dolly in the carriage",
+   "at": {
+    "no": 172
+   },
+   "text": "Part Six, Chapter 16. A tired mother sits in a carriage for hours without her children, and for once thinks everything to its end."
+  }
+ ]
+}

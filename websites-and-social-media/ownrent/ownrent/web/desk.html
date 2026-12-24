@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The host’s desk</title><style>
+*{box-sizing:border-box}body{margin:0;overflow-wrap:anywhere;background:#fdf6ff;color:#1f1430;font:17px/1.5 "Noto Sans",system-ui,sans-serif}.w{max-width:960px;margin:0 auto;padding:1rem 1.2rem 3rem}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}h1{font-size:2.2rem}h2{font-size:1.5rem;margin:2rem 0 .4rem}h3{font-size:1.15rem}p{margin:.3rem 0 .6rem}
+button,input,textarea{font:inherit}button{cursor:pointer;background:#6c3fb0;color:#fff;border:0;padding:.45rem .9rem;font-weight:700}button:hover{background:#26123a}button.no{background:#fff;color:#8a1300;box-shadow:inset 0 0 0 2px #8a1300}button.no:hover{background:#8a1300;color:#fff}
+:focus-visible{outline:4px solid #e0a800;outline-offset:2px}input,textarea{width:100%;padding:.5rem .6rem;border:2px solid #8b7f9c;background:#fff;color:inherit}label{display:block;margin:.4rem 0}
+.card{background:#fff;border-left:8px solid #6c3fb0;padding:.8rem 1rem;margin:.7rem 0;overflow-wrap:anywhere}.card.q{border-color:#b8a8cc}.card.now{border-color:#ff7f6b}.row{display:flex;gap:.6rem;flex-wrap:wrap;margin:.5rem 0}
+.read{white-space:pre-wrap;background:#f3ebfa;padding:.7rem .9rem;max-height:24rem;overflow:auto}.card img{max-width:100%;display:block;margin:.4rem 0}small{color:#4b3a63;font-size:.94rem}.err{color:#8a1300;font-weight:700}
+</style></head><body><div class="w"><h1 id="h">The host’s desk</h1><p id="s" role="status"></p><form id="login" hidden><label>This host’s word. It lies in the file “word” in the host’s folder.<input id="word" type="password" autocomplete="off"></label><button>Open the desk</button></form><div id="d"></div></div>
+<script>
+"use strict";
+const $ = q => document.querySelector(q);
+let word = location.hash.slice(1);
+history.replaceState(null, "", "/desk");
+function el(tag, props, ...inside) { const e = document.createElement(tag); for (const [k, v] of Object.entries(props || {})) k === "class" ? e.className = v : e[k] = v; e.append(...inside.filter(x => x != null)); return e; }
+const xmr = n => (n / 1e12).toFixed(4), days = n => n + (n === 1 ? " day" : " days");
+async function post(path, body) { const a = await fetch(path, {method: "POST", body: JSON.stringify({word, ...body})}), d = await a.json(); if (!a.ok) throw Object.assign(new Error(d.error), {status: a.status}); return d; }
+async function act(body, done) { try { await post("/desk/do", body); $("#s").textContent = done; await look(); } catch (e) { $("#s").textContent = e.message; } }
+const STATES = {awake: "awake", asleep: "asleep, kept without rent", unborn: "waits for its first coin", waiting: "waits until three hosts have taken it", unread: "not read yet", standby: "you wait your turn; others keep it now", dropped: "you dropped it", forgotten: "let go after its long sleep"};
+function draw(d) {
+  $("#h").textContent = d.name + "’s desk";
+  const read = d.pages.flatMap(p => p.wait.map(v => ({p, v}))), kept = d.pages.filter(p => p.state !== "unread");
+  const open = d.complaints.filter(c => !c.answer), title = id => (d.pages.find(p => p.page === id) || {}).title || "a page you gave up";
+  $("#d").replaceChildren(
+    el("p", {}, "You decide what lies on your machine. Nothing is shown to visitors before you have read it, and you can drop any page at any time without losing the others or the rent already earned."),
+    el("h2", {}, "To read"), ...(read.length ? read.map(({p, v}) => {
+      const says = JSON.parse(v.body), why = el("input", {maxLength: 300});
+      return el("div", {class: "card now"}, el("h3", {}, says.title), el("small", {}, v.n === 1 ? "A new page" : "Version " + v.n + " of a page you have"), el("div", {class: "read", tabIndex: 0}, says.text),
+        ...says.pictures.map((x, i) => el("div", {}, el("small", {}, "Picture " + (i + 1) + ": " + x.alt), /^image\/(png|jpeg)$/.test(x.type) ? el("img", {alt: x.alt, src: "data:" + x.type + ";base64," + x.data}) : null)),
+        el("label", {}, "Why not, if not (others see this)", why), el("div", {class: "row"}, el("button", {onclick: () => act({what: "judge", page: p.page, hash: v.hash, take: true}, "Taken.")}, "I take it"), el("button", {class: "no", onclick: () => act({what: "judge", page: p.page, hash: v.hash, take: false, reason: why.value}, "Refused. An older version you took stays.")}, "I refuse it")));
+    }) : [el("p", {}, "Nothing waits.")]),
+    el("h2", {}, "Complaints"), ...(d.complaints.length ? d.complaints.map(c => {
+      const text = el("textarea", {rows: 3, maxLength: 2000, value: c.answer || ""});
+      return el("div", {class: "card" + (c.answer ? " q" : " now")}, el("h3", {}, "About “" + title(c.page) + "”"), el("div", {class: "read"}, c.text), el("label", {}, c.answer ? "Your answer" : "Your answer, for yourself only and not for other hosts", text), el("button", {onclick: () => act({what: "answer", ticket: c.ticket, text: text.value}, "Answered.")}, c.answer ? "Change the answer" : "Answer"));
+    }) : [el("p", {}, "None.")]),
+    ...(d.reported.length ? [el("h2", {}, "Words reported by visitors"), ...d.reported.map(r => el("div", {class: "card" + (r.state === "open" ? " now" : " q")}, el("p", {}, "“" + r.text + "” in the book of “" + title(r.page) + "”. " + (r.state === "open" ? "" : r.state === "hidden" ? "You hide it." : "You show it.")), el("div", {class: "row"}, el("button", {onclick: () => act({what: "word", page: r.page, pid: r.pid, hide: true}, "Hidden at this host.")}, "Hide it"), el("button", {onclick: () => act({what: "word", page: r.page, pid: r.pid, hide: false}, "Shown.")}, "Show it"))))] : []),
+    el("h2", {}, "Pages"), ...kept.map(p => {
+      const why = el("input", {maxLength: 300}), gone = p.state === "dropped" || p.state === "forgotten";
+      return el("div", {class: "card" + (gone || p.state === "standby" ? " q" : "")}, el("h3", {}, p.title || "A page you gave up"), el("p", {}, STATES[p.state] + (p.state === "awake" ? ", " + days(p.days) + " left" : "") + ". Rent paid to you: " + xmr(p.earned) + " XMR. " + (p.keys ? "You hold one of three keys to its purse; alone it opens nothing." : "")), p.reason ? el("small", {}, "Your reason: " + p.reason) : null,
+        gone ? null : el("details", {}, el("summary", {}, "Drop this page"), el("p", {}, "Its text and pictures are deleted here at once. The other hosts take the coins to a new purse without you. What you have earned up to today is still paid to you."), el("label", {}, "Your reason (others see this)", why), el("button", {class: "no", onclick: () => act({what: "drop", page: p.page, reason: why.value}, "Dropped and deleted here.")}, "Drop it now")));
+    }),
+    el("h2", {}, "What you promise"), el("p", {}, "You keep a sleeping page for " + days(d.card.promise) + ". That is about a megabyte on your disk and one look at its purse whenever a block arrives, without rent. After that you may delete it. Rent goes to " + d.card.pay_to.slice(0, 12) + "…, a wallet that does not lie on this machine."),
+    ...(d.trouble.length ? [el("h2", {}, "What went wrong lately"), ...d.trouble.map(t => el("p", {}, el("small", {}, t.text + (t.times > 1 ? " (" + t.times + " times)" : ""))))] : []));
+}
+async function look() { const d = await post("/desk/see", {}); draw(d); $("#login").hidden = true; }
+$("#login").onsubmit = e => { e.preventDefault(); word = $("#word").value.trim(); look().catch(x => { $("#s").textContent = x.message; }); };
+if (word) look().catch(e => { $("#s").textContent = e.message; $("#login").hidden = false; }); else { $("#login").hidden = false; $("#word").focus(); }
+</script></body></html>

@@ -1,0 +1,261 @@
+{
+ "welcome": "One long argument by a patient, polite man who knows that you will not believe him. There is no story, but there are pigeons, ants, cats and seeds in salt water. If you lose heart, the last chapter goes through the whole argument again, and is a fair way to have read the book.",
+ "carries": "His honesty. He looks for the strongest objection himself, says that it worries him, and then goes to his garden and tries it out.",
+ "stretches": [
+  {
+   "id": "pigeons",
+   "ground": "marsh",
+   "name": "The pigeons",
+   "advice": "on",
+   "from": {
+    "no": 1,
+    "words": "Believing that it is always best to study some special group"
+   },
+   "to": {
+    "no": 1,
+    "words": "being lineal descendants of other species"
+   },
+   "text": "You expected the origin of life and are standing in a pigeon loft. Beaks, tail feathers, ribs, oil glands, and the proof that all breeds come from one wild bird. He kept them himself and joined two pigeon clubs, and he cannot stop.",
+   "miss": "His whole method in small: a thing you can see at any bird show, looked at until it becomes strange.",
+   "detour": {
+    "title": "Chapter 1: first page of the pigeons, then the breeders",
+    "text": "Read the first paragraph about the breeds, for the birds that tumble and puff themselves up. All you need is the result: very different pigeons descend from one, the rock-pigeon. Go on at “Selection”, where he shows how breeders do it. That is the idea on which the book stands."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "I have discussed the probable origin of domestic pigeons",
+     "note": "No breeder believes that his breed is related to the others. Darwin asked them."
+    }
+   ]
+  },
+  {
+   "id": "doubtful-species",
+   "ground": "fog",
+   "name": "Species or variety?",
+   "advice": "around",
+   "from": {
+    "no": 2
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "What is a species? Nobody can say exactly, and he shows it with lists, counts and learned men who disagree. That nobody can say is his point, but it takes a while before you see that it is one. The second half counts large and small groups of plants.",
+   "miss": "A quiet blow: the borders between species, which everybody took for walls, are drawn in pencil.",
+   "detour": {
+    "title": "Chapter 2, one page",
+    "text": "Read the stone, then the two closing paragraphs, which begin with “Finally, then”. Remember only this: no clear line divides a species from a mere variety, so one may grow into the other. Then go on to Chapter 3, which everybody can follow."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "Compare the several floras of Great Britain",
+     "note": "One expert counts 251 species, another 112, and they mean the same plants."
+    }
+   ]
+  },
+  {
+   "id": "digression",
+   "ground": "fog",
+   "name": "A digression on crossing",
+   "advice": "around",
+   "from": {
+    "no": 4,
+    "words": "I must here introduce a short digression"
+   },
+   "to": {
+    "no": 4,
+    "words": "by nature’s power of selection"
+   },
+   "text": "In the middle of his most important chapter he announces a short digression, and it is not short. Do all living things need a partner now and then? Is an island better than a continent? He calls it extremely intricate himself.",
+   "miss": "Some fine observations on how flowers get bees to work for them.",
+   "detour": {
+    "title": "Chapter 4: from the bees to “Extinction”",
+    "text": "The chapter is good up to the bees and the clover. When he says “digression”, go on to the part called “Extinction”, and from there to “Divergence of Character”. What you need from between: selection works very slowly, and best where many creatures compete in a large space."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-diagram",
+   "ground": "scree",
+   "name": "The diagram",
+   "advice": "around",
+   "from": {
+    "no": 4,
+    "words": "The accompanying diagram will aid us in understanding"
+   },
+   "to": {
+    "no": 4,
+    "words": "many genera, families, orders, and classes, as at the present day"
+   },
+   "text": "He explains the only picture in the book, letter by letter: A to L, small a and small m, ten thousand generations a line. Some editions do not even print the picture. You would need a pencil and a free evening.",
+   "miss": "A family tree for all living things, drawn like a plan for a building.",
+   "detour": {
+    "title": "Chapter 4, the summary and the tree",
+    "text": "Look at the picture if you have it: lines that branch, and most of them end. That is all it says. Then read the summary of the chapter and its last paragraph, where the diagram turns into a real tree. He comes back to the letters in Chapters 10 and 13; you can pass over them there too."
+   },
+   "stones": []
+  },
+  {
+   "id": "laws-of-variation",
+   "ground": "marsh",
+   "name": "Laws of variation",
+   "advice": "around",
+   "from": {
+    "no": 5
+   },
+   "to": {
+    "no": 5
+   },
+   "text": "Why do children differ from their parents? In 1859 nobody knew, and he says so. What follows is a collection of guesses and cases without the thread that holds the other chapters together. He is feeling his way in the dark, and you with him.",
+   "miss": "How somebody writes honestly about what he does not know.",
+   "detour": {
+    "title": "Chapter 5, on three stones",
+    "text": "Take the beetles, the caves and the striped horses, then go to Chapter 6, where he sets out the objections against himself. You need nothing else from here. He opens his summary with the words “Our ignorance of the laws of variation is profound”, and that is a fair summary of it."
+   },
+   "stones": [
+    {
+     "no": 5,
+     "words": "Mr. Wollaston has discovered the remarkable fact",
+     "note": "Why so many beetles on a windy island cannot fly."
+    },
+    {
+     "no": 5,
+     "words": "It is well known that several animals, belonging to the most different classes",
+     "note": "Blind creatures in caves: the stand for the telescope is there, the telescope is gone."
+    },
+    {
+     "no": 5,
+     "words": "With respect to the horse, I have collected cases",
+     "note": "Horses with stripes, and what they may remember."
+    }
+   ]
+  },
+  {
+   "id": "hybridism",
+   "ground": "marsh",
+   "name": "Hybrids and mongrels",
+   "advice": "around",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 8
+   },
+   "text": "Which plants can be crossed with which, how many seeds they give, and what two very careful botanists found out about it. The question mattered greatly to his opponents. To you it may seem like reading somebody else’s post.",
+   "miss": "An objection that was thought to be deadly, taken apart with great patience.",
+   "detour": {
+    "title": "The summary of Chapter 8",
+    "text": "Turn to “Summary of Chapter” at the end; it is a few paragraphs long. The point: species often cannot be crossed, but not always and not by any strict rule, so this is no wall built on purpose between them. Then go on to Chapter 9, where he walks along a sea cliff and thinks about time."
+   },
+   "stones": [
+    {
+     "no": 8,
+     "words": "First crosses between forms sufficiently distinct to be ranked as species",
+     "note": "The summary. With this you have crossed the marsh."
+    }
+   ]
+  },
+  {
+   "id": "fossils-in-order",
+   "ground": "marsh",
+   "name": "Fossils in their order",
+   "advice": "around",
+   "from": {
+    "no": 10
+   },
+   "to": {
+    "no": 10
+   },
+   "text": "Chapter 9 was about the gaps between the fossils; this one is about their order. New kinds come, old ones go, everywhere in the same way. The point is simple and the proofs are many, with layers of rock whose names you do not know.",
+   "miss": "A calm answer to the question why creatures die out, without any catastrophe.",
+   "detour": {
+    "title": "The summary of Chapters 9 and 10",
+    "text": "Read the part called “On Extinction” if you like, then the summary at the end, which covers this chapter and the one before. Remember: old forms are related to the later ones in the same region, as ancestors are. Chapter 11 leaves the rocks and asks how plants cross the sea."
+   },
+   "stones": [
+    {
+     "no": 10,
+     "words": "I have attempted to show that the geological record is extremely imperfect",
+     "note": "The summary of two chapters, and a frank word to everybody who disagrees."
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "ground": "fog",
+   "name": "How to sort living things",
+   "advice": "around",
+   "from": {
+    "no": 13
+   },
+   "to": {
+    "no": 13,
+    "words": "we may hope to make sure but slow progress"
+   },
+   "text": "By which signs do scholars sort plants and animals into families? He goes through the rules one by one and shows that they were all looking for relatives without knowing it. That is a great thought, told for people who sorted beetles for a living.",
+   "miss": "The idea that a system of nature is really a family tree.",
+   "detour": {
+    "title": "Chapter 13: begin at “Morphology”",
+    "text": "Leave out the first half and begin where he compares the hand of a man, the paddle of a porpoise and the wing of a bat. From there the chapter is about bones, embryos and useless organs, and much easier. If you are tired by now, go straight to Chapter 14; it sums up everything."
+   },
+   "stones": [
+    {
+     "no": 13,
+     "words": "It may be worth while to illustrate this view of classification",
+     "note": "He explains it with languages, and suddenly it is clear."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "Cats and clover",
+   "at": {
+    "no": 3,
+    "words": "I am tempted to give one more instance"
+   },
+   "text": "Chapter 3. What the number of cats in a village has to do with its flowers. After this you see every meadow differently."
+  },
+  {
+   "name": "The great tree",
+   "at": {
+    "no": 4,
+    "words": "The affinities of all the beings of the same class have sometimes been represented by a great tree"
+   },
+   "text": "The last paragraph of Chapter 4. All his letters and lines become one picture."
+  },
+  {
+   "name": "The eye",
+   "at": {
+    "no": 6,
+    "words": "To suppose that the eye, with all its inimitable contrivances"
+   },
+   "text": "Chapter 6. He takes the hardest case against himself and does not make it smaller than it is."
+  },
+  {
+   "name": "The ants",
+   "at": {
+    "no": 7,
+    "words": "One day I fortunately chanced to witness a migration"
+   },
+   "text": "Chapter 7. He watches ants with great patience and reports a war. The bees that follow are for people who like geometry."
+  },
+  {
+   "name": "Seeds in salt water",
+   "at": {
+    "no": 11,
+    "words": "Until I tried, with Mr. Berkeley’s aid"
+   },
+   "text": "Chapter 11. Can a plant cross an ocean? He puts seeds into salt water and counts the days."
+  },
+  {
+   "name": "The entangled bank",
+   "at": {
+    "no": 14,
+    "words": "It is interesting to contemplate an entangled bank"
+   },
+   "text": "The last paragraph of the book. Read it even if you stopped long ago."
+  }
+ ]
+}

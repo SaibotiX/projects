@@ -1,0 +1,223 @@
+{
+ "welcome": "England under a bad prince, with the king away: knights, outlaws, a proud Saxon who will not learn French, a swineherd and a jester. It begins like a museum and turns into an adventure with a tournament and a castle. Isaac and his daughter Rebecca are treated badly by nearly everybody, and now and then the narrator’s tone about them is hard to take too.",
+ "carries": "The big scenes, which Scott sets up like a stage and then sets on fire, and Rebecca, who has more sense than all the knights together.",
+ "stretches": [
+  {
+   "id": "before-the-tale",
+   "ground": "marsh",
+   "name": "Before the tale",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 1
+   },
+   "text": "Two pieces come before the story: an introduction the author wrote ten years later, and a letter from an invented scholar to another one called Dryasdust, on how old a historical novel should sound. Neither of them is the book, and the first one talks freely about how it ends.",
+   "miss": "How Scott found the name in an old rhyme, and why his people do not speak real medieval English.",
+   "detour": {
+    "title": "Start at Chapter 1",
+    "text": "Turn to “In that pleasant district of merry England”. Keep the introduction for afterwards, because it gives away who somebody is and what does not happen at the end. The letter you may leave for good, unless you want to write a historical novel yourself."
+   },
+   "stones": []
+  },
+  {
+   "id": "the-old-forest",
+   "ground": "heath",
+   "name": "The old forest",
+   "advice": "on",
+   "from": {
+    "no": 2
+   },
+   "to": {
+    "no": 2,
+    "words": "for whose benefit we beg to offer the following translation"
+   },
+   "text": "First the state of the kingdom, then Normans and Saxons, then oaks and old stones in the evening light, then two men described from cap to shoes. It is a painting, and it takes its time. Nobody has said a word yet.",
+   "miss": "Why Saxons and Normans cannot stand each other. The whole book stands on it.",
+   "detour": {
+    "title": "The middle of Chapter 1",
+    "text": "One sentence will do: the Normans have conquered England, hold the castles and speak French; the Saxons work for them and have not forgotten. Then begin where the sun sets on a glade in the forest, or go straight to the first spoken words, a curse on some pigs."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "The sun was setting upon one of the rich grassy glades",
+     "note": "The forest at sunset, with a few old stones and a brook. If you like such pages, there are more to come."
+    }
+   ]
+  },
+  {
+   "id": "thou-and-quoth",
+   "ground": "scree",
+   "name": "Thou, quoth and gramercy",
+   "advice": "on",
+   "from": {
+    "no": 2,
+    "words": "The curse of St Withold upon these infernal porkers"
+   },
+   "to": {
+    "no": 2
+   },
+   "text": "Now they speak, and they speak like nobody ever did: “thou be’st”, “quoth”, “a murrain take thee”. The author made this language up out of old plays, and he admits that it is a translation. Everybody in the book talks like this. The ear needs a few chapters, not more.",
+   "miss": "The jester’s lesson about pigs and pork, which people still quote.",
+   "detour": {
+    "title": "Read it aloud",
+    "text": "Do not look the words up. Read one page aloud, and it turns from a wall into a costume. “Thou” is simply “you”, “quoth” is “said”, and nearly all the rest are oaths by some saint. If a speech stays dark, take the next one; what matters is said more than once. In Chapter 2 the riders arrive."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "Swine, fool, swine, said the herd",
+     "note": "Why the animal has a Saxon name in the field and a French one on the table."
+    }
+   ]
+  },
+  {
+   "id": "the-empty-lists",
+   "ground": "heath",
+   "name": "Before the trumpets",
+   "advice": "on",
+   "from": {
+    "no": 8
+   },
+   "to": {
+    "no": 8,
+    "words": "to enforce and preserve good order among the spectators"
+   },
+   "text": "You have come for a tournament and are given the ground plan: the taxes, the fever in the towns, the meadow, the gates, the tents, the galleries, who sits where and what hangs above it. It is all useful, and it is all in one go.",
+   "miss": "The stage of the next chapters. It is good to know who sits high and who stands in the ditch.",
+   "detour": {
+    "title": "Chapter 7, from its middle",
+    "text": "Remember this much: a long meadow with a gate at each end, five challengers with their tents at the south end, Prince John’s gallery on one side, and opposite it an empty throne for a queen not chosen yet. Come in where an old man starts to insult Isaac, who wants a good seat. In Chapter 8 they ride."
+   },
+   "stones": []
+  },
+  {
+   "id": "prince-johns-supper",
+   "ground": "mud",
+   "name": "Supper and politics",
+   "advice": "around",
+   "from": {
+    "no": 15
+   },
+   "to": {
+    "no": 16
+   },
+   "text": "After the days in the open air the book goes indoors. There is a banquet with short cloaks, long cloaks and pointed remarks, and then a clever man goes from lord to lord to hold a conspiracy together. Little moves, and there are many Norman names.",
+   "miss": "An insult at table and how a proud old man answers it, in front of everybody.",
+   "detour": {
+    "title": "Go from Chapter 13 to Chapter 16",
+    "text": "All you need: Prince John hears that his brother may be coming home, and his friends grow nervous. One of them, De Bracy, has a foolish plan of his own, which has to do with the Lady Rowena and a green disguise. In Chapter 16 a tired knight looks for a bed in the forest, and the book is outdoors again."
+   },
+   "stones": [
+    {
+     "no": 15,
+     "words": "And now, sirs, said Prince John, who began to be warmed with the wine",
+     "note": "Cedric is asked to drink to a Norman, and he picks one. Watch the glasses."
+    }
+   ]
+  },
+  {
+   "id": "some-pages-back",
+   "ground": "mud",
+   "name": "Some pages back",
+   "advice": "around",
+   "from": {
+    "no": 29
+   },
+   "to": {
+    "no": 29
+   },
+   "text": "The castle is about to be attacked, and just now the author says that he has to go back a few pages. He tells at leisure how a wounded man was nursed, how he was carried off and what Jewish doctors knew. It is not bad at all, but it stands in the worst place.",
+   "miss": "Rebecca as a physician. It is the chapter in which one begins to like her best.",
+   "detour": {
+    "title": "Go straight to Chapter 29",
+    "text": "All you need: after the tournament Rebecca took the wounded knight in and healed him with what she had learned from an old woman of her people, and he lay hidden in a litter when everybody was captured. In Chapter 29 she stands at the window, and you will not want to stop. Chapter 28 can be read afterwards."
+   },
+   "stones": [
+    {
+     "no": 29,
+     "words": "I will but pray of thee to believe henceforward",
+     "note": "She asks for no money, only that he believe one thing."
+    }
+   ]
+  },
+  {
+   "id": "the-grand-master",
+   "ground": "fog",
+   "name": "The Grand Master’s rule",
+   "advice": "on",
+   "from": {
+    "no": 36
+   },
+   "to": {
+    "no": 37
+   },
+   "text": "A new place and a new old man. The head of the Templars has come from abroad, finds his knights rich and spoilt, and quotes the rules of the order in Latin, paragraph by paragraph. After the noise of the last chapters it is suddenly very quiet and very stern.",
+   "miss": "How a man without any malice can be the most dangerous one in the book.",
+   "detour": {
+    "title": "Chapters 35 and 36, quickly",
+    "text": "Skip the rules. Read where Isaac stands at the gate in Chapter 35, and in Chapter 36 the talk between Malvoisin and Bois-Guilbert: they know that it is wrong and say so. All you need: the Grand Master wants to set an example, and the great hall is being made ready."
+   },
+   "stones": [
+    {
+     "no": 37,
+     "words": "How could I help it? said the Preceptor",
+     "note": "Two men of the world talk over what they are about to allow."
+    }
+   ]
+  },
+  {
+   "id": "coningsburgh",
+   "ground": "heath",
+   "name": "The old tower",
+   "advice": "around",
+   "from": {
+    "no": 42,
+    "words": "There are few more beautiful or striking scenes in England"
+   },
+   "to": {
+    "no": 43,
+    "words": "withdrew from their hospitable guide"
+   },
+   "text": "Near the end, when you want to know how things will go, the author shows you round a castle he loved: the river, the tower, the narrow stairs, the guests in the yard, one room after another. The other story waits.",
+   "miss": "The last great house of the Saxons, seen with real affection.",
+   "detour": {
+    "title": "Chapter 42, from its middle",
+    "text": "Skip the description at the end of Chapter 41 and the walk through the rooms in Chapter 42. Come in again where the Black Knight reminds Cedric of a promise, and then do not leave before the chapter is over: something happens that nobody in the room expected, and perhaps not you either."
+   },
+   "stones": []
+  }
+ ],
+ "hills": [
+  {
+   "name": "A stranger at the table",
+   "at": {
+    "no": 6
+   },
+   "text": "Chapter 5. Rain outside, a hall full of people who dislike each other, and one man for whom nobody moves over. Watch who does."
+  },
+  {
+   "name": "The tournament",
+   "at": {
+    "no": 9
+   },
+   "text": "Chapter 8. A knight whom nobody knows rides in and touches a shield, with the sharp end of his lance."
+  },
+  {
+   "name": "The hermit’s larder",
+   "at": {
+    "no": 17
+   },
+   "text": "Chapter 16. A pious man offers his guest dried peas and water. The guest looks at his shoulders and does not believe him."
+  },
+  {
+   "name": "At the window",
+   "at": {
+    "no": 30
+   },
+   "text": "Chapter 29. One person can see the fight, the other can only ask. It is the best-told battle in the book, because you hardly see it."
+  }
+ ]
+}

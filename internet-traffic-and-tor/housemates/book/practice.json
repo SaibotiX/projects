@@ -1,0 +1,56 @@
+{
+ "name": "The practice flat",
+ "source": "made up for the practice flat",
+ "url": "",
+ "licence": "ours",
+ "entries": {
+  "vestra.example": {
+   "who": "Vestra",
+   "kind": "company",
+   "what": "the maker of the television (made up)",
+   "breaks": "Without Vestra the television gets no updates. Films and channels go on."
+  },
+  "admira.example": {
+   "who": "Admira",
+   "kind": "advertising",
+   "what": "an advertising company (made up)",
+   "breaks": "Nothing you would notice. Without Admira nobody counts what you watch."
+  },
+  "kinolino.example": {
+   "who": "Kinolino",
+   "kind": "video",
+   "what": "a film service (made up)",
+   "breaks": "Without Kinolino there are no films from there."
+  },
+  "sonaro.example": {
+   "who": "Sonaro",
+   "kind": "company",
+   "what": "the music service of the speaker (made up)",
+   "breaks": "Without Sonaro the speaker plays no music from there. Music from your phone at home still plays."
+  },
+  "dustin.example": {
+   "who": "Dustin",
+   "kind": "company",
+   "what": "the maker of the vacuum robot (made up)",
+   "breaks": "The robot still cleans at its usual time. The app no longer shows the map when you are out."
+  },
+  "frostline.example": {
+   "who": "Frostline",
+   "kind": "company",
+   "what": "the maker of the fridge (made up)",
+   "breaks": "The fridge stays cold. Frostline can no longer tell the app when the door is open."
+  },
+  "peekline.example": {
+   "who": "Peekline",
+   "kind": "company",
+   "what": "the relay through which people see the camera when they are out (made up)",
+   "breaks": "Nobody can look through the camera from outside. It still records on its card, and you can still see it at home."
+  },
+  "lumo.example": {
+   "who": "Lumo",
+   "kind": "company",
+   "what": "the maker of the lamp (made up)",
+   "breaks": "The lamp still goes on and off at the switch and from your phone at home. From outside you can no longer reach it."
+  }
+ }
+}

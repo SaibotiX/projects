@@ -1,0 +1,286 @@
+{
+ "welcome": "An elderly gentleman has read too many books about knights, puts on old armour and rides out to help people who have not asked for it. A farmer called Sancho goes with him, for the promise of an island. It is a string of roadside scenes and, above all, one long conversation between two friends.",
+ "carries": "The talk of the two on the road. Whenever they are alone together the book carries by itself; when strangers begin to tell their lives, the ground gets soft.",
+ "stretches": [
+  {
+   "id": "verses-at-the-gate",
+   "ground": "marsh",
+   "name": "Verses at the gate",
+   "advice": "around",
+   "from": {
+    "no": 0,
+    "words": "SOME COMMENDATORY VERSES"
+   },
+   "to": {
+    "no": 0
+   },
+   "text": "After the preface come verses in praise of the book, signed by heroes of old romances, by a squire and by a horse, and then a letter to a duke. They are jokes about a fashion of the time, told before you know anybody in them.",
+   "miss": "The horse. He explains why he is so thin, and it is the best poem here.",
+   "detour": {
+    "title": "Read the preface, then go to Chapter 1",
+    "text": "The preface is funny: a friend teaches the author how to fake learning. Stop where it says “Vale”, and open Part One, Chapter 1. Nothing in the verses is needed later. They are nicer when you come back and know the horse."
+   },
+   "stones": [
+    {
+     "no": 0,
+     "words": "DIALOGUE Between Babieca and Rocinante",
+     "note": "A talk between two horses. A dozen lines, about hay."
+    }
+   ]
+  },
+  {
+   "id": "shepherds-in-black",
+   "ground": "valley",
+   "name": "The shepherds in black",
+   "advice": "around",
+   "from": {
+    "no": 12
+   },
+   "to": {
+    "no": 14
+   },
+   "text": "The first of many stories told by strangers. A student has dressed up as a shepherd for love of a shepherdess, his friends make long speeches about it, and then a long poem is read aloud. Don Quixote and Sancho stand by and listen, and so do you.",
+   "miss": "A young woman who tells a crowd of men, very clearly, that she owes them nothing.",
+   "detour": {
+    "title": "Chapter 14, after the poem",
+    "text": "Skip Chapters 12 and 13 and the poem that opens Chapter 14. All you need: everybody blames a shepherdess called Marcela for not loving a man who loved her. Start where she appears on the rock and answers. In Chapter 15 the two are on the road again, and things go wrong as usual."
+   },
+   "stones": [
+    {
+     "no": 14,
+     "words": "I come not, Ambrosio for any of the purposes thou hast named",
+     "note": "Marcela speaks for herself. Two pages, and very modern."
+    }
+   ]
+  },
+  {
+   "id": "tears-in-the-mountains",
+   "ground": "valley",
+   "name": "Tears in the mountains",
+   "advice": "on",
+   "from": {
+    "no": 27,
+    "words": "As they, both of them, desired nothing more than to hear from his own lips"
+   },
+   "to": {
+    "no": 28
+   },
+   "text": "Two unhappy people are found among the rocks, and each tells a life in very long sentences, full of vows, letters and sighs. Don Quixote is somewhere else in the mountains. It is slow, but these strangers stay with the company for a good while.",
+   "miss": "Who Cardenio and Dorothea are. You will share an inn with them for many chapters.",
+   "detour": {
+    "title": "Skim, but keep four names",
+    "text": "Read quickly and do not mind the speeches. Keep four names: Cardenio loves Luscinda; Dorothea trusted Don Fernando; and he is the trouble in both stories. With that you can go on at Chapter 29, where the company sets out to fetch Don Quixote and the comedy comes back."
+   },
+   "stones": [
+    {
+     "no": 28,
+     "words": "before they had gone twenty paces they discovered behind a rock",
+     "note": "Somebody is washing their feet in a brook and thinks nobody is looking. The story wakes up for a page."
+    }
+   ]
+  },
+  {
+   "id": "the-man-too-curious",
+   "ground": "valley",
+   "name": "The man who was too curious",
+   "advice": "around",
+   "from": {
+    "no": 33
+   },
+   "to": {
+    "no": 35
+   },
+   "text": "At the inn the curate finds a manuscript and reads it aloud: a complete short novel, set in Florence, with none of the people you care about. Much of the first half is a speech by a friend who gives good advice. If you feel that you have picked up the wrong book, you have.",
+   "miss": "A cold, clever story about a man who puts his wife’s faithfulness to a test. Some like it better than the book around it.",
+   "detour": {
+    "title": "Go from Chapter 32 to Chapter 35",
+    "text": "Leave out Chapters 33 and 34; nothing in them is needed. Read the beginning of Chapter 35, where Sancho runs in and stops the reading, and leave it again when the novel is taken up. Chapter 36 goes on at the inn. You can read the Florentine story another day, as a book of its own."
+   },
+   "stones": [
+    {
+     "no": 35,
+     "note": "Noise in the garret: a battle in a nightshirt. Two pages, and very silly."
+    }
+   ]
+  },
+  {
+   "id": "supper-and-captivity",
+   "ground": "valley",
+   "name": "A speech and a captive",
+   "advice": "around",
+   "from": {
+    "no": 37,
+    "words": "Verily, gentlemen, if we reflect upon it"
+   },
+   "to": {
+    "no": 41
+   },
+   "text": "Over supper Don Quixote compares the soldier with the scholar at length. Then a man back from the wars tells his life, and it starts with sieges, commanders and two sonnets. The names of forts are the worst of it; later it turns into a real adventure.",
+   "miss": "The author had been a prisoner himself, and the second half of this story knows what it is talking about.",
+   "detour": {
+    "title": "Begin in the middle of Chapter 40",
+    "text": "Skip the speech, Chapter 39 and the sonnets. All you need: a Spaniard, held prisoner in Algiers, has come to the inn with a veiled lady. Read from the reed that comes out of a window, and on through Chapter 41 if it holds you. If not, go straight to Chapter 42: the inn has more guests to come."
+   },
+   "stones": [
+    {
+     "no": 40,
+     "words": "the courtyard of our prison was overlooked by the windows of the house",
+     "note": "A reed is let down from a window into the prison yard. From here it is an adventure."
+    }
+   ]
+  },
+  {
+   "id": "the-canon-talks",
+   "ground": "fog",
+   "name": "The canon talks about books",
+   "advice": "around",
+   "from": {
+    "no": 47,
+    "words": "The barber did not care to answer Sancho lest by his plain speaking"
+   },
+   "to": {
+    "no": 51
+   },
+   "text": "An ox-cart rolls home at walking pace, and a learned churchman rides beside it and explains what is wrong with novels, then with plays. Don Quixote answers him. At the end a goatherd tells one more love story. Many people’s boots stick here, so near the end of Part One.",
+   "miss": "Four hundred years ago people already quarrelled about whether made-up stories are bad for you.",
+   "detour": {
+    "title": "Take two stones and go on",
+    "text": "Read Sancho’s very practical question at the end of Chapter 48 and the start of 49, then Don Quixote’s defence at the start of Chapter 50. Leave out the rest, and the goatherd’s tale in Chapter 51. Everybody is sitting on the grass eating when Chapter 52 begins, and that is all you need."
+   },
+   "stones": [
+    {
+     "no": 49,
+     "note": "Sancho proves by a call of nature that nobody here is under a spell."
+    },
+    {
+     "no": 50,
+     "note": "Why one reads such books at all: a knight jumps into a boiling lake. Lovely, and quite mad."
+    }
+   ]
+  },
+  {
+   "id": "between-two-books",
+   "ground": "marsh",
+   "name": "Between two books",
+   "advice": "stop",
+   "from": {
+    "no": 52,
+    "words": "But the author of this history, though he has devoted research and industry"
+   },
+   "to": {
+    "no": 53
+   },
+   "text": "Part One was a whole book, and it ends here with a leaden box full of mock verses. Part Two came ten years later and begins with an angry preface against a man who had written a false continuation. You have finished a book. You may close it and be content.",
+   "miss": "The leaden box is one last joke about scholars; the preface is one old writer’s dignified bad temper.",
+   "detour": {
+    "title": "Rest, or open Part Two at Chapter 1",
+    "text": "If you stop, stop here and call it read. If you go on, skip the verses and the preface and begin Part Two at its first chapter, as you would begin a new book. It is calmer and has fewer strangers’ stories, and some like it better. A few weeks between the two do no harm."
+   },
+   "stones": [
+    {
+     "no": 53,
+     "words": "There was a madman in Seville who took to one of the drollest absurdities",
+     "note": "The madman of Seville and the dogs: what the author thinks of people who find writing easy."
+    }
+   ]
+  },
+  {
+   "id": "house-and-wedding",
+   "ground": "mud",
+   "name": "A quiet house, a loud wedding",
+   "advice": "around",
+   "from": {
+    "no": 71
+   },
+   "to": {
+    "no": 74
+   },
+   "text": "Don Quixote stays with sensible people, praises their son’s poems and is given time to talk. Then students fence on the road and a rich farmer’s wedding is set up, with dancers and allegories. Pleasant, slow, and mostly looked at from the side.",
+   "miss": "A house where nobody laughs at him. It is one of the few in the book.",
+   "detour": {
+    "title": "To the kitchen in Chapter 20",
+    "text": "Leave out Chapter 18 and the fencing in Chapter 19. All you need: rich Camacho is to marry Quiteria, and poor Basilio, who loves her, takes it badly. Come in when Sancho smells the frying in Chapter 20, skip the dances, and read Chapter 21. Then comes the descent into the cave."
+   },
+   "stones": [
+    {
+     "no": 73,
+     "words": "The first thing that presented itself to Sancho’s eyes",
+     "note": "Sancho in front of a whole ox on a spit. The happiest page of his life."
+    },
+    {
+     "no": 74,
+     "note": "The wedding itself. It does not go as announced."
+    }
+   ]
+  },
+  {
+   "id": "the-dukes-long-joke",
+   "ground": "mud",
+   "name": "The duke’s long joke",
+   "advice": "around",
+   "from": {
+    "no": 89
+   },
+   "to": {
+    "no": 93
+   },
+   "text": "A duke and a duchess with too much time stage adventures for their guests. This one has a countess with a train in three points, twelve ladies in mourning and a tale that keeps being interrupted. The joke is stretched on purpose, and it is not always a kind one.",
+   "miss": "How cruel bored people can be while everybody says how well it is all arranged.",
+   "detour": {
+    "title": "Go straight to Chapter 41",
+    "text": "Leave out Chapters 36 to 40. All you need: a countess has asked Don Quixote to help her and her ladies, who have been given beards by a giant’s spell, and a flying wooden horse called Clavileño is on its way. Chapter 41 begins as night falls in the garden, with everybody waiting for it."
+   },
+   "stones": [
+    {
+     "no": 93,
+     "words": "And how many is there room for on this horse?",
+     "note": "Sancho wants to know the horse’s name, how one steers it and how many it seats."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The windmills",
+   "at": {
+    "no": 8
+   },
+   "text": "Part One, Chapter 8. It takes only a page, and it comes much earlier than you thought. If you like how the two talk afterwards, you will like the book."
+  },
+  {
+   "name": "What was she doing?",
+   "at": {
+    "no": 31
+   },
+   "text": "Part One, Chapter 31. Don Quixote asks how his lady received his letter, and Sancho has to make up an answer to every question."
+  },
+  {
+   "name": "They hear about their own book",
+   "at": {
+    "no": 56
+   },
+   "text": "Part Two, Chapter 3. A student tells the two that a book about them has been printed, and they want to know what readers think of it."
+  },
+  {
+   "name": "Three girls on donkeys",
+   "at": {
+    "no": 63
+   },
+   "text": "Part Two, Chapter 10. Sancho has to produce the most beautiful lady in the world, and there is nobody on the road but three village girls."
+  },
+  {
+   "name": "The wooden horse",
+   "at": {
+    "no": 94
+   },
+   "text": "Part Two, Chapter 41. Two men with their eyes bound sit on a wooden horse and talk about how high they are."
+  },
+  {
+   "name": "The governor sits in judgment",
+   "at": {
+    "no": 98
+   },
+   "text": "Part Two, Chapter 45. Sancho has his island at last, and the first people come to him with their quarrels."
+  }
+ ]
+}

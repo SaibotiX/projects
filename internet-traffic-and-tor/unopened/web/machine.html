@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The machine: Unopened</title>
+<meta name="description" content="A chat machine answers word by word; read the answer from the lengths.">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1>What was the machine asked?</h1>
+<p class="lead">Somebody asked a chat machine a question they would not ask a friend. The answer came word by word, each in its own sealed
+envelope. You see how long every word is.</p>
+<p>Such machines are fond of certain phrases. Choose a phrase below: where its lengths fit, the envelopes are framed in red. Press a
+framed one to lay the phrase there. Press an empty envelope to write a word of your own.</p>
+<div class="speech" id="speech" aria-label="The answer, word by word"></div>
+<p class="quiet" id="tip" aria-live="polite"></p>
+<div class="phrases" id="phrases"></div>
+<section class="two">
+  <div>
+    <h2>Which question was it?</h2>
+    <fieldset class="asked" id="questions"></fieldset>
+    <div class="row" style="margin-top:12px"><button id="open" disabled>Open the envelopes</button></div>
+    <p class="trouble" id="trouble" role="alert"></p>
+  </div>
+  <div id="end">
+    <h2>And with filling?</h2>
+    <label class="switch"><input type="checkbox" id="fill"> <span>The machine adds random letters to every piece</span></label>
+    <p class="quiet" style="margin-top:10px">Several large providers have done something like it since researchers told them. The answer grows, and the lengths say nothing.</p>
+  </div>
+</section>
+<div class="row" id="more" style="margin-top:26px"></div>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/machine.js"></script>
+</body>
+</html>

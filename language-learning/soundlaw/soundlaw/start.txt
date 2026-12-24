@@ -1,0 +1,1114 @@
+= romance-italian
+ʊ b > ɔ / _ j
+ɛ > y / # r _ . V
+{m n s} > 0 / _ #
+sː > s / k _
+l > iː / C _ a
+{d m} n > nː
+k > ts / {d l} ɪ _ j
+{aː eː oː w ɔ} > {a aɪ o v o}
+ɛ a > ea
+ʊ > ø / _ #
+ɛ k > e / # _
+{t ʊ} > {ts ɔ} / _ {j rː}
+r > ɾ / a _ a
+ʊ > ø / _ {m n} C
+j > y / _ V .
+n > 0 / _ s C
+o > ɔ / _ C* j
+{ts v} > {t w} / {kː s} _
+ʊː > w ø
+{k n} ɛ > 0 / V _ . ɛ
+ʊ > o / {k sː} _ {k l}
+h > 0
+nː y > ɲ
+s > z / V _ V
+iː > i / _ .
+{aɪ aʊ iː pʰ tʰ uː y ŋ ɛ ɪ ʊ} > {e au e f t u i n e i u}
+{i s} > {e z} / _ {j tː}
+t > tː / C _
+{b k p} > 0 / _ {s ts tː}
+{g k kː} > {dʒ tʃ tʃː} / _ {e i j ɛu}
+d m > mː
+0 > d / _ zː
+s > sː / V _ V
+l i > ʎ / _ o
+j > 0 / C ts _
+i > j / _ V
+e > ɛ / _ C* V V* #
+n s > z / {p t} o _
+ɛ > e / . m _
+n n > ɲ
+j > 0 / {dʒ tʃ} _
+ɛ > i / V _
+l j > ʎ / ɔ _
+n s > z / . ɛ _
+j > dʒ / # _
+m > n / _ {f s}
+i > e / o _
+b u > bː / V _ l
+{j u} > {i ø} / _ {lː mː ɛ}
+{n s ɛ} > {ŋ z e} / _ {g gʷ m t}
+tː > t / C _
+{d t} e > 0 / a _ #
+{kʰ ø} > {k o}
+{e o} > 0 / _ e
+ɲ > ɲː / _ . #
+ɛ > e / _ . {e r}
+ɛ > e / _ {l r} o
+s tʃ > ʃ
+{kʷ rː} > gʷ / . C e _
+e > ɛ / _ . {d dʒ n} e
+{e j} > {ɛ dʒ} / _ {nː u}
+0 > i r / gʷ _ e #
+ɛu > e o
+= romance-spanish
+m > o / _ #
+k ʊ > o g / ʊ _
+r > ɾ / k ɛ _
+{h o} > 0 / {a ɛ} _
+{eː fː iː lː mː pː sː uː ɛu ɪ} > {aɪ f i ʎ m p s u e i}
+ʊ > 0 / _ o
+{ɛ ʎ} > {e l} / _ . .
+e > i / _ r ɛ
+i > j / _ V
+t > θ / _ j
+0 > e / # _ s C
+{e j} > {i x} / _ {u ʎ}
+l j > x / {k m} . _
+{aɪ kː tʰ w y ŋ ʊ} > {e k dʒː b i n u}
+{b r} > {β ɾ} / . _
+{ɛ θ} > {e t} / {kʷ m s β} _
+{g k} > {x θ} / _ {e i j ɛ}
+{gʷ tː} > {g t}
+{i k} > 0 / _ #
+{aː eː oː w ɔ} > {a aɪ o v o}
+t > ð / V _ a t
+eːa o > ea
+u s > o / _ #
+{aʊ β} > {o w} / {p s} _
+u > w / _ V
+{d g} > {ð ɣ} / {l ɾ β} _
+{d g i} > {ð ɣ e} / V _
+k s > x / _ {e o u}
+p > pː / _ t
+{e o} > 0 / _ e
+β > 0 / {k n} _ a
+w > u / {l r} _
+n > m / _ {f β}
+n > g / _ n
+e a > ea
+u > o / k _ rː
+β > b / m _
+t ɛ > d / V _
+t > ð / a _ {a o}
+i > e / {d o} C* _ ɾ V
+{h ɛ} > 0
+e > ɛ / _ n C o* #
+0 > e / C C _ #
+u t > o ð / _ C
+{bː dʒː kʰ kʷ nː pʰ rː ʊː} > {β t k k n f r w} / _ .
+{n β} > {ŋ b} / _ {g n x ð β}
+i l > l e / V β _ #
+{kʷ rː} > ɾ ɾ
+0 > i / ɾ _ ɾ
+i n > 0 / ð _
+= romance-portuguese
+ɛ k > e / # _
+ɛ > aɪ / _ .* {aː n ʊ}
+{j r} > {ʒ rː} / # _
+ɛ > e / _ . {e r}
+j > 0 / V s _
+ɛ > ɨ / # C* V C _
+aɪ {l n} > eː / _ iː
+{p ɨ} > 0 / _ {d t}
+r > ɹ / C _
+{eː ɛ} > i / {g gʷ} _
+{a eː kː lː oː pʰ} > {ɐ aɪ k l ɔ f}
+{t ʊ} > {s uː} / _ {b j r}
+s > z / V _ V
+ʊ {l ɛ} > ʊː / . _ C
+d ɪ > dʒ / _ uː
+l j > x / {k m} . _
+ʊ > b / _ C* V
+ɛ > a / V . _
+ɔ > ɐ̃ʊ̃ / . _ C* . C #
+m > n / _ {f s}
+{n s ŋ} > {ŋ ʃ gː} / _ {d f n s t}
+iː > i / _ .
+r a > a iː
+ɛu m > i ʊ
+a > e / ɪ k _
+j > 0 / _ V n
+{b uː} > ũ / _ ŋ
+a > ɛ / {b d t z} _
+{aɪ eːa gː ɔ ɛ} > {e j g u e}
+a > 0
+{aː eː oː w ɔ} > {a aɪ o v o}
+n > 0 / _ {m ɨ}
+u > ɔ / # _
+{a e rː tʰ y} > {ɐ ɨ ʁ t i}
+k > ʃ / _ m
+k > z ɨ / _ iː
+iː > ɾ / {i ɨ} _ .
+ɐ > ɑ / _ l C
+ɪ > 0 / V _
+{m n s} > 0 / _ #
+ɪ > j / _ V #
+{g k r} > {ʒ s ɾ} / _ {i j ɨ ɪ}
+r iː > iː
+s > 0 / _ s
+ɐ > a / _ C* . #
+ɪ > ʒ / _ ɨ k
+r > r ə / _ C
+t > dː / C a _
+ɪ t > ɨ d / s C _
+h > i / ɨ _
+ʁ > ɾ iː / _ #
+ŋ s > z / _ ɐ
+b ɪ > v ɛ / _ . #
+u > ʊ ʃ / _ #
+{dː iː r tː x} > {d ɹ ɾ t lː}
+{j ɨ} > {iː eɪ} / _ {ũ ŋ ɑ}
+ɪ > eɪ ŋ / ʒ _ #
+{n ɐ} > {ɐ̃ʊ̃ a} / _ {ŋ ɹ}
+{bː dʒː kʰ kʷ nː pʰ rː ʊː} > {β t k k n f r w} / _ .
+{eː fː iː lː mː pː sː uː ɛu ɪ} > {aɪ f i ʎ m p s u e i}
+{ɐ̃ʊ̃ ɨ} > {ɔ e} / _ l
+ɐ̃ʊ̃ > o / _ C
+i {d n} > 0 / _ ɨ
+ɨ > 0 / _ V
+t > d / V _ a d
+ɨ {n p} > 0 / {f t} _
+{a s} > {ɐ̃ ʒ} / _ {m n ŋ}
+{i ɾ} > ɨ / _ #
+0 > i / C _ C #
+{ts v} > {t w} / {kː s} _
+{b w} > u / C _
+u > b / m _ V
+ɨ > e / # C* _ C
+{k o s} > {h ɔ ʃ} / _ {k p s t ɾ ʃ}
+u > 0 / _ o
+{e s} > {ɨ t} / {d ʃ} _
+{n ɨ} > {ŋ e} / _ {v ɹ ʒ}
+t > d / {e ɐ} _ {e o ʊ}
+e > ɛ / _ C* V V* #
+ɐ̃ n > 0 / l _
+ʊː > w ʊ
+m n > n
+e > ɨ / _ C* . . #
+h > 0
+k > s / . _ e
+ɐ > ɐ̃ / _ m C
+a > ɐ / _ .* {i ɐ̃ʊ̃}
+ʃ > s / C _
+= romance-french
+aː > a / _ {k l w}
+d ɪ > dʒ / _ uː
+j > 0 / V s _
+{w ɪ} > y / {l t} _
+iː > i / _ .
+rː ɛ > ʁ ɛu
+s > z / V _ V
+r ɛ > œ ʁ / oː _
+h ɛ > aɪ
+ɛu m > i ʊ
+{aɪ iː kː r y} > {e e k ʁ i}
+ɛ > e / aː . _ #
+ɛ > i / ʁ {t ʊ} _
+m > 0 / _ #
+ɛ > 0 / ʁ _ #
+ʁ e > e / V _
+ʁ > e / ɛ _ #
+{aː s ɪ} > 0 / _ C ɛ #
+{j r} > {ʒ rː} / # _
+lː > aʊ / _ ʊ #
+{m t} > {ɛ̃ s} / _ C
+n > ɲ / ŋ _
+ɛ > e / {s ɛ} t _ #
+{eː lː rː tʰ uː} > {ɛ l ʁ t y}
+ɛ > i / i ʁ _
+ŋ > 0 / _ ɲ
+e > ʁ / i _
+{n ɪ} > 0 / _ ɛ* #
+d > 0 / n _ ʊ
+{g k r} > {ʒ s ɾ} / _ {i j ɨ ɪ}
+{g k ɛ̃} > {ʒ s mː} / _ {e n ɛ}
+s > 0 / _ C e
+ɛ > ə / ʁ _ {l m}
+{bː dʒː kʰ kʷ nː pʰ rː ʊː} > {β t k k n f r w} / _ .
+ɪ > ʒ / _ y
+ɛ > eːa / _ C {j l ʁ}
+{ɛ̃ β} > {n b}
+ɛ > eːa / _ C V
+{s ʊ} > 0 / _ #
+e > ʁ / p ɛ _
+s > tː / _ ʁ
+j {ɛ ʊ} > ʒ y
+ɛ s > ɪ / C _ s
+{w z} > {fː ø} / _ #
+b > uː / oː _
+ɪ k > i / _ aː V
+{eː fː iː lː mː pː sː uː ɛu ɪ} > {aɪ f i ʎ m p s u e i}
+k > 0 / _ t #
+{j n} > {i ɑ̃} / {f n ɛ} _
+n > ŋ / C . _ #
+{aː eː oː w ɔ} > {a aɪ o v o}
+o ɛ > ɔ̃
+{a i} > 0 / _ #
+d > 0 / f V _
+k > ʃ / C _ #
+{g ʊ} > {ʒ ʁ} / _ #
+n > ɛ̃ / _ C
+{eːa ŋ} > {e ɛ̃}
+j > 0 / _ #
+{a o} > {e a} / _ ʁ #
+ɛ a > ea
+{h ɛ} > 0
+0 > ɛ / V C _ C t
+i > j / _ V
+t i > 0 / a _ k
+j ø > i
+{e g} > ɛ / _ . #
+s > z / # k _ V
+{b s} > 0 / . C V _ e #
+{gʷ ʒ} e > dː ʁ / ɛ̃ _ #
+{e ɛ̃} > {ʁ ɔ̃} / {i o tː} _
+0 > ɛ / # _ k s
+k > ɛ gʷ / _ z
+{j s} > 0 / _ {aʊ s ɛ̃ ʃ}
+p > 0 / i _ t
+{e i} n > n s / _ C #
+{aʊ gʷ o ʊ ʊː} > {o g ɔ y y}
+ɔ > o / _ C V
+o > ɔ / k _ {m n}
+y ɛ̃ > ɔ̃
+0 > ɛ / # C _ s
+0 > ɛ / C _ {k ʁ} C
+n > z / o _ e
+ɛ̃ > ɑ̃ / V _ .
+ɔ > o / _ C j
+0 > w a / V {l n} _ ʁ
+t > 0 / . V _ #
+{s ɔ̃} > {i ɛ̃} / _ {dː ʁ}
+{a ɔ} > 0 / _ V
+e > 0 / . v _ n
+t > 0 / ʁ _ #
+ɛ > 0 / _ . {j ʁ}
+{a i} k > 0 / ʁ _ V
+{dː iː r tː x} > {d ɹ ɾ t lː}
+e > ɛ / {k s} _ s
+= romance-romanian
+oː r > aː ɾ / {b d gʷ k m p rː} _ ɛ
+{k r} {iː ɛ} > 0 / _ #
+oː b > 0
+ɪ l > 0 / g _
+{m n s} > 0 / _ #
+oː > ʊ / . p _
+{iː oː ŋ} n > ɛu / _ ɛ
+{eː fː iː lː mː pː sː uː ɛu ɪ} > {aɪ f i ʎ m p s u e i}
+i > 0 / _ #
+{a t} > {ə tsʲ} / _ #
+{aː eː oː w ɔ} > {a aɪ o v o}
+{aʊ e kː tʰ tː y ʊ ʎ} > {au j kʰ t t i u l}
+{bː dʒː kʰ kʷ nː pʰ rː ʊː} > {β t k k n f r w} / _ .
+a > ɨ / _ ŋ
+ɛ > 0 / {l r s} _ #
+i > ɨ / _ n t
+{aɪ eːa gː ɔ ɛ} > {e j g u e}
+u > 0 / _ #
+{t ʊ} > {ts ɔ} / _ {j rː}
+t > ts / _ e l
+ŋ > g / _ n
+{j ŋ} > {ʒ n} / _ {k u}
+{ts v} > {t w} / {kː s} _
+β > b
+j > 0 / C ts _
+{g k kː} > {dʒ tʃ tʃː} / _ {e i j ɛu}
+0 > ɔ / _ V ɾ
+b > 0 / C r i _
+j > i / . _ V
+e a > ea
+{h j} > 0
+ə > e / V _
+r > ɾ / V _ V
+{s v} > {z e} / u _ V
+i > j / _ V
+s tʃ > ʃ t / _ C
+s {b tʃ} > 0 / {e k u} _
+j > i / k C _
+e > i / _ n {a d tsʲ}
+e e > 0
+= burmish-oldburmese
+0 > j / {i ui} _ T
+d > t
+u > ui̯ / _ T
+{¹ ʔ ⁴} > 0
+i {k ŋ} > a ɲ
+{b dz e g o ts u ui ² ³ ʃ ʊ ˀk ˀn ˀp ˀr ˀs ˀt ˀts} > {p c i k ʊ tʃʰ ɔ u ḥ ʔ s u kʰ nʰ pʰ rʰ s tʰ tʃʰ}
+= burmish-rangoon
+{ɛ ʔ ˀn} > 0
+{k p t ² ³} > {³ ʔ ʔ ⁵⁵ ⁵³} / . _
+{a u} > {ɛ ɑu} / _ ³
+{b dz e g o ts u ui ² ³ ʃ ʊ ˀk ˀn ˀp ˀr ˀs ˀt ˀts} > {p c i k ʊ tʃʰ ɔ u ḥ ʔ s u kʰ nʰ pʰ rʰ s tʰ tʃʰ}
+{a ai c d r tʃ ¹ ɔ ʊ} > {ɑ ɛ t t j sʰ ²² o w}
+ɑ {n ŋ} > ĩ
+{k kʰ} j > tɕ
+{m ŋ} > 0 / V _
+s > t θ / _ V
+= burmish-achanglongchuan
+i > e / _ ŋ
+{a k u} > {ɔ ʔ au} / _ T
+w a > ɔ
+{p ˀp} > pʰ / # _
+{ai b d dz dʒ e g j k r ² ³ ¹ ɛ ʃ ʊ ˀk ˀl ˀn ˀs ˀt ˀtʃ ˀɲ ⁴} > {i p t ts ʈʂ ə k ˀj x ʐ ³¹ ³⁵ ⁵⁵ a ʂ u x l̥ n̥ s tʰ ʈʂʰ ȵ̥ ⁵⁵}
+x ˀj > tɕʰ
+a > ɔ / _ ʔ
+m ˀj > ȵ
+i ʔ > ə k
+ɔ > w a / {ts ʈʂ ʐ} _
+{ʔ ˀj ˀŋ} > 0 / _ V
+= burmish-xiandao
+t > tʰ / # _
+{a k u} > {ɔ ʔ au} / _ T
+{a i} > {ɔ ɤ} / _ {ŋ ʔ}
+{p ˀp} > pʰ / # _
+{ai b d dz dʒ e g j k r ² ³ ¹ ɛ ʃ ʊ ˀk ˀl ˀn ˀs ˀt ˀtʃ ˀɲ ⁴} > {i p t ts ʈʂ ə k ˀj x ʐ ³¹ ³⁵ ⁵⁵ a ʂ u x l̥ n̥ s tʰ ʈʂʰ ȵ̥ ⁵⁵}
+x > kʰ / _ C
+ʐ > 0 / . _
+w > 0
+{ʔ ˀj ˀŋ} > 0 / _ V
+= burmish-lashi
+{p ˀp} > pʰ / # _
+{² ⁴} > {³³ ³¹} / {b d dʒ e g j l m} .* _
+{k t} > {kʰ tʰ} / # _
+¹ > ³³ / {kʰ pʰ tʰ ʔ ˀn ˀŋ} .* _
+{a b dz g i ² ³ ¹ ˀk ˀn ˀt ˀŋ ⁴} > {aː p l k əː ⁵⁵ ⁵⁵ ³¹ k n d ŋ ⁵⁵}
+ts > tsʰ
+{¹ ʔ ⁴} > 0
+{aː e u əː} > {o r ou ei} / _ T
+{a ai c d r tʃ ¹ ɔ ʊ} > {ɑ ɛ t t j sʰ ²² o w}
+{dʒ ˀtʃ} aː > tʃ
+aː k > ɔ ʔ
+{aː sʰ ɛ} > {a tʃʰ ɛː}
+= burmish-atsi
+{p ˀp} > pʰ / # _
+{k t} > {kʰ tʰ} / # _
+{ai ʔ} > 0
+{a k u} > {ɔ ʔ au} / _ T
+{a ʔ ⁴} > {a̱ g ²¹} / {i ʔ ˀk ˀn} _
+a > ɔ / _ ʔ
+{b d dz dʒ e g r tʃ w ² ³ ¹ ɔ ɛ ˀk ˀn ˀt ˀŋ ⁴} > {p ts ts tʃ i k j tʃʰ v ²¹ ⁵⁵ ⁵¹ o e k n t ŋ ⁵⁵}
+= burmish-bola
+{k t} > {kʰ tʰ} / # _
+{k p t ² ³ ¹ ˀp} > {ʔ pʰ pʰ ³¹ ³⁵ ⁵⁵ p}
+a ŋ > ɔ̃
+a pʰ > ɛ ʔ
+{² ⁴} > {³³ ³¹} / {b d dʒ e g j l m} .* _
+a {m n} > ɛ̃
+ʔ > g / i _
+{i u} > {a au} / _ C
+a > a̱ / {p ˀt ˀŋ} _
+{b d dz dʒ e g r tʃ w ² ³ ¹ ɔ ɛ ˀk ˀn ˀt ˀŋ ⁴} > {p ts ts tʃ i k j tʃʰ v ²¹ ⁵⁵ ⁵¹ o e k n t ŋ ⁵⁵}
+{e o ts ˀl} > {ɛ ɔ t l}
+{ʔ ˀj ˀŋ} > 0 / _ V
+= burmish-maru
+ʔ > 0
+{i k n} > {a̱ ʔ ˀŋ} / {a ˀj ˀl} _
+a ŋ > ɔ̃
+a {m n} > ɛ̃
+{a p ts ² ¹ ˀp ˀs} > {o pʰ tsʰ ³⁵ ³¹ p s}
+ˀr j > ʃ
+i > a / {l n} _
+{i u} > {a au} / _ C
+0 > k / {i u} _
+³⁵ > ⁴ / k _
+{au o} > {a ə} / _ {m ˀŋ}
+a > a̱ / {p ˀt ˀŋ} _
+{k t} > {kʰ tʰ} / # _
+{² ⁴} > {³³ ³¹} / {b d dʒ e g j l m} .* _
+{b d dz dʒ e g r tʃ w ² ³ ¹ ɔ ɛ ˀk ˀn ˀt ˀŋ ⁴} > {p ts ts tʃ i k j tʃʰ v ²¹ ⁵⁵ ⁵¹ o e k n t ŋ ⁵⁵}
+o {pʰ t} > ɛ ʔ
+{e o ts ˀl} > {ɛ ɔ t l}
+ˀj > j
+ˀts > ts
+= bai-jinxing
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+{1a 1b a b d dʑ g o q qʰ sʰ z ² ³ ¹ æ ɔ ɖʐ ɛ ʈ ⁴ ⁵} > {⁵⁵ ²¹ ɑ p t tɕ k õ k kʰ s s ³³ ³¹ ⁵⁵ a ou ts e ts ⁴⁴ ⁴²}
+t r > ts
+{p pʰ} j > f
+ɑ ŋ > ɑ̃
+{a e} ŋ > a n
+õ > ou / _ T
+u ŋ > ʯ̃
+tʰ r > tsʰ
+a n > ɛ̃ / k _
+{ou ɯ} > {ʯ ə̃} / {m r} _
+{ŋ ʁ} > 0
+s > ɕ / _ j
+{j r} > 0 / . _
+ɯ > ə / t _
+= bai-dashi
+sʰ r > ʂʰ
+sʰ > ɕʰ
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+tsʰ > tɕʰ / _ j
+{1a 1b a b d dʑ g o q qʰ sʰ z ² ³ ¹ æ ɔ ɖʐ ɛ ʈ ⁴ ⁵} > {⁵⁵ ²¹ ɑ p t tɕ k õ k kʰ s s ³³ ³¹ ⁵⁵ a ou ts e ts ⁴⁴ ⁴²}
+t r > ts
+{a e} ŋ > a n
+s > ɕ / _ j
+{tsʰ tʰ} r > ʈʂʰ
+n > 0 / _ C
+{ŋ ʁ} > 0
+{p pʰ} j > f
+⁵⁵ > ³⁵ / {k m r tɕ tʲ w} .* _
+{j r} > 0 / . _
+{ou ɯ} > {ʯ ə̃} / {m r} _
+{a dz õ ts ɑ ɕʰ ɣ} > {ə˞ ts o ʈʂ a sʰ k}
+s > ʂ / _ o
+ə˞ n > ə̃˞
+= bai-zhoucheng
+n > 0 / _ C
+r e > i
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+o > ʯ / _ T
+{1a 1b b d dz dʑ g o q qʰ sʰ ² ³ ¹ æ ɔ ɖʐ ɛ ɣ ɯ̃ ʈ χ ⁴ ⁵} > {³⁵ ²¹ p t ts tɕ k ou k kʰ s ³³ ³¹ ⁵⁵ ɛ o ts e k ɯ ts x ⁴⁴ ⁴²}
+tsʰ > tɕʰ / _ j
+{ŋ ʁ} > 0
+tʰ r > tsʰ
+t r > ts
+s > ɕ / _ j
+{j n r} > 0 / . _
+⁵⁵ > ³⁵ / {p ts ɕ} . _
+⁵⁵ > ³⁵ / {k m r tɕ tʲ w} .* _
+= bai-jinman
+ts r > ʈʂ
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+{p pʰ} j > f
+{m ŋ ʔ} > 0 / _ C
+{1a e o q r ³ æ ɖʐ ɣ ⁴} > {⁵⁵ ẽ u ɑ j ⁴² a tɕ ɑ ¹}
+{1a 1b b d dz dʑ g o q qʰ sʰ ² ³ ¹ æ ɔ ɖʐ ɛ ɣ ɯ̃ ʈ χ ⁴ ⁵} > {³⁵ ²¹ p t ts tɕ k ou k kʰ s ³³ ³¹ ⁵⁵ ɛ o ts e k ɯ ts x ⁴⁴ ⁴²}
+s > ɕ / _ j
+tʰ j > ʈʰ
+u > ʯ / k _
+t j > ʈ
+a {n ŋ} > ã
+{j n r} > 0 / . _
+{kʰ ³³ ɑ} > {qʰ ²² q}
+{ẽ u w} {ã ŋ} > õ
+= bai-tuoluo
+s r > ʂ
+ɛ > ə˞ / j _
+{p pʰ} j > f
+{n ŋ} > 0 / _ C
+{⁴ ⁵} > {⁴² ³}
+ts r > ʈʂ
+{a e o} > {ɔ i ʯ} / _ T
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+e ŋ > ə̃˞
+b j > v
+{1b r sʰ u ² ³ ¹ æ ɖʐ ʈ} > {³⁵ j s ʯ ³³ ²¹ ⁵⁵ a ʐ tʲ}
+{s tsʰ ʯ} > {ɕ tɕʰ u} / _ {j ⁴²}
+{j r} > 0 / . _
+tʲ > t j / _ V
+n > ŋ / a _
+= bai-gongxing
+{m ŋ ʔ} > 0 / _ C
+{ɔ ɯ} > o ŋ / m _
+{e ɯ} > i / _ T
+d r > dz
+{1a o sʰ ² ⁵} > {⁵⁵ u s ²² ³}
+{s tsʰ ʯ} > {ɕ tɕʰ u} / _ {j ⁴²}
+ɛ > e n / m _
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+{u æ} > {o a} / _ C
+r e > i
+ŋ > 0 / i _
+{j r} > 0 / . _
+{1b ³ ¹ ɔ ʈ ⁴ ⁵} > {¹² ⁴² ⁵⁵ ao ts ²⁴ ²¹}
+{ao s ts} > {a ʂ ʈʂ} / _ {i ⁴²}
+= bai-enqi
+{² ɯ̃ ⁵} > {²² ɯ ³}
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+ɖʐ i > ts ɿ
+{b o} > {p u}
+{p pʰ} j > f
+{1a 1b dz e g n r sʰ ³ ¹ ɔ ɣ ʈ ⁴ ⁵} > {²⁴ ²¹ ts i k ɲ j s ⁴³ ²⁴ o q j ⁵⁵ ²¹}
+ɲ > n / _ V
+j > 0 / _ {i ɛ}
+{s u} > {ɕ o} / _ C
+j > i / _ u
+{u w} > {o ɥ} / {f t ɕ ɖʐ} _
+{ŋ ɲ} > 0 / _ T
+ɖʐ > tɕ j / _ o ²¹
+= bai-ega
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+{1a o sʰ ² ⁵} > {⁵⁵ u s ²² ³}
+ɖʐ > tɕ i / _ u
+{b d e ³ ¹ æ ɯ̃ ʈ ⁴} > {p t ɛ ⁴² ⁴ a ɯ tɕ ⁴⁴}
+{1a 1b dz e g n r sʰ ³ ¹ ɔ ɣ ʈ ⁴ ⁵} > {²⁴ ²¹ ts i k ɲ j s ⁴³ ²⁴ o q j ⁵⁵ ²¹}
+ɯ > i / {j tɕ} _
+u > ʯ / k _
+{u æ} > {o a} / _ C
+{j ŋ ɲ} > 0 / . _
+{t tʰ} > {tɕ tɕʰ} / _ {a i u}
+w ɛ > i / t _
+ɲ o > n õ
+= bai-mazhelong
+æ {n ŋ} > ə̃˞
+tʰ r > tsʰ
+{s tsʰ ʯ} > {ɕ tɕʰ u} / _ {j ⁴²}
+ɖʐ u > dz
+{¹ ⁴} > {1b ⁵} / {b d dz dʑ g ɖʐ ɣ} .* _
+{1a 1b b d g q qʰ u æ ɔ ɖʐ ɯ ʈ ⁴ ⁵} > {⁵⁵ ³ p t k k kʰ o ə˞ o tsʰ əɯ ts ⁴⁴ ⁴²}
+{m ŋ ʔ} > 0 / _ C
+t r > ts
+{1b r sʰ u ² ³ ¹ æ ɖʐ ʈ} > {³⁵ j s ʯ ³³ ²¹ ⁵⁵ a ʐ tʲ}
+{j r} > 0 / . _
+= lalo-qingyun
+a ŋ > ɑ
+j > 0
+ɛ > ɛ̤ / _ ²
+i > ɿ / {dz s ts tsʰ} _
+{H dʒ e e̠ i̠ o tʃ tʃʰ u u̠ y̠ ² ³ ¹ ɑ ɛ̠ ʃ ʒ ᶫ} > {³³ ɖʐ i ɛ̠ ɛ̠ ə ʈʂ ʈʂʰ ə ə̠ ø̠ ²¹ ³³ ⁵⁵ u a̠ ʂ ʐ ²¹}
+= lalo-diaocao
+{a o} ŋ > pʷ
+dʒ > dz
+u > ə / {g m} _
+j > 0
+¹ > ²⁴ / {b d dz g l m v ɣ} . _
+{a i̠ pʷ tʃ u y y̠ ɨ ɨ̠ ʃ ʒ ˀl ˀm ˀn ᶫ} > {ɔ i a ts ɤ ə u u o s z l m n ⁴²}
+ɔ > a / # _
+{i ɤ} > ɿ / {ts tʃʰ z} _
+{H dʒ e e̠ i̠ o tʃ tʃʰ u u̠ y̠ ² ³ ¹ ɑ ɛ̠ ʃ ʒ ᶫ} > {³³ ɖʐ i ɛ̠ ɛ̠ ə ʈʂ ʈʂʰ ə ə̠ ø̠ ²¹ ³³ ⁵⁵ u a̠ ʂ ʐ ²¹}
+{a̠ o̠ ɛ̠ ʈʂʰ ˀv} > {ɛ u ei tsʰ v}
+kʰ > tɕʰ / _ i
+i > ei / v _
+= lalo-shuizhuping
+{e g} > {e̠ ɣ} / _ {a ²}
+a ŋ > ɑ
+j > 0
+{H a̠ i̠ o̠ ¹ ɨ̠ ˀl ˀm ˀn ᶫ} > {⁴⁴ a e ə ²⁴ ɨ l m n ⁵³}
+{H dʒ e e̠ i̠ o tʃ tʃʰ u u̠ y̠ ² ³ ¹ ɑ ɛ̠ ʃ ʒ ᶫ} > {³³ ɖʐ i ɛ̠ ɛ̠ ə ʈʂ ʈʂʰ ə ə̠ ø̠ ²¹ ³³ ⁵⁵ u a̠ ʂ ʐ ²¹}
+{i ɤ} > ɿ / {ts tʃʰ z} _
+ʈʂʰ ɛ̠ > tɕʰ i
+{H dʒ e e̠ i̠ o tʃ tʃʰ u u̠ y̠ ² ³ ¹ ɑ ɛ̠ ʃ ʒ ᶫ} > {³³ ɖʐ i ɛ̠ ɛ̠ ə ʈʂ ʈʂʰ ə ə̠ ø̠ ²¹ ³³ ⁵⁵ u a̠ ʂ ʐ ²¹}
+a̠ > e / {dz m v z} _
+{a̠ ø̠ ə ə̠ ɲ ˀv} > {ɛ y u u n v}
+i > ɿ / {dz s ts tsʰ} _
+{i u ²⁴} > {ɨ o ⁴⁴} / {a g k kʰ ɣ} _
+= lalo-yijiacun
+{a o} ŋ > pʷ
+² > ³³ / m V _
+s > ɕ / _ V {H ²}
+j > 0
+{H a dʒ e e̠ o o̠ tʃʰ u y̠ ² ³ ¹ ɛ̠ ɨ ɲ ᶫ} > {³³ o dz i i ɿ u̠ tsʰ ɨ ə ²¹ ³³ ²⁴ a̠ ɿ n ²¹}
+{a i̠ pʷ tʃ u y y̠ ɨ ɨ̠ ʃ ʒ ˀl ˀm ˀn ᶫ} > {ɔ i a ts ɤ ə u u o s z l m n ⁴²}
+o > a / # {n pʰ}* _
+i > i̠ ʔ / {v ˀv} _ ²¹
+u > ə / {g m} _
+{dz tsʰ u̠} > {dʑ tɕʰ u} / _ {i ³³ ɛ}
+ɿ > ɨ
+= lalo-xuzhang
+a > ə / C _ T
+{i u ²⁴} > {ɨ o ⁴⁴} / {a g k kʰ ɣ} _
+{j ŋ} > 0 / . _
+¹ > ²⁴ / {b d dz g l m v ɣ} . _
+{e g} > {e̠ ɣ} / _ {a ²}
+{e̠ i̠ u ¹ ɛ̠ ᶫ} > {ɛi i ɤ ⁴⁵³ ɛ ³}
+i > ɿ / {dz s ts tsʰ} _
+o ⁴⁵³ > ɤ ⁵⁵
+{H dʒ e e̠ i̠ o tʃ tʃʰ u u̠ y̠ ² ³ ¹ ɑ ɛ̠ ʃ ʒ ᶫ} > {³³ ɖʐ i ɛ̠ ɛ̠ ə ʈʂ ʈʂʰ ə ə̠ ø̠ ²¹ ³³ ⁵⁵ u a̠ ʂ ʐ ²¹}
+{o̠ ə ə̠} > {u o u}
+{H a̠ i̠ o̠ ¹ ɨ̠ ˀl ˀm ˀn ᶫ} > {⁴⁴ a e ə ²⁴ ɨ l m n ⁵³}
+{i n} > {ʅ ɲ} / _ {i ³³}
+= lalo-yangliu
+{i ɤ} > ɿ / {ts tʃʰ z} _
+s > g / _ i
+{H dʒ e e̠ i̠ o̠ tʃ tʃʰ u̠ y y̠ ² ³ ¹ ɛ̠ ʃ ʒ ˀv} > {⁵³ dz ai ai ɿ u ts tsʰ o ə ə ²¹ ³³ ³³ ɛ s z v}
+{i u ²⁴} > {ɨ o ⁴⁴} / {a g k kʰ ɣ} _
+{ə ɿ} > ɨ / {g kʰ ɣ} _
+ai > i / _ {³³ ⁵³}
+{H a̠ i̠ o̠ ¹ ɨ̠ ˀl ˀm ˀn ᶫ} > {⁴⁴ a e ə ²⁴ ɨ l m n ⁵³}
+{i ɨ} > {ei ɿ} / {h ts tsʰ v} _
+⁵³ > ⁵⁵ / {d l z} . _
+a ŋ > u / _ ³³
+i > ɿ / {dz s ts tsʰ} _
+{j ŋ} > 0 / . _
+= lalo-mangdi
+{H e e̠ i̠ y̠ ¹ ᶫ} > {³ ɛ ɛ i ɑ̠ ⁵⁵ ²}
+a > ə / C _ T
+{H a̠ i̠ o̠ ¹ ɨ̠ ˀl ˀm ˀn ᶫ} > {⁴⁴ a e ə ²⁴ ɨ l m n ⁵³}
+{ə ɛ̠} > {o a̠}
+{H dʒ e e̠ i̠ o̠ tʃ tʃʰ u̠ y y̠ ² ³ ¹ ɛ̠ ʃ ʒ ˀv} > {⁵³ dz ai ai ɿ u ts tsʰ o ə ə ²¹ ³³ ³³ ɛ s z v}
+i > ɨ / {b ɣ} _
+{s ts} > {ɕ tɕ} / _ {i ɛ}
+{dz tsʰ u̠} > {dʑ tɕʰ u} / _ {i ³³ ɛ}
+{i ɨ} > {ei ɿ} / {h ts tsʰ v} _
+o > u / g _
+{h z} o > ɕ i
+{j ŋ} > 0 / . _
+dz > dʒ
+= purus-yine
+u > o
+{t ɨ} > {tʃ i} / {h i k} _
+k > ç / _ {e i}
+{a o} r > l
+{s ts} > {ʃ tʃ} / _ i
+= purus-inapari
+h > 0 / _ {a ɨ}
+k > ʔ / _ {a u}
+ʔ > 0 / # _
+{k s t ts} > {h h tʃ t}
+ɨ > i / {n r tʃ} _ #
+tʃ > t / _ u
+i > ɨ / ɨ r _
+= purus-apurina
+h > 0
+{s ts} > {ʃ tʃ} / _ i
+u > o
+= chinese-cantonese
+{ɖ ɖ͡ʐ} > t͡s / _ V {j ŋ}
+æ > œː / _ {kʷ ŋʷ}
+g > k / _ V
+ɨ > 0 / w V _
+a > uː / {p w} _ {j n}
+e > ɐ / _ j
+w {o æ} > yː / j _
+w e > ɲ yː
+{d e kʰ kʷ ² ³ ¹ æ ŋʷ ɖ ɛ ʂ ʈʰ ⁴} > {t iː h g ˧˥ ˧ ˥ aː ŋ d͡z aː s t͡ɕʰ ˧}
+{˥ ˧ ˧˥} > {˨˩ ˨ ˩˧} / # {b d͡z d͡ʑ g j l m n z ŋ ɖ͡ʐ ɣ ɲ ɳ ʑ} .* _
+{i j o u w yː ɨ} > {iː i̯ y̯ u̯ u̯ i̯ i̯} / _ T
+o > j / x w _
+{ŋ ɣ} > 0 / _ C
+˩˧ > ˨ / {b d͡z d͡ʑ g z ɣ} .* _
+{a b d͡z g i t͡ɕ t͡ɕʰ x z ɖ͡ʐ ɣ ɲ ɳ ʈ ʈ͡ʂ ʈ͡ʂʰ ʑ} > {œː p ũ k ɐ t͡s t͡sʰ h ũ t͡s h j n t͡s ũ t͡sʰ s}
+aː > iː / j _ C
+{j ɐ} > 0 / C _ {iː ɐ}
+{p pʰ} j > f
+{o u̯ ˧} > {u uː ˥} / {h k w} _
+{o ŋ œː} > {iː j aː} / _ {iː n t}
+ʔ > 0
+j > 0 / _ . V
+j > 0 / m _
+iː > i̯ / s _ {˥ ˧˥}
+0 > j / # _ {iː ɐ}
+˥ > ˧ / œː k _
+j > w / _ u {n t}
+j j > w ɐ
+k w > kʷ
+h w > f
+{f iː u yː ɐ} > {kʷ ɪ o ɪ ɪ} / _ {k ŋ ɐ}
+u̯ > y̯ / {d͡ʑ j t͡sʰ} _
+{d͡ʑ o u ũ ɕ} > {s ʊ ɐ t͡s s}
+ɐ > j / C w _
+j > ɵ / C _ C
+{œː ʊ} > {o aː} / _ {m p u̯}
+{y̯ œː ɨ} > {yː ɔː ɐ} / C _
+ɐ i̯ > iː / {j p s t͡sʰ} _
+{aː i̯ ɔː} > {ɛː y̯ œː} / {j uː ɵ} _
+{j w} > 0 / . _
+iː > e i̯ / {h k l m p pʰ} _ T
+˧ > ˥ / {ɐ ɵ} {p t} _
+{yː ɵ} > {aː uː} / {f m pʰ} _
+0 > o / C _ C
+uː > yː / {l t} _
+{o ʊ} > {aː ɔː} / _ {i̯ m p}
+t͡s > t͡sʰ / _ .* ˨˩
+= chinese-hakka
+e > 0 / V _
+j æ > i / _ ŋ
+w æ > i̯ u / j _
+j e > o / _ T
+{a o æ ɛ} j > aː o
+ɨ > 0 / w V _
+{o ʊ} > {aː ɔː} / _ {i̯ m p}
+o > u / ɕ _
+{e o æ ʔ} > {æ u a v} / _ {kʷ p u ŋʷ}
+{a o t͡sʰ t͡ɕ x ² ¹ ŋʷ ɕ ɨ ɳ ⁴} > {o i t͡ɕʰ ʈ h ˧˩ ˨˦ ŋ s i ɲ ˨}
+{ŋ ɖ͡ʐ ʈ͡ʂʰ} > {ɲ ɖ t͡sʰ} / # _
+u > e / {k kʰ ɲ} _ w
+{s t͡s ɛ} > {ɕ t͡ɕ i} / _ {j ŋ}
+˨˦ > ˩ / # {b d d͡z d͡ʑ g j l m n z ɔː ɖ ɣ ɲ ʑ} .* _
+i > e / C j C* _
+{aː i k ŋ} > {ʔ u t n} / {i w} _
+j > e / e _
+w > u / æ _
+e > i / _ T
+{j t͡s ɣ} > 0 / _ {e j ³ ˩}
+{˧˩ ˨} > {³ ˥} / {b d d͡z d͡ʑ g z ɖ ɣ} .* _
+{b d d͡z d͡ʑ g kʷ z ³ æ ɖ ɛ ɣ ʂ ʈ ʈʰ ʈ͡ʂ ʑ} > {pʰ tʰ t͡ɕʰ s kʰ k t͡ɕʰ ˥ a t͡sʰ a h s t͡s t͡sʰ t͡s s}
+a > e / ɲ _ n
+0 > i̯ / _ {e i} C
+w > 0 / _ i̯
+{p pʰ} j > f
+e > aː / _ ŋ ˧˩
+{o ʊ} > {aː ɔː} / _ {i̯ m p}
+{e j} > i̯ / _ V
+{j ʔ} > 0
+i̯ > 0 / {f m s t͡s t͡sʰ} _
+h > f / _ u T
+u > i / . C _ T
+e w > e̯ u
+i̯ > 0 / {p pʰ t͡ɕ t͡ɕʰ ɕ} _ C
+{aː t͡ɕʰ} > {a t͡sʰ}
+{e t͡sʰ} > {a t͡ɕʰ} / _ {i̯ m}
+w > v / # _
+{e i} > {a ɨ} / {s t͡s t͡sʰ} _
+e ŋ > i n
+a > a̯ / _ V
+{e ɲ} > {i ŋ} / _ {k o w}
+h w > f
+w > u̯ / _ {a i}
+˨ > ˥ / {l ŋ} .* _
+a̯ i > i̯ w / k _
+e̯ > a / {l tʰ} . _
+w > 0
+i̯ > 0 / _ i
+u > u̯ / V _
+0 > i / # _ i
+{e k} > {a t} / {f i} _
+o > a / {m pʰ tʰ} _ {n t}
+n > ɲ / _ i̯
+e̯ > e / i̯ _
+i > e / {m n t} _ C
+= chinese-gan
+{m p} > {n t} / . _
+{ŋ ɖ͡ʐ ʈ͡ʂʰ} > {ɲ ɖ t͡sʰ} / # _
+{j ɣ} > 0 / _ {e j}
+u > e / {k kʰ ɲ} _ w
+e > a / w _ {n t}
+j æ > i / _ ŋ
+0 > i̯ / _ {b d d͡ʑ e i}
+{i̯ ŋ} > {z̩ n} / {d͡ʑ t͡ɕ t͡ɕʰ æ ɕ ɖ ɛ ʂ ʈ} _
+i i̯ > 0
+{o ŋ œː} > {iː j aː} / _ {iː n t}
+{b d d͡z d͡ʑ iː o t͡sʰ t͡ɕʰ ² ¹ æ ŋʷ ɨ ʂ ʈ ʈ͡ʂ ʔ ⁴} > {pʰ tʰ t͡sʰ s a u ˨˧ ˨˧ ˨˩˧ ˦˨ ɛ ŋ i ɕ t͡ɕ t͡s ŋ ˥}
+j > 0 / {m t͡ɕ ɕ} _
+{p pʰ} j > f
+a > o / _ T
+j u > y / _ T
+{n ɣ} > {l h} / _ V
+k > kʷ / a _
+{a n u} > {ɵ ɲ i} / _ {i̯ n t}
+{g j kʷ t͡sʰ t͡ɕ x z ³ ɕ ɛ ɳ ˨˧} > {t͡ɕʰ i̯ ʔ t͡ɕʰ t͡s f ɕ ˩˩ s a ɲ t͡sʰ}
+i̯ > 0 / _ i i̯
+{aː i k ŋ} > {ʔ u t n} / {i w} _
+˩˩ > ˧˥ / # {f k p s t t͡s} .* _
+e w > ɛ u̯
+{w z̩} > 0 / _ {e i̯}
+u > ɛ / _ k
+t͡s u > t͡ɕ y / _ T
+{u w} > {i u} / {a w} _
+{˦˨ ˨˩˧} > {˨˦ ˩˩} / {h pʰ tʰ t͡ɕʰ ɕ ɖ} .* _
+˦˨ > ˧˥ / # {i̯ l m ɣ ɲ} .* _
+i̯ > 0 / . _ u ŋ
+w > 0 / f _
+ɵ > a / {f l s tʰ} _
+˩˩ > ˨˩˧ / # {kʰ pʰ tʰ t͡sʰ ŋ} .* _
+z̩ ɛ > ɛ̯
+{a e ɲ} > {ɔ a ŋ} / _ {a ŋ ʔ}
+t͡ɕʰ > t͡sʰ
+{m ŋ ɲ} w > u̯
+{i u̯ w} > {i̯ u u̯} / {a k kʰ ɛ̯} _
+{e k w} > {ɛ t u̯} / _ {i n t ˥}
+w > 0
+{i̯ ŋ} > 0 / _ C
+{f k kʰ s t͡sʰ u} > {ɕ t͡ɕ t͡ɕʰ ɕ t͡ɕʰ a} / _ {i̯ y}
+{e ɖ ɣ ʑ} > {i t͡sʰ f s}
+a > a̯ / _ V
+i̯ > 0 / {i t͡sʰ} _
+i̯ a > y / # _ C
+i > 0 / z̩ _ T
+i̯ > 0 / _ i
+i̯ > y̯ / _ ɵ
+t͡s > t͡ɕ / _ i̯
+0 > ɨ̯ i / f _ i
+i > z̩ / {s t͡s t͡sʰ} _
+= chinese-mandarin
+t ⁴ > p ⁴
+w æ > i̯ u / j _
+i > z̩ / t͡s _ {² ŋ}
+{k kʷ} > 0 / V _
+ɛ > æ / {k ɣ} _
+{d͡z w ² ¹} > {t͡s u̯ ˨˩ ˥}
+˥ > ˧˥ / # {b d d͡ʑ g j l m n z ŋ ɖ ɖ͡ʐ ɣ ɲ ɳ ʑ} .* _
+⁴ > ˥ / ɛ p _
+u̯ e > y ɛ / _ {n ⁴}
+o > ə / # . u̯ _
+{j æ} > {i̯ a} / _ {a ⁴}
+{a j m o ɛ} > {ɔ i̯ n u ɤ} / _ T
+{o ɨ} > {ʊ i̯} / _ {ŋʷ ˨˩}
+i̯ > 0 / i _ ³
+ɣ > 0 / _ {j y}
+⁴ > ˧˥ / {d͡ʑ g k t͡s t͡ɕ ɖ ɖ͡ʐ ɣ ʈ ʑ} .* _
+{e æ ŋ} > {ɨ ɨ i̯} / _ {ŋ ɛ}
+˨˩ > ³ / {b d d͡ʑ g ɖ ɣ ʑ} .* _
+{b o ³ ɕ ɖ ɖ͡ʐ ɨ ʈ ʈʰ ⁴} > {p ɛ ˥˩ ʂ t͡ɕ t͡ɕ i ʈ͡ʂ ʈ͡ʂʰ ˥˩}
+i > e / _ {i̯ u̯}
+ɛ > z̩ / _ ŋ
+u̯ > y / j _ ɔ
+j > 0 / _ e
+æ > a / {j m p pʰ ɳ} _
+ɔ > e / j _
+{d d͡ʑ g t͡ɕ t͡ɕʰ z ŋʷ ɛ ɣ ɳ ʑ} > {t ʂ k ʈ͡ʂ ʈ͡ʂʰ s ŋ a x n ʂ}
+i > z̩ / {s t͡sʰ} C* _ T
+a > e / u̯ _
+{p pʰ} j > f
+j > i̯ / _ . u̯
+{e j ə} {a p} > i̯ ɛ
+{e ə} i̯ > j i
+u̯ i > y
+j > 0 / m _
+j u > y
+e > i / _ T
+0 > i̯ / _ e
+ŋ > 0 / # _
+{i p ɤ} > 0 / V _
+{j ʔ} > 0
+{i y} > {z̩ u} / {ɲ ʂ ʈ͡ʂ ʈ͡ʂʰ} _
+æ > i̯ a
+i̯ > 0 / {u̯ ɲ ʂ ʈ͡ʂ ʈ͡ʂʰ} _
+i > i̯ / u̯ _
+u̯ ɛ > y / {k x} _
+{f k kʰ s t͡sʰ u} > {ɕ t͡ɕ t͡ɕʰ ɕ t͡ɕʰ a} / _ {i̯ y}
+{e f k kʰ t͡sʰ y z̩} > {ɑ pʰ t͡ɕ t͡ɕʰ t͡ɕʰ ʊ ɤ} / _ {i ŋ}
+u > u̯ ə / _ n
+{e ɲ} > {a ʐ}
+0 > e / u̯ _ C
+u̯ > 0 / {f l m p pʰ} _
+a > ɛ / i̯ _ n
+{s t͡s x z̩} > {ɕ t͡ɕ ɕ ə} / _ {i i̯ n y}
+˥˩ > ˧˥ / f . _
+u̯ > 0 / f . _
+ʐ z̩ > ɻ̩
+ɔ > ɤ / {k kʰ u̯ x} _
+0 > u̯ / # C _ ɔ
+ɔ > ɤ
+u̯ > u / . _ a
+p > pʰ / _ .* ˧˥
+u > ʊ / _ C
+{ɑ ʊ} > {a ɤ} / {f m} _
+{ɛ ɤ} > ɔ / u̯ _
+ʊ u̯ > o ʊ̯
+a > ä / i̯ _ T
+= chinese-jin
+o > æ / j C _
+ŋʷ > ɒ̃ / æ _
+0 > a / _ w T
+ɣ > 0 / _ {j y}
+{n æ ɛ} > {ŋ i̯ i̯} / {j k kʰ o u ŋ ɣ ɨ ʔ} _
+{m p} > {n t} / . _
+{n o} > {ŋ e̯} / {i w} _
+{i̯ æ} > ɛ / _ {k ²}
+{e o æ ʔ} > {æ u a v} / _ {kʷ p u ŋʷ}
+{a e k n o t} > {ɤ i ʔ æ̃ u ʔ} / _ T
+m > 0 / _ C w
+{ŋ ʔ} > 0 / # _
+{kʷ o ² ³ ¹ ɕ ɖ ɨ ⁴} > {ʔ æ ˥˧ ˦˥ ˩˩ ʂ ɖ͡ʐ e̯ ˨}
+{˥˧ ˨} > {˦˥ ˥˦} / {b d d͡z d͡ʑ g z ɖ͡ʐ ɣ} .* _
+ŋ > ɒ̃ / a _
+d > tʰ / _ .* ˩˩
+u a > e̯
+u > w ə / _ C
+j > 0 / {i ɖ͡ʐ ʂ ʈ ʈʰ ʈ͡ʂ} _
+{d d͡ʑ g t͡ɕ t͡ɕʰ z ŋʷ ɛ ɣ ɳ ʑ} > {t ʂ k ʈ͡ʂ ʈ͡ʂʰ s ŋ a x n ʂ}
+i > 0 / _ V
+s > ɕ / _ V C
+b > p / _ {a i u}
+i > z̩ / {s t͡sʰ} C* _ T
+{b d d͡z d͡ʑ g kʷ z ³ æ ɖ ɛ ɣ ʂ ʈ ʈʰ ʈ͡ʂ ʑ} > {pʰ tʰ t͡ɕʰ s kʰ k t͡ɕʰ ˥ a t͡sʰ a h s t͡s t͡sʰ t͡s s}
+{p pʰ} j > f
+j u > y
+{e̯ j} > {e e} / {a j} _
+e j > i
+{a j} > {e i} / {e̯ j} _
+{w z̩} > 0 / _ {e i̯}
+ɖ͡ʐ > t͡s / _ .* {ʔ ˦˥}
+e > ĩ / {s t͡s ɲ ʈ͡ʂʰ} _
+j > 0
+0 > a / i̯ _ T
+{e t͡ɕʰ} > {i̯ t͡s}
+0 > ɣ / # _ a
+{e f k kʰ t͡sʰ y z̩} > {ɑ pʰ t͡ɕ t͡ɕʰ t͡ɕʰ ʊ ɤ} / _ {i ŋ}
+{f i} > {p ĩ} / _ {i̯ ŋ}
+w > v / # _
+{f k kʰ s t͡sʰ u} > {ɕ t͡ɕ t͡ɕʰ ɕ t͡ɕʰ a} / _ {i̯ y}
+{e̯ i} > {ə ə} / _ C
+w > 0 / {f m p pʰ} _
+ɲ i > ə ɻ
+{w ɖ͡ʐ ɲ ʈ͡ʂʰ} > {u̯ t͡sʰ ʐ t͡sʰ}
+0 > ə̃ / _ ŋ
+{e̯ i ĩ æ̃} > {e z̩ ə e} / {i̯ s t͡s t͡sʰ u̯ ʐ} _
+{s t͡s x z̩} > {ɕ t͡ɕ ɕ ə} / _ {i i̯ n y}
+0 > x / {kʰ pʰ tʰ} _
+{a ə} > 0 / _ V
+v {ĩ ə ə̃} > ỹ
+0 > e / u̯ _ C
+{i z̩} > i̯ / V _
+{i̯ u̯} > {ĩ ũ} / _ ə̃
+0 > ə / i̯ _ C
+ə̃ > 0 / V _
+= chinese-xiang
+³ > ˦˥ / V _
+o > ə / _ n
+{² ³} > ˨˩ / {b d d͡z d͡ʑ g} .* _
+o > j / _ t
+{a ɛ} n > õ / w _
+ɣ > 0 / _ {j y}
+¹ > ˧˧ / {k kʰ p pʰ s t tʰ t͡s t͡sʰ t͡ɕ t͡ɕʰ x ɕ ʂ ʈ ʈ͡ʂʰ ʔ} .* _
+u w > ə̯ u
+{m o p t w æ ɨ} > {n u ʈ͡ʂ ʈ͡ʂ u̯ a̠ j} / _ T
+{i̯ æ} > ɛ / _ {k ²}
+i > 0 / _ V
+{n o u æ} > {l ʊ ʊ e} / _ {a o ŋ ŋʷ}
+ə > y̯ / j C _
+j > 0 / {i ɖ͡ʐ ʂ ʈ ʈʰ ʈ͡ʂ} _
+{n ʈ͡ʂ} > {ẽ o} / e _
+{a d͡z e j ² ³ ¹ ŋ ɖ͡ʐ ʂ ʈ͡ʂʰ ⁴} > {æ t͡s i i̯ ˦˩ ˦˥ ˩˧ ɳ t͡s z t͡sʰ ˨˦}
+{ɳ ʔ} > ŋ / _ {o æ ə̯}
+{b o ³ ɕ ɖ ɖ͡ʐ ɨ ʈ ʈʰ ⁴} > {p ɛ ˥˩ ʂ t͡ɕ t͡ɕ i ʈ͡ʂ ʈ͡ʂʰ ˥˩}
+i̯ > 0 / _ i
+{i ŋʷ ɛ} > {e̞ n e̞} / {i w} _
+{d d͡ʑ g t͡ɕ t͡ɕʰ z ŋʷ ɛ ɣ ɳ ʑ} > {t ʂ k ʈ͡ʂ ʈ͡ʂʰ s ŋ a x n ʂ}
+i > z̩ / {s t͡sʰ} C* _ T
+{p pʰ} i̯ > x
+i > e̞ / p _ i̯
+w > 0 / _ {õ æ} T
+e̞ > y / _ {e̞ n ʈ͡ʂ}
+i > z̩ / t͡s _ T
+i̯ > 0 / {i m ʈ͡ʂ} _
+{i kʷ u ʈ͡ʂ} > {ə u y a̠} / {a i̯ ɲ ʂ ʈ͡ʂ ʈ͡ʂʰ} _
+0 > ɒ / _ u̯
+y kʷ > ɤ̞ u
+i̯ > 0 / _ w
+{a x ʂ} > {ɤ̞ ɸ ɕ} / _ {k u w y}
+æ > i̯ a
+{a i̯ ə} > 0 / C _ V
+w e̞ > e̞ i̯ / _ T
+{k kʷ ʈ͡ʂ} > 0 / _ ˨˦
+{w ɲ ʔ} > 0
+{a ə} > {o ʐ̩} / _ T
+y > i / {l s} _
+{e̞ i ɤ̞} > {y̯ i̯ ə̯} / _ V
+˦˥ > ˨˩ / # {i̯ m n} .* _
+{k kʰ n u x ʈ͡ʂ} > {t͡ɕ t͡ɕʰ ɲ ə ɕ t͡ɕ} / _ {i i̯ n y}
+ə̯ u > ə u̯ / i̯ _
+a > æ / i̯ _
+0 > u̯ / {k kʰ} _ e̞
+n > 0 / # _
+= chinese-wu
+ŋ > ɲ / _ j
+a n > e̞ / # . _
+m > ɳ / i _
+{a æ} > u / _ {kʷ t}
+j > 0 / {i ɖ͡ʐ ʂ ʈ ʈʰ ʈ͡ʂ} _
+w > 0 / _ {õ æ} T
+j æ > ɨ / _ C
+0 > ɦ / # _ j
+j {a æ} > e ɛ
+w > ɯ / {g k kʰ x ɣ ɲ ʔ} C* _
+{æ ɛ} ŋ > ã
+ɖ j > z̥
+o > æ / j C _
+{o u} > ʊ / _ {kʷ ŋʷ}
+{k p} > ʔ / . _
+w > 0 / C _
+{j ɛ} > 0 / _ {e m}
+o j > m
+{æ ɛ} n > m
+{a t͡s} > {ʊ k} / _ {e ʔ}
+{n o w} > {m y ɔ} / {e j} _
+b j > v̥
+{a y æ} > 0 / _ C
+j > 0 / m _
+{a d͡ʑ e kʷ o t͡ɕ t͡ɕʰ w ² ¹ ŋ ŋʷ ɖ ɖ͡ʐ ɣ ɨ ʈ ʈʰ ʈ͡ʂ ʑ ⁴} > {v̩ʷ z̥ i ʔ ə t͡s ʈ͡ʂʰ ɜ ³ ˥˧ ɲ ŋ z̥ z̥ ɦ i t͡s t͡sʰ t͡s z̥ ˥}
+j > a̱ / C _ T
+ɯ ã > ʊ ŋ / j _
+j > i / {x ɦ ʔ} _ {t ʊ}
+ɯ > v̩ʷ / _ n
+{p pʰ} j > f
+i > ə / {d͡z s t͡sʰ z} _ T
+ɲ > ŋ / _ . T
+{i u} > ə / {t͡s z̥ ɕ ʂ ʈ͡ʂʰ} _
+ɯ ə > y̯ / . C _
+j u > y / _ T
+{n u} > i / j _
+j > 0
+{t u ə} > {ʔ v̩ʷ z̩} / _ T
+0 > a̱ / C _ ʔ
+{f k kʰ s t͡sʰ u} > {ɕ t͡ɕ t͡ɕʰ ɕ t͡ɕʰ a} / _ {i̯ y}
+{m n ŋ ɜ ɲ} > {e̞ ø ɑ̃ ɔ ɑ̃} / C _
+{b d͡z g n u z ³ æ ɕ ɛ ɳ ʂ} > {b̥ z̥ d̥͡ʑ ɲ ə z̥ ˧˦ o s a̱ ɲ s}
+m > ə / V . _
+{˥ ˥˧ ˧˦} > {˩˨ ˨˧ ˨˧} / # {b̥ d d̥͡ʑ l m v̥ z̥ ŋ ɦ ɲ} .* _
+{ə ɲ} > {ə̯ ã̯} / ɯ _
+{i m} > 0 / V _
+{s t͡s x z̩} > {ɕ t͡ɕ ɕ ə} / _ {i i̯ n y}
+{a ə} > 0 / _ V
+{e f k kʰ t͡sʰ y z̩} > {ɑ pʰ t͡ɕ t͡ɕʰ t͡ɕʰ ʊ ɤ} / _ {i ŋ}
+{i ɯ ɲ} > {ɪ y̯ n} / _ {e̞ ə ʔ}
+i > i̯ / _ V
+0 > i̯ / _ ɪ
+ʔ > 0 / # _
+{i z̥ ŋ} > {ɪ ʑ̥ ɲ} / _ {i i̯ y ɲ}
+ə > ø / _ T
+{d x ʈ͡ʂʰ} > {d̥ h t͡sʰ}
+d̥͡ʑ > ɡ̊ / _ ɯ
+0 > e̞̯ / ɯ _ T
+ɯ > 0 / _ {v̩ʷ ʊ}
+= chinese-hokkien
+w > 0 / {x ɣ} _ e
+{e j} > 0 / {i m ɖ͡ʐ ʂ ʈ͡ʂ ʈ͡ʂʰ} _
+{e̯ j} > {e e} / {a j} _
+o > æ / j w* _ {n t}
+{o z ² ³ ɳ ʈ} > {u d͡ʑ ˥˩ ˧˩ ɲ t}
+{e æ} > {ɛ o} / _ ŋ
+a {m n} > ũ̯ ã / {s t} _
+{¹ ˧˩ ⁴} > {˨˦ ˧ ¹} / # {b d d͡z d͡ʑ g j l m n ŋ ɖ ɖ͡ʐ ɣ ɲ ʑ} .* _
+n > l / # _
+w > 0 / a _
+w a > a / _ T
+{a e u} > {ɤ i ɔ} / _ T
+j > 0 / V _
+{f iː u yː ɐ} > {kʷ ɪ o ɪ ɪ} / _ {k ŋ ɐ}
+{s t͡s ɛ} > {ɕ t͡ɕ i} / _ {j ŋ}
+{g kʷ ŋʷ ɖ ɛ ɨ ɲ ʂ ʈʰ} > {k k ŋ ʈ a i n s tʰ}
+ɣ {j o} > 0
+e > æ / _ t ⁴
+˥˩ > ⁴ / {b d d͡z d͡ʑ ɖ͡ʐ ʈ} .* _
+u > a / # C _
+{a i j o} > {ɔ ə i̯ ə} / _ {k æ ŋ}
+e > a / w _ {n t}
+ə ŋ > ŋ̩ / {s ɖ͡ʐ} _
+0 > i̯ / a _ T
+i > j / a _
+{b u} > {pʰ e} / _ {¹ ɔ ˧˩}
+{b d d͡ʑ æ ɖ͡ʐ ɣ ʈ ʈ͡ʂ ʑ ⁴} > {p t ɕ a t͡s x t t͡s ɕ ˧}
+{aː i k ŋ} > {ʔ u t n} / {i w} _
+e n > ũ̯ ã / j _ ˧˩
+u > i / _ T
+{a ɔ} > {i̯ u} / {j n t͡ɕ t͡ɕʰ ɕ} _
+ə k > i t / {d͡z t} _
+{j ʔ} > 0
+{p pʰ} > h / _ u
+0 > a / C i̯ _ T
+m > n / p . _
+e > i a / _ C
+{f iː u yː ɐ} > {kʷ ɪ o ɪ ɪ} / _ {k ŋ ɐ}
+{i u w} > {i̯ i̯ u̯} / _ {a w}
+o > ĩ̯ / _ ŋ ˧
+w > 0 / m _
+w > 0 / _ . C
+u m > a n
+o > i̯ ɔ
+{d͡z w ² ¹} > {t͡s u̯ ˨˩ ˥}
+0 > i̯ / _ ə
+i > u / {s t͡s t͡sʰ} _ T
+ɔ > a / m _ ŋ
+i̯ > 0 / h _
+a > ɛ / i̯ _ {n t}
+u̯ > u / C _ T
+{m n ŋ} > {b l g} / # _
+{t͡ɕ t͡ɕʰ x ɕ ʈ͡ʂʰ} > {t͡s t͡sʰ h s t͡sʰ}
+{s t͡s t͡sʰ} > {ɕ t͡ɕ t͡ɕʰ} / _ {i i̯}

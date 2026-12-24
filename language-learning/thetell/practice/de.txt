@@ -1,0 +1,63 @@
+# Lines for the players the computer plays, written by an AI for practice. Format: ? question,
+# = somebody who grew up with it, ~ a learner: [the word that tells] | what a local says | why.
+
+? Du hast den letzten Bus verpasst. Was schreibst du dem Freund, der wartet?
+= Mist, Bus ist weg. Nehm mir ein Taxi, bin in zwanzig Minuten da.
+= Sorry, der ist mir direkt vor der Nase weggefahren. Fangt ruhig schon mal an.
+= Kannst du mich vielleicht abholen? Der letzte Bus ist weg.
+~ Entschuldigung, ich habe den Bus [verloren]. Ich nehme ein Taxi. | verpasst | Verlieren kann man den Schlüssel; den Bus verpasst man.
+~ Ich bin zu spät, weil der Bus [ist] schon weggefahren. | weil der Bus schon weggefahren ist | After weil the verb goes to the end.
+? Es regnet den ganzen Sonntag. Was machst du?
+= Ganz ehrlich? Jogginghose, Sofa und den Tatort.
+= Ich räum endlich mal den Keller auf. Oder nehm es mir zumindest vor.
+= Bei dem Wetter kriegt mich keiner vor die Tür.
+~ Ich bleibe zu Hause und [sehe] auf meine Serien den ganzen Tag. | schaue meine Serien | Serien schaut man, ohne auf.
+~ Ich gehe nicht aus und ich spiele Karten mit [meine] Kinder. | meinen Kindern | After mit the dative follows.
+? Der Nachbar bohrt am Sonntag um sieben Uhr früh. Was sagst du ihm?
+= Sagen Sie mal, wissen Sie eigentlich, wie spät es ist?
+= Moin. Das muss jetzt aber nicht sein, oder?
+= Gar nichts, ich dreh die Musik auf und ärger mich den ganzen Tag.
+~ Guten Morgen, können Sie bitte [stoppen] mit dem Lärm? | aufhören | Mit dem Lärm hört man auf.
+~ Entschuldigung, es ist Sonntag und ich [will] schlafen, bitte machen Sie das später an. | möchte gern | Will klingt hier wie ein Befehl.
+? Was hast du als Kind gegessen und magst es heute noch?
+= Milchreis mit Zimt und Zucker, da könnt ich mich reinlegen.
+= Omas Kartoffelpuffer, mit viel zu viel Apfelmus.
+= Fischstäbchen. Dazu steh ich.
+~ Die Suppe von [meine] Oma, sie hat jeden Samstag gekocht. | meiner | After von the dative follows.
+~ Ich habe [geliebt] die Pfannkuchen und ich liebe sie noch. | Pfannkuchen habe ich geliebt | The participle goes to the end.
+? Ein Gast lobt dein Essen. Was antwortest du?
+= Ach, das ist doch schnell gemacht. Nimm dir noch!
+= Das freut mich. Ist auch noch genug da.
+= Na, zum Glück, mir ist nämlich fast alles angebrannt.
+~ Danke, ich bin [glücklich], dass du es magst. | das freut mich | Glücklich is a big word for soup.
+~ Danke! Ich habe das von meiner Mutter [gelernen]. | gelernt | Lernen is regular: gelernt.
+? Du wachst krank auf. Was schreibst du deinem Chef?
+= Guten Morgen, mich hat's leider erwischt. Ich bleib heute im Bett.
+= Hallo, ich melde mich für heute krank. Die Krankschreibung kommt nach.
+= Moin, ich lieg flach. Sag Bescheid, wenn was brennt.
+~ Guten Morgen, ich [fühle] nicht gut und kann nicht arbeiten kommen. | fühle mich | Fühlen needs mich here.
+~ Hallo Chef, ich bin krank und muss in [das] Bett bleiben. | im | Im Bett bleiben, ins Bett gehen.
+? Was nervt dich am meisten im Zug?
+= Leute, die ihre Tasche auf den Sitz stellen und dann so tun, als wär nichts.
+= Wenn einer lautstark telefoniert und der ganze Wagen mithört.
+= Umgekehrte Wagenreihung. Jedes. Einzelne. Mal.
+~ Wenn die Leute sprechen sehr laut [auf] dem Telefon. | am | Man spricht am Telefon.
+~ Der Zug ist immer zu spät und niemand [erklären] warum. | erklärt | Niemand ist Einzahl.
+? Eine Freundin hat eine schwere Prüfung bestanden. Was schreibst du?
+= Jaaa! Ich hab's doch gewusst! Heute Abend wird angestoßen.
+= Herzlichen Glückwunsch, das hast du dir so was von verdient.
+= Na siehste, und du hast dich vorher verrückt gemacht.
+~ Glückwunsch [für] deine Prüfung! Ich bin sehr stolz auf dir. | zu deiner | Man gratuliert zu etwas.
+~ Super! Ich habe für dich die Finger [gekreuzt]. | Daumen gedrückt | Auf Deutsch drückt man die Daumen.
+? Jemand fragt dich nach dem Weg zum Bahnhof. Was sagst du?
+= Da vorne links und dann immer geradeaus, können Sie gar nicht verfehlen.
+= Oh, da sind Sie hier aber ganz falsch.
+= Zu Fuß? Zehn Minuten, einfach den Schienen nach.
+~ Gehen Sie [gerade] und nehmen Sie die zweite Straße an links. | geradeaus | Gerade heißt auch: in diesem Moment.
+~ Sie müssen bis die Kirche gehen und [dann] Sie sehen den Bahnhof. | dann sehen Sie | After dann comes the verb.
+? Was liegt in deinem Kühlschrank und sollte da nicht mehr liegen?
+= Eine halbe Zitrone von, sagen wir, Oktober.
+= Ein Joghurt, der fast schon laufen kann.
+= Das Pesto. Wir reden nicht über das Pesto.
+~ Ein Käse, [das] sehr stark riecht seit einer Woche. | der | Der Käse, also: der riecht.
+~ Ich habe ein altes Brot und zwei Tomaten, die sind nicht mehr [gute]. | gut | The adjective takes no ending here.

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Between the Lines: one family chat for everything, including the surprise</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/front.js"></script>
+</head>
+<body class="front">
+<header>
+  <p class="mark">Between the Lines</p>
+  <h1>One family chat. Everybody reads what they have been told.</h1>
+  <p class="lead">No more “family without Mum”. Write about the party in the same chat Mum is in. She does not see it,
+  and does not see that something is missing. On the day you tell her, it all opens, in its old place.</p>
+  <p class="acts"><a class="go main" href="/practice">Try it with a practice family</a> <a class="go" href="#start">Start your own</a></p>
+</header>
+<section class="demo" aria-label="An example">
+  <p class="ask" id="ask">Read this week through the eyes of</p>
+  <div id="eyes" class="picks" role="group" aria-labelledby="ask"></div>
+  <p id="demo-says" role="status"></p>
+  <ol class="sheet" id="demo-lines"></ol>
+</section>
+<section class="three">
+  <div><h2>It minds your words</h2><p>Write “cake” to everybody and it stops you first: that sounds like Mum's 60th, and Mum does not know.</p></div>
+  <div><h2>It helps at the table</h2><p>Tick who is coming to dinner. It tells you what you can talk about, what you cannot, and because of whom.</p></div>
+  <div><h2>It is fair</h2><p>Everybody reads the same sentence at the top: there may be things you have not been told. It is always there, so it gives nothing away.</p></div>
+</section>
+<section id="mine"></section>
+<section class="start" id="start">
+  <h2>Start your own</h2>
+  <form id="found">
+    <label>What is the chat called? <input name="title" maxlength="60" autocomplete="off" placeholder="The Bergs"></label>
+    <label>What do the others call you? <input name="name" maxlength="30" autocomplete="off" placeholder="Sam"></label>
+    <button class="main">Open the chat</button>
+    <p id="found-trouble" class="trouble" role="alert"></p>
+  </form>
+  <p>Free for thirty days, for up to thirty people. After that a house costs 0.01 Monero for thirty days (an example price),
+  paid by any one of you. Monero is money for the internet that carries no name. We ask for no name, no e-mail address and no
+  telephone number, so we cannot know whose family this is.</p>
+  <p>Nobody can read your lines but the people they are for, and that includes us. <a href="/see">What we can see</a></p>
+</section>
+</body>
+</html>

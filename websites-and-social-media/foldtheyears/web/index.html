@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fold the Years in Half</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><main>
+<h1>Fold the years in half.</h1>
+<p class="lead">A sentence is gone from a web page, and nobody told you when. Look at the version from the middle: is it gone yet? Say so, and half the years fold away.</p>
+<section class="stage" id="stage" aria-label="The strip">
+  <figure class="end" id="left"><div class="pic"></div><figcaption></figcaption></figure>
+  <figure id="mid"><div class="pic"></div><figcaption></figcaption></figure>
+  <figure class="end" id="right"><div class="pic"></div><figcaption></figcaption></figure>
+  <div class="paper"><canvas id="strip" aria-hidden="true"></canvas><input type="range" id="probe" hidden aria-label="Look at any place on the strip"></div>
+  <div class="ask"><h2 id="ask" tabindex="-1"></h2><div class="ops" id="ops"></div><p id="note" role="status"></p></div>
+</section>
+<section class="own" id="own">
+  <form id="web"><h2>Now a page of yours.</h2>
+    <p>The terms you agreed to, a price, a promise. The Internet Archive has kept old versions of a great many pages.</p>
+    <label for="page">Which page?</label><input id="page" required maxlength="500" placeholder="example.com/terms" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <label for="words">Which words stand there now, or stood there once?</label><input id="words" maxlength="200" placeholder="cancel at any time" autocomplete="off">
+    <div class="years"><label>From year <input id="since" inputmode="numeric" pattern="(19|20)[0-9][0-9]" maxlength="4" placeholder="the first"></label><label>To year <input id="until" inputmode="numeric" pattern="(19|20)[0-9][0-9]" maxlength="4" placeholder="today"></label></div>
+    <div class="ops"><button>Fold this page</button></div><p id="said" class="said" role="alert"></p>
+    <p class="fine">The Archive learns your internet address and which versions you look at. Nobody else is asked.</p></form>
+  <div><h2>Or your own pictures.</h2>
+    <p>Since when is the crack over the door there? Take pictures that happen to show the place: birthdays, the cat, the cake. A hundred are plenty.</p>
+    <div class="ops"><button id="pick">Choose pictures</button><button id="folder" class="o">Choose a folder</button></div><p id="told" class="said" role="alert"></p>
+    <p class="fine">They stay on your device. This page can talk only to the program on this computer, and that takes no pictures.</p>
+    <input type="file" id="files" accept="image/*" multiple hidden><input type="file" id="dir" webkitdirectory hidden></div>
+</section>
+<div class="foot"><section><h3>What it cannot do</h3><p>It finds one change. If the words came, went and came back, you get only one of those days. And the Archive does not come by every day: what happened between two visits stays between them.</p></section>
+<section><h3>Without this page</h3><p>Look in the middle first. Programmers find the change that broke their program this way. It works for a long mail thread and a night of camera film too: twenty looks are enough for a million of anything in order.</p></section></div>
+</main></body></html>

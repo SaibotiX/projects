@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Between the Lines</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/room.js"></script>
+</head>
+<body class="app" data-tab="chat">
+<header class="top">
+  <button type="button" id="title">Between the Lines</button>
+  <span id="whoami"></span>
+  <button type="button" id="eyes" hidden>See it as…</button>
+</header>
+<main id="door" class="card" hidden></main>
+<main id="rooms" hidden>
+  <section id="chat" aria-label="Chat">
+    <p id="banner" hidden></p>
+    <div id="scroll" tabindex="-1">
+      <p class="standing">In this chat people can talk about things you have not been told. So can you. This sentence is always here.</p>
+      <ol class="sheet" id="lines"></ol>
+    </div>
+    <div id="pending"></div>
+    <div id="slip" role="alert"></div>
+    <form id="composer">
+      <fieldset id="about"><legend>What is it about?</legend><div class="picks" id="picks"></div></fieldset>
+      <p id="reach"></p>
+      <div class="write"><textarea id="text" rows="2" maxlength="4000" aria-label="Your line"></textarea><button class="main">Send</button></div>
+      <label id="only-row" hidden><input type="checkbox" id="only"> Not for those who are told later</label>
+    </form>
+  </section>
+  <section id="news" class="side" aria-label="News"></section>
+  <section id="table" class="side" aria-label="At the table"></section>
+  <section id="house" class="side" aria-label="House"></section>
+</main>
+<nav id="tabs" hidden>
+  <button type="button" value="chat">Chat</button><button type="button" value="news">News</button>
+  <button type="button" value="table">At the table</button><button type="button" value="house">House</button>
+</nav>
+<p id="toast" role="status"></p>
+<dialog id="dialog"></dialog>
+</body>
+</html>

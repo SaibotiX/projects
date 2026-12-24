@@ -1,0 +1,244 @@
+{
+ "welcome": "A man who cannot sleep remembers: his childhood holidays in a small town, then the love story of a neighbour, long before he himself was born. The sentences are long because he will not let go of anything before he has seen all of it. Ten pages in the evening are a good day’s walk here.",
+ "carries": "The places where a small thing opens: a kiss, a cake, a tune. And that he is much funnier about people than anybody warns you.",
+ "stretches": [
+  {
+   "id": "falling-asleep",
+   "ground": "fog",
+   "name": "Falling asleep",
+   "advice": "on",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 0,
+    "words": "to make any room seem habitable"
+   },
+   "text": "The book begins with somebody who falls asleep, wakes up and does not know in which room he is. That is all, for several pages, and some sentences go through three bedrooms before they end. You are not too tired for it. It is about being tired.",
+   "miss": "The best description of waking in the dark that there is. If you know the feeling, you will nod.",
+   "detour": {
+    "title": "The first pages, in bed",
+    "text": "Read the first page, then go on where he is wide awake (“Certainly I was now well awake”). A few lines later you are in the country house, with a magic lantern and a family at table. You need nothing from the bedrooms, except that he lies awake at night and remembers."
+   }
+  },
+  {
+   "id": "the-church",
+   "ground": "heath",
+   "name": "The church of Combray",
+   "advice": "around",
+   "from": {
+    "no": 1,
+    "words": "How I loved it: how clearly I can see it still"
+   },
+   "to": {
+    "no": 1,
+    "words": "the goal is in my heart"
+   },
+   "text": "The boy goes to mass, and the church is looked at: porch, tombstones, tapestries, windows, apse, and then the steeple from every side and at every hour of the day. Not a soul acts, and nobody is waiting for you. It is a loving description by somebody who has a great deal of time.",
+   "miss": "A steeple that becomes something like a member of the family. The town is less warm without it.",
+   "detour": {
+    "title": "From going to mass to coming home",
+    "text": "Read the first half page and then the grandmother’s remark on the steeple. Go on where the family meets Monsieur Legrandin on the way home from mass; there people begin to talk again. Know only that everybody in this town looks up at that steeple all day long."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "My dears, laugh at me if you like",
+     "note": "The grandmother says what she likes about the steeple. It is one sentence and quite right."
+    }
+   ]
+  },
+  {
+   "id": "reading-in-the-garden",
+   "ground": "fog",
+   "name": "Reading in the garden",
+   "advice": "on",
+   "from": {
+    "no": 1,
+    "words": "And then my thoughts, did not they form"
+   },
+   "to": {
+    "no": 1,
+    "words": "of your silent, sonorous, fragrant, limpid hours"
+   },
+   "text": "A boy sits under a chestnut tree with a book, and the author thinks about what happens in a head that reads: layer by layer, from the inside to the outside. It is short, but it is thin air, and there is nothing to hold on to.",
+   "miss": "Why people in books can seem more real to us than our neighbours. Since you are reading this book, it is about you.",
+   "detour": {
+    "title": "The boy under the chestnut tree",
+    "text": "Read the first paragraph and the last one, which says good-bye to those Sunday afternoons. Then the gardener’s daughter comes running because soldiers are passing, and you are back among people. You need nothing from what lies between."
+   }
+  },
+  {
+   "id": "the-hawthorn-path",
+   "ground": "heath",
+   "name": "The hawthorn path",
+   "advice": "on",
+   "from": {
+    "no": 1,
+    "words": "When we had decided to go the 'Méséglise way' we would start"
+   },
+   "to": {
+    "no": 1,
+    "words": "slowly ripening in one's heart"
+   },
+   "text": "The family has two walks, and this is the first: past a park, along a hedge, out into the fields. The hedge is in flower, and the boy stands in front of it for pages because he wants to know why it makes him so happy. He does not find out.",
+   "miss": "The hawthorns are what many readers remember of the whole book. Those who hurry see only a hedge.",
+   "detour": {
+    "title": "The walk along Swann’s park",
+    "text": "If it gets too green for you, read only the pink hawthorn and what follows it, where somebody looks over from the garden. Then go on to the house by the pond where the old music teacher lives. You need to know: Swann has a daughter, the boy has now seen her, and he will not forget her."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "And it was indeed a hawthorn, but one whose flowers were pink",
+     "note": "The pink one. The flower is dressed for a holiday, and so is the sentence."
+    },
+    {
+     "no": 1,
+     "words": "I gazed at her, at first with that gaze",
+     "note": "Two children look at each other across a hedge."
+    }
+   ]
+  },
+  {
+   "id": "along-the-river",
+   "ground": "heath",
+   "name": "Along the river",
+   "advice": "around",
+   "from": {
+    "no": 1,
+    "words": "If the 'Méséglise way' was so easy"
+   },
+   "to": {
+    "no": 1,
+    "words": "when I was going to Camus's for a packet of salt"
+   },
+   "text": "The second walk, the long one: a river, a ruined castle, boys catching minnows, water-lilies in every colour, and nobody in a hurry. Lovely on a good evening. On a bad one you will read the same half page three times.",
+   "miss": "A summer afternoon, and the wish to know who really lives in the castle to which this road leads.",
+   "detour": {
+    "title": "The other walk, by the river",
+    "text": "Take the one water-lily that never comes to rest, then go on where he has grown curious about a real duchess and at last sees her, in church. What you need: this is the Guermantes way, the family never gets to its end, and the name sounds like a fairy tale to him."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "words": "Presently the course of the Vivonne became choked with water-plants",
+     "note": "A water-lily drifts from bank to bank like somebody with a bad habit."
+    }
+   ]
+  },
+  {
+   "id": "round-in-circles",
+   "ground": "mud",
+   "name": "Round in circles",
+   "advice": "around",
+   "from": {
+    "no": 2,
+    "words": "And so that drawing-room which had brought Swann and Odette together"
+   },
+   "to": {
+    "no": 2,
+    "words": "in which lingered his memories of happy days"
+   },
+   "text": "Swann is in love and no longer at ease. Where was she, with whom, why did she not say so? He decides to stay away, goes back, believes her, doubts again. It is exact, and for some fifty pages it does not move from the spot. That is how it is; it is hard to watch all the same.",
+   "miss": "Anybody who has ever waited for a letter will find themselves here, more precisely than they would like.",
+   "detour": {
+    "title": "Swann’s bad months",
+    "text": "Read ten pages, until you know the pattern. Then jump to the evening when he goes to a party at the Marquise de Saint-Euverte’s. All you need to know: he still asks, he still gets half answers, she has grown cooler, and he avoids thinking of how it was in the beginning."
+   }
+  },
+  {
+   "id": "the-great-party",
+   "ground": "mud",
+   "name": "The great party",
+   "advice": "on",
+   "from": {
+    "no": 2,
+    "words": "It was at the Marquise de Saint-Euverte's, on the last"
+   },
+   "to": {
+    "no": 2,
+    "words": "from which she was entirely absent"
+   },
+   "text": "Swann goes to an evening concert, and first of all everything is inspected: the footmen, the monocles, the ladies who beat time to the music. Then people with long names say sharp things about people with longer names. You need not remember any of them.",
+   "miss": "The funniest pages about good society in the book. A row of monocles, each with a character of its own.",
+   "detour": {
+    "title": "The evening concert",
+    "text": "If you are not in the mood for society, read the monocles and the entrance of the Princesse des Laumes. Then go on where the concert starts again and Swann cannot get away. Do not miss what comes then: it is what the whole evening was for."
+   },
+   "stones": [
+    {
+     "no": 2,
+     "words": "The Marquis de Forestelle's monocle was minute and rimless",
+     "note": "One monocle after the other is described like an animal in a zoo."
+    },
+    {
+     "no": 2,
+     "words": "At this moment the Princesse des Laumes, who had not been expected",
+     "note": "A princess tries to look as if she were nobody, and wants everybody to see it."
+    }
+   ]
+  },
+  {
+   "id": "names-of-towns",
+   "ground": "fog",
+   "name": "Names of towns",
+   "advice": "stop",
+   "from": {
+    "no": 3
+   },
+   "to": {
+    "no": 3,
+    "words": "there was nothing that attached itself to my dreams"
+   },
+   "text": "Swann’s story is told to its end, and now the boy is back. He is ill, may not travel, and dreams about places he knows only by name: what colour Parma has, how Florence smells. Hardly anything happens. Whoever closes the book here has read a whole story.",
+   "miss": "How a name is always more beautiful than the place. Everybody who has ever read a timetable for pleasure knows it.",
+   "detour": {
+    "title": "Straight to the park",
+    "text": "If you do go on, leave the dreams of travel and start where Françoise takes the boy across the gardens of the Champs-Elysées and he hears a name he knows. From there to the end it is a small story of its own. You need to know only that the doctor has forbidden him to travel."
+   }
+  }
+ ],
+ "hills": [
+  {
+   "name": "The kiss goodnight",
+   "at": {
+    "no": 0,
+    "words": "My sole consolation when I went upstairs"
+   },
+   "text": "Guests have come to dinner, so a child must go to bed without his mother’s kiss. It takes him an evening and you an hour, and you will be on his side."
+  },
+  {
+   "name": "The cup of tea",
+   "at": {
+    "no": 0,
+    "words": "Many years had elapsed during which nothing of Combray"
+   },
+   "text": "The famous cake dipped in tea. It is only a few pages, it is about how hard remembering is, and it opens the door to all the rest."
+  },
+  {
+   "name": "Two steeples from a carriage",
+   "at": {
+    "no": 1,
+    "words": "At a bend in the road I experienced, suddenly"
+   },
+   "text": "The boy rides home beside the coachman, sees steeples move, and asks for a pencil. A small thing, and he is happier than he can explain."
+  },
+  {
+   "name": "The violin",
+   "at": {
+    "no": 2,
+    "words": "There are in the music of the violin"
+   },
+   "text": "At the evening concert a tune is played that Swann knows. What music can do to somebody who was not prepared for it."
+  },
+  {
+   "name": "The last page",
+   "at": {
+    "no": 3,
+    "words": "The places that we have known belong now only"
+   },
+   "text": "The last lines of the book. Keep them for the end even if you have skipped a great deal; they are about that as well."
+  }
+ ]
+}

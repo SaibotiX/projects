@@ -1,0 +1,501 @@
+[
+ {
+  "slug": "moby-dick",
+  "gutenberg": [
+   2701
+  ],
+  "title": "Moby-Dick",
+  "author": "Herman Melville",
+  "year": 1851,
+  "wikisource": "Moby-Dick (1851) US edition",
+  "text": {
+   "from": "^ *ETYMOLOGY\\.",
+   "fromHit": -1,
+   "chapter": "^(?:CHAPTER (?=\\d))?((?<=CHAPTER )\\d+|ETYMOLOGY|EXTRACTS|Epilogue)\\b[. ]*(.*)$",
+   "parts": [],
+   "least": 20
+  }
+ },
+ {
+  "slug": "scarlet-letter",
+  "gutenberg": [
+   25344
+  ],
+  "title": "The Scarlet Letter",
+  "author": "Nathaniel Hawthorne",
+  "year": 1850,
+  "text": {
+   "from": "^ *THE CUSTOM-HOUSE\\.$",
+   "until": "^ *Cambridge: Electrotyped",
+   "chapter": "^(THE CUSTOM-HOUSE|[IVXL]+)\\.\\s*(.*)$",
+   "parts": [],
+   "drop": "^THE SCARLET LETTER\\.$"
+  }
+ },
+ {
+  "slug": "walden",
+  "gutenberg": [
+   205
+  ],
+  "title": "Walden",
+  "author": "Henry David Thoreau",
+  "year": 1854,
+  "wikisource": "Walden (1854) Thoreau",
+  "text": {
+   "from": "^WALDEN$",
+   "fromHit": -1,
+   "until": "^THE END",
+   "chapter": "^(Economy|Where I Lived, and What I Lived For|Reading|Sounds|Solitude|Visitors|The Bean-Field|The Village|The Ponds|Baker Farm|Higher Laws|Brute Neighbors|House-Warming|Former Inhabitants;? and Winter Visitors|Winter Animals|The Pond in Winter|Spring|Conclusion)()$",
+   "parts": [],
+   "drop": "^walden_pond_map"
+  }
+ },
+ {
+  "slug": "last-of-the-mohicans",
+  "gutenberg": [
+   27681
+  ],
+  "title": "The Last of the Mohicans",
+  "author": "James Fenimore Cooper",
+  "year": 1826,
+  "wikisource": "The Last of the Mohicans; a Narrative of 1757",
+  "text": {
+   "until": "^ *FOOTNOTES:"
+  }
+ },
+ {
+  "slug": "origin-of-species",
+  "gutenberg": [
+   1228
+  ],
+  "title": "On the Origin of Species",
+  "author": "Charles Darwin",
+  "year": 1859,
+  "wikisource": "On the Origin of Species (1859)",
+  "text": {
+   "from": "^INTRODUCTION\\.$",
+   "fromHit": -1,
+   "until": "^INDEX\\.$",
+   "chapter": "^(?:CHAPTER )?([IVX]+|INTRODUCTION)\\.\\s*(.*)$"
+  }
+ },
+ {
+  "slug": "war-and-peace",
+  "gutenberg": [
+   2600
+  ],
+  "title": "War and Peace",
+  "author": "Leo Tolstoy",
+  "year": 1869,
+  "translator": "Louise and Aylmer Maude",
+  "wikisource": "War and Peace (Tolstoy)"
+ },
+ {
+  "slug": "anna-karenina",
+  "gutenberg": [
+   1399
+  ],
+  "title": "Anna Karenina",
+  "author": "Leo Tolstoy",
+  "year": 1878,
+  "translator": "Constance Garnett",
+  "wikisource": "Anna Karenina (Garnett)"
+ },
+ {
+  "slug": "brothers-karamazov",
+  "gutenberg": [
+   28054
+  ],
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoevsky",
+  "year": 1880,
+  "translator": "Constance Garnett",
+  "wikisource": "The Brothers Karamazov",
+  "text": {
+   "until": "^THE END"
+  }
+ },
+ {
+  "slug": "crime-and-punishment",
+  "gutenberg": [
+   2554
+  ],
+  "title": "Crime and Punishment",
+  "author": "Fyodor Dostoevsky",
+  "year": 1866,
+  "translator": "Constance Garnett",
+  "wikisource": "Crime and Punishment",
+  "text": {
+   "from": "^PART I$",
+   "chapter": "^(?:CHAPTER )?([IVXLC]+)\\.?()$"
+  }
+ },
+ {
+  "slug": "dead-souls",
+  "gutenberg": [
+   1081
+  ],
+  "title": "Dead Souls",
+  "author": "Nikolai Gogol",
+  "year": 1842,
+  "translator": "D. J. Hogarth",
+  "wikisource": "Dead Souls",
+  "text": {
+   "from": "^PART I$",
+   "until": "^FOOTNOTES"
+  }
+ },
+ {
+  "slug": "les-miserables",
+  "gutenberg": [
+   135
+  ],
+  "title": "Les Misérables",
+  "author": "Victor Hugo",
+  "year": 1862,
+  "translator": "Isabel F. Hapgood",
+  "wikisource": "Les Misérables",
+  "text": {
+   "from": "^VOLUME I$",
+   "until": "^LETTER TO M. DAELLI",
+   "volume": "^VOLUME [IV]+\\b",
+   "strip": "(?<=[\\p{L}.,;:!?”’)])\\d{1,2}(?=\\s|$)|(?<=\\p{L}) \\d{1,2}$"
+  }
+ },
+ {
+  "slug": "notre-dame",
+  "gutenberg": [
+   2610
+  ],
+  "title": "Notre-Dame de Paris",
+  "author": "Victor Hugo",
+  "year": 1831,
+  "translator": "Isabel F. Hapgood",
+  "also": "The Hunchback of Notre-Dame",
+  "wikisource": "Notre-Dame de Paris (Hapgood)",
+  "text": {
+   "from": "^ *BOOK FIRST\\.",
+   "fromHit": -1,
+   "until": "^ *(FOOTNOTES|THE END)"
+  }
+ },
+ {
+  "slug": "monte-cristo",
+  "gutenberg": [
+   1184
+  ],
+  "title": "The Count of Monte Cristo",
+  "author": "Alexandre Dumas",
+  "year": 1846,
+  "translator": "an unnamed translator of 1846",
+  "text": {
+   "until": "^ *FOOTNOTES",
+   "strip": "\\b\\d{4}m\\b"
+  }
+ },
+ {
+  "slug": "twenty-thousand-leagues",
+  "gutenberg": [
+   164
+  ],
+  "title": "Twenty Thousand Leagues under the Sea",
+  "author": "Jules Verne",
+  "year": 1870,
+  "translator": "Lewis Page Mercier",
+  "text": {
+   "from": "^PART ONE"
+  }
+ },
+ {
+  "slug": "madame-bovary",
+  "gutenberg": [
+   2413
+  ],
+  "title": "Madame Bovary",
+  "author": "Gustave Flaubert",
+  "year": 1857,
+  "translator": "Eleanor Marx-Aveling",
+  "wikisource": "Madame Bovary (Marx-Aveling translation)"
+ },
+ {
+  "slug": "don-quixote",
+  "gutenberg": [
+   996
+  ],
+  "title": "Don Quixote",
+  "author": "Miguel de Cervantes",
+  "year": 1605,
+  "translator": "John Ormsby",
+  "wikisource": "Don Quixote",
+  "text": {
+   "from": "^THE AUTHOR’S PREFACE",
+   "fromHit": 1,
+   "until": "^FINIS|^THE END",
+   "firstPart": "Part One",
+   "parts": [
+    [
+     "^DEDICATION OF VOLUME II",
+     "Part Two"
+    ]
+   ],
+   "chapter": "^(?:CHAPTER (?=[IVXLC]+\\.)|(?=THE AUTHOR))([IVXLC]+|THE AUTHOR’S PREFACE)\\.?\\s*(.*)$"
+  }
+ },
+ {
+  "slug": "tristram-shandy",
+  "gutenberg": [
+   1079
+  ],
+  "title": "Tristram Shandy",
+  "author": "Laurence Sterne",
+  "year": 1759,
+  "text": {
+   "firstPart": "Volume I",
+   "parts": [
+    [
+     "^END OF THE FIRST",
+     "Volume II"
+    ],
+    [
+     "^END OF THE SECOND",
+     "Volume III"
+    ],
+    [
+     "^END OF THE THIRD",
+     "Volume IV"
+    ],
+    [
+     "^END OF THE FOURTH",
+     "End"
+    ]
+   ],
+   "chapter": "^C H A P\\.\\s+([IVXLC]+)\\b\\.?()$",
+   "least": 3
+  }
+ },
+ {
+  "slug": "tom-jones",
+  "gutenberg": [
+   6593
+  ],
+  "title": "Tom Jones",
+  "author": "Henry Fielding",
+  "year": 1749,
+  "text": {
+   "from": "^BOOK I\\.$",
+   "chapter": "^Chapter ([ivxl]+|the last)\\.()$",
+   "titles": true,
+   "titleLength": 400,
+   "partTitles": true,
+   "until": "^ *_?FINIS"
+  }
+ },
+ {
+  "slug": "gullivers-travels",
+  "gutenberg": [
+   829
+  ],
+  "title": "Gulliver’s Travels",
+  "author": "Jonathan Swift",
+  "year": 1726,
+  "text": {
+   "titles": true,
+   "titleLength": 900,
+   "until": "^ *FOOTNOTES:$"
+  }
+ },
+ {
+  "slug": "ivanhoe",
+  "gutenberg": [
+   82
+  ],
+  "title": "Ivanhoe",
+  "author": "Walter Scott",
+  "year": 1819,
+  "wikisource": "Ivanhoe (1820)",
+  "text": {
+   "from": "^INTRODUCTION TO IVANHOE\\.$",
+   "until": "^NOTE TO CHAPTER I\\.",
+   "chapter": "^(?:CHAPTER )?([IVXL]+|INTRODUCTION TO IVANHOE|DEDICATORY EPISTLE)\\.?()$",
+   "parts": [],
+   "strip": "(?<=[\\p{L}.,;:!?”’)])\\d{1,2}(?=\\s|$)"
+  }
+ },
+ {
+  "slug": "middlemarch",
+  "gutenberg": [
+   145
+  ],
+  "title": "Middlemarch",
+  "author": "George Eliot",
+  "year": 1871,
+  "wikisource": "Middlemarch (1871)",
+  "text": {
+   "from": "^PRELUDE\\.$",
+   "fromHit": -1,
+   "until": "^THE END",
+   "chapter": "^(?:CHAPTER (?=[IVXL]+\\.))?((?<=CHAPTER )[IVXL]+|PRELUDE|FINALE)\\.()$"
+  }
+ },
+ {
+  "slug": "bleak-house",
+  "gutenberg": [
+   1023
+  ],
+  "title": "Bleak House",
+  "author": "Charles Dickens",
+  "year": 1853,
+  "wikisource": "Bleak House (1853)",
+  "text": {
+   "titles": true
+  }
+ },
+ {
+  "slug": "our-mutual-friend",
+  "gutenberg": [
+   883
+  ],
+  "title": "Our Mutual Friend",
+  "author": "Charles Dickens",
+  "year": 1865,
+  "wikisource": "Our Mutual Friend",
+  "text": {
+   "until": "^ *POSTSCRIPT IN LIEU|^POSTSCRIPT",
+   "from": "^ *BOOK THE FIRST",
+   "fromHit": -1
+  }
+ },
+ {
+  "slug": "vanity-fair",
+  "gutenberg": [
+   599
+  ],
+  "title": "Vanity Fair",
+  "author": "William Makepeace Thackeray",
+  "year": 1848,
+  "text": {
+   "titles": true
+  }
+ },
+ {
+  "slug": "daniel-deronda",
+  "gutenberg": [
+   7469
+  ],
+  "title": "Daniel Deronda",
+  "author": "George Eliot",
+  "year": 1876,
+  "wikisource": "Daniel Deronda (First Edition)"
+ },
+ {
+  "slug": "ulysses",
+  "gutenberg": [
+   4300
+  ],
+  "title": "Ulysses",
+  "author": "James Joyce",
+  "year": 1922,
+  "wikisource": "Ulysses (1922)",
+  "text": {
+   "from": "^— I —$",
+   "fromHit": -1,
+   "until": "^Trieste-Zurich",
+   "parts": [
+    [
+     "^— I —$",
+     "Part I"
+    ],
+    [
+     "^— II —$",
+     "Part II"
+    ],
+    [
+     "^— III —$",
+     "Part III"
+    ]
+   ],
+   "chapter": "^\\[ (\\d+) \\]()$",
+   "word": "Episode",
+   "names": [
+    "Telemachus",
+    "Nestor",
+    "Proteus",
+    "Calypso",
+    "Lotus-Eaters",
+    "Hades",
+    "Aeolus",
+    "Lestrygonians",
+    "Scylla and Charybdis",
+    "Wandering Rocks",
+    "Sirens",
+    "Cyclops",
+    "Nausicaa",
+    "Oxen of the Sun",
+    "Circe",
+    "Eumaeus",
+    "Ithaca",
+    "Penelope"
+   ]
+  }
+ },
+ {
+  "slug": "swanns-way",
+  "gutenberg": [
+   7178
+  ],
+  "title": "Swann’s Way",
+  "author": "Marcel Proust",
+  "year": 1913,
+  "translator": "C. K. Scott Moncrieff",
+  "text": {
+   "from": "^OVERTURE$",
+   "fromHit": -1,
+   "until": "^ *(THE END|End of)",
+   "parts": [],
+   "chapter": "^(OVERTURE|COMBRAY|SWANN IN LOVE|PLACE-NAMES: THE NAME)()$"
+  }
+ },
+ {
+  "slug": "nostromo",
+  "gutenberg": [
+   2021
+  ],
+  "title": "Nostromo",
+  "author": "Joseph Conrad",
+  "year": 1904,
+  "wikisource": "Nostromo",
+  "text": {
+   "until": "^ *End of (the )?Project"
+  }
+ },
+ {
+  "slug": "portrait-of-a-lady",
+  "gutenberg": [
+   2833,
+   2834
+  ],
+  "title": "The Portrait of a Lady",
+  "author": "Henry James",
+  "year": 1881,
+  "wikisource": "The Portrait of a Lady (London: Macmillan & Co., 1881)",
+  "text": {
+   "parts": []
+  }
+ },
+ {
+  "slug": "ambassadors",
+  "gutenberg": [
+   432
+  ],
+  "title": "The Ambassadors",
+  "author": "Henry James",
+  "year": 1903,
+  "wikisource": "The Ambassadors (London: Methuen & Co., 1903)",
+  "text": {
+   "from": "^Book First$",
+   "fromHit": -1,
+   "part": "^(Book [A-Z][a-z]+)()$",
+   "chapter": "^([IVX]+)()$"
+  }
+ }
+]

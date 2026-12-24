@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The flat: Unopened</title>
+<meta name="description" content="One day of five smart devices, seen only as amounts of sealed traffic.">
+<link rel="stylesheet" href="/web/style.css">
+<link rel="icon" href="/web/icon.svg">
+<body>
+<nav class="top" id="nav"></nav>
+<main>
+<noscript><p class="trouble">This site plays a telephone for you and needs JavaScript for that.</p></noscript>
+<h1>When was nobody home?</h1>
+<p class="lead">Five devices in a flat talk to their makers all day, everything sealed. This is how much each of them sent, from midnight to
+midnight. Read the day.</p>
+<p>The five are a television, a voice assistant, a camera in the hall that wakes when somebody passes, a lamp beside the bed and a coffee
+machine. Which is which is yours to find out. Press the picture to read off a time. If you have pressed one of the time fields before, the time goes in there.</p>
+<div class="lanes" id="lanes"></div>
+<p id="time" class="weight" style="min-height:1.5em;margin-top:8px;font-size:1rem" aria-live="polite"></p>
+<form id="form">
+  <div class="answers">
+    <label>The camera in the hall is<select id="camera"></select></label>
+    <label>The television is<select id="tv"></select></label>
+    <label>Somebody got up at about<input type="text" inputmode="numeric" placeholder="07:30" pattern="([01]?\d|2[0-3]):[0-5]\d" title="A time such as 07:30" autocomplete="off" id="up" required></label>
+    <label>The flat was empty from about<input type="text" inputmode="numeric" placeholder="07:30" pattern="([01]?\d|2[0-3]):[0-5]\d" title="A time such as 07:30" autocomplete="off" id="gone" required></label>
+    <label>until about<input type="text" inputmode="numeric" placeholder="07:30" pattern="([01]?\d|2[0-3]):[0-5]\d" title="A time such as 07:30" autocomplete="off" id="back" required></label>
+    <label>Something else happened<select id="event"><option value="">choose</option><option value="noon">somebody was in the flat for a while at midday</option><option value="night">somebody was up in the night</option><option value="guest">a guest came in the evening and left again</option></select></label>
+  </div>
+  <div class="row" style="margin-top:16px"><button>Compare with the day</button></div>
+</form>
+<div id="end" class="paper" style="margin-top:20px" hidden></div>
+<section class="two">
+  <div><h2>What would have helped</h2>
+    <p>A device that works without its maker's computers sends nothing at all, so ask for one before you buy. A box at home that
+    passes everything on in an even stream hides the peaks from the street. A VPN mixes the five lanes into one, which is harder to read,
+    and shows them all to the company that runs it instead.</p></div>
+  <div><h2>Where this comes from</h2>
+    <p>In 2017 researchers in Princeton looked at four devices that were on sale, among them a camera and a sleep monitor, and saw from
+    the amount of traffic alone when they were used. <span class="quiet">The day above is invented by the computer after that pattern. No real flat was watched.</span></p></div>
+</section>
+<div class="row" style="margin-top:26px"><button class="plain" id="again">Another flat</button><a href="/ledger">Next: what does a payment say?</a></div>
+</main>
+<footer class="foot">What was typed here is not kept. <a href="/about">What this site can see, and where its facts come from</a></footer>
+<script src="/web/common.js"></script>
+<script src="/web/flat.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+{
+ "welcome": "A man with a yellow passport walks into a small town and nobody will let him in. That is the story, and it is a gripping one. Around it Hugo put everything else he wanted to tell you: a battle, a convent, a dialect, a king, the drains. He says so himself, and then he does it again.",
+ "carries": "The people, and Hugo’s nerve. When he comes back to them after fifty pages of something else, he knows exactly where he left you standing.",
+ "stretches": [
+  {
+   "id": "the-good-bishop",
+   "ground": "mud",
+   "name": "The good bishop",
+   "advice": "around",
+   "from": {
+    "no": 0
+   },
+   "to": {
+    "no": 13
+   },
+   "text": "You want the story and you get a bishop: his income, his furniture, his visits, his views. Fourteen chapters go by before the man on foot arrives. The bishop is good company, but nothing presses, and the last four chapters only weigh him from all sides.",
+   "miss": "Why a door that is never locked matters so much later. And a very good man who is also funny, which is rare in books.",
+   "detour": {
+    "title": "Volume I, Book First, in four chapters",
+    "text": "Read Chapter 2, where he exchanges houses, Chapter 6, about his rooms and his door, and Chapters 7 and 10. Leave out the dinner in Chapter 8, the letter in Chapter 9 and everything from Chapter 11 on. Afterwards you need to know three things: he lives poorly, he owns some silver and two candlesticks, and his door is on the latch. The story starts at Book Second."
+   },
+   "stones": [
+    {
+     "no": 1,
+     "note": "The bishop visits a crowded hospital next door and does a simple sum."
+    },
+    {
+     "no": 6,
+     "note": "He goes into the mountains, where there are robbers, and refuses an escort."
+    },
+    {
+     "no": 9,
+     "note": "He calls on an old man of the Revolution whom the whole town avoids. The best talk in this book of the novel."
+    }
+   ]
+  },
+  {
+   "id": "the-year-1817",
+   "ground": "thicket",
+   "name": "The year 1817",
+   "advice": "around",
+   "from": {
+    "no": 27
+   },
+   "to": {
+    "no": 33
+   },
+   "text": "The first chapter is a list of everything people talked about in 1817: singers, ministers, hats, scandals. Hugo does not explain one of them. Then four students and four girls go on an outing and are witty at each other for a whole day. If you know none of the names, neither does anybody else today.",
+   "miss": "A summer Sunday near Paris, with donkeys, a boat and apple tarts, and the noise of a time that thought itself important.",
+   "detour": {
+    "title": "Volume I, Book Third, Chapter 2, then Chapter 8",
+    "text": "Skip Chapter 1 whole. Read Chapter 2 for the four couples and remember one name, Fantine: for the others this is a game, for her it is not. Leave the outing and the speeches at table, Chapters 3 to 7, and go on with Chapters 8 and 9, which are short and end the day."
+   }
+  },
+  {
+   "id": "waterloo",
+   "ground": "marsh",
+   "name": "Waterloo",
+   "advice": "around",
+   "from": {
+    "no": 70
+   },
+   "to": {
+    "no": 88
+   },
+   "text": "The story stops at its most exciting point and Hugo walks across a battlefield, forty-six years late. Nineteen chapters: the farm, the mud, the generals, what Napoleon thought, what God thought. He is a great guide, but he is not in a hurry, and none of your people seem to be there.",
+   "miss": "A cavalry charge told at full gallop, and what a farmhouse looks like where thousands fought over the door.",
+   "detour": {
+    "title": "Volume II, Book First, Chapter 19",
+    "text": "Go straight to the last chapter, “The Battle-field at Night”, and there to the man who comes prowling towards midnight. Keep the two names that are spoken in the last lines; they are the reason for the whole detour. If you like battles, take Chapters 9 and 10 as well. The story goes on in Book Second."
+   },
+   "stones": [
+    {
+     "no": 78,
+     "note": "The charge of the cuirassiers, and what the plain had hidden from them."
+    },
+    {
+     "no": 88,
+     "words": "Towards midnight, a man was prowling about",
+     "note": "From here to the end: a man, a full moon, a hand. The page the story needs."
+    }
+   ]
+  },
+  {
+   "id": "the-convent",
+   "ground": "marsh",
+   "name": "Behind the convent wall",
+   "advice": "around",
+   "from": {
+    "no": 118
+   },
+   "to": {
+    "no": 136
+   },
+   "text": "You have just fled through Paris at night, out of breath, and now you get the rules of an order of nuns: clothes, hours, punishments, floor plan. After that comes a second book, in which Hugo thinks about convents and prayer as such. The first half is marsh, the second is fog.",
+   "miss": "How children manage to laugh in a house where laughing is hardly allowed.",
+   "detour": {
+    "title": "Volume II, Books Sixth and Seventh",
+    "text": "Read Chapter 4 of Book Sixth, “Gayeties”, and leave the rest, all of Book Seventh too. You need to know only this: it is a closed house, with a boarding school in it, and hardly any man may set foot there except the archbishop and the gardener. With that, go on at Book Eighth, which is quick and often comic."
+   },
+   "stones": [
+    {
+     "no": 121,
+     "note": "“Gayeties”: what the little girls in the convent said to each other."
+    },
+    {
+     "no": 126,
+     "note": "A very old lady keeps something locked in a cupboard. Nobody guesses what it is."
+    }
+   ]
+  },
+  {
+   "id": "the-street-boy",
+   "ground": "fog",
+   "name": "In praise of the street boy",
+   "advice": "around",
+   "from": {
+    "no": 146
+   },
+   "to": {
+    "no": 157
+   },
+   "text": "A new volume, and nobody you know. Twelve short chapters explain the Paris street boy: his jokes, his kingdom, his place in history. From Chapter 10 on he turns into Paris and Paris into the whole world, with a hailstorm of Latin names.",
+   "miss": "A few very good jokes, and Hugo in love with his city.",
+   "detour": {
+    "title": "Volume III, Book First, Chapter 13",
+    "text": "Read the first two chapters if you want the flavour; they are a page or two each. Then jump to Chapter 13, “Little Gavroche”, where the boy in general becomes one boy in particular, and where the story picks up its thread. You will miss nothing that is needed."
+   },
+   "stones": [
+    {
+     "no": 147,
+     "note": "His games, his rules and two or three of his best answers."
+    }
+   ]
+  },
+  {
+   "id": "the-citizen-king",
+   "ground": "fog",
+   "name": "The citizen king",
+   "advice": "around",
+   "from": {
+    "no": 222
+   },
+   "to": {
+    "no": 225
+   },
+   "text": "The last volume broke off after a wild night, and this one opens with a lecture on the July Revolution of 1830 and a portrait of King Louis Philippe, a good part of it in one single sentence. Hugo had known the man and wants to be fair. It is written for readers who had lived through it.",
+   "miss": "A portrait of a decent, clever, cautious king by somebody who disagreed with him.",
+   "detour": {
+    "title": "Volume IV, Book First, Chapter 5",
+    "text": "Leave out Chapters 1 to 4. What you need: in 1830 a revolution drove out one king and stopped half way, with another king, Louis Philippe. Many who had fought for a republic felt cheated, and by the spring of 1832 Paris is restless. In Chapter 5 you hear them whisper in the wine-shops, and in Chapter 6 you are among friends again."
+   }
+  },
+  {
+   "id": "slang",
+   "ground": "scree",
+   "name": "The language of thieves",
+   "advice": "around",
+   "from": {
+    "no": 251
+   },
+   "to": {
+    "no": 254
+   },
+   "text": "Four chapters on slang, where it comes from and what it says about misery. It slips twice under the foot: they are old French thieves’ words, and here they are explained in English. Behind the dictionary there is an angry essay about poverty.",
+   "miss": "Hugo’s conviction that a language nobody respects still has poets in it.",
+   "detour": {
+    "title": "Volume IV, Book Seventh, all of it",
+    "text": "The whole book can stay unread; no person of the story appears in it. If you would like one look, take the beginning of Chapter 3. Then go on at Book Eighth, in a garden, in spring, where people speak quite differently."
+   },
+   "stones": [
+    {
+     "no": 253,
+     "words": "who played at cards with packs of their own",
+     "note": "Playing cards painted by vagrants: here the hares roast the huntsman."
+    }
+   ]
+  },
+  {
+   "id": "riot-or-uprising",
+   "ground": "fog",
+   "name": "Riot or uprising?",
+   "advice": "on",
+   "from": {
+    "no": 265
+   },
+   "to": {
+    "no": 269
+   },
+   "text": "Everything has been moving towards one day in June 1832, and Hugo stops to define terms: what is a riot, what is an insurrection, which of them is right? The first two chapters are argument. Then the day itself begins, but in the streets at large, without the people you are waiting for.",
+   "miss": "How a great city hears shooting and goes on playing billiards, a few streets away.",
+   "detour": {
+    "title": "Volume IV, Book Tenth, from Chapter 3",
+    "text": "Leave out Chapters 1 and 2. Begin with Chapter 3, the burial of General Lamarque, a man the people loved; it is the fifth of June. Chapter 4 is a quick run through twenty streets, Chapter 5 a short and strange one about calm. Then Book Eleventh gives you back a face you know."
+   },
+   "stones": [
+    {
+     "no": 267,
+     "note": "A funeral procession, a great crowd, and the moment when it turns."
+    },
+    {
+     "no": 269,
+     "note": "Paris during a riot: the theatres open, and a wedding party is let through."
+    }
+   ]
+  },
+  {
+   "id": "the-sewers",
+   "ground": "marsh",
+   "name": "The history of the sewers",
+   "advice": "around",
+   "from": {
+    "no": 322
+   },
+   "to": {
+    "no": 327
+   },
+   "text": "At the worst possible moment Hugo leaves you hanging and calculates what Paris loses by washing its manure into the sea. Six chapters on drains: their history, their length in metres, their future. He is quite serious, and he expects you to find him ridiculous.",
+   "miss": "One brave man, who explored in the time of Napoleon what nobody had dared to enter.",
+   "detour": {
+    "title": "Volume V, Book Third",
+    "text": "Turn the pages until Book Third and do not feel guilty: you go on exactly where you were left, and what matters about those tunnels you find out there as you go. If you want one page of it, take the end of Chapter 3."
+   },
+   "stones": [
+    {
+     "no": 324,
+     "words": "One day, in 1805",
+     "note": "A minister tells Napoleon about the bravest man in his empire. Half a page."
+    }
+   ]
+  }
+ ],
+ "hills": [
+  {
+   "name": "The man on foot",
+   "at": {
+    "no": 14
+   },
+   "text": "Volume I, Book Second, Chapter 1. A stranger looks for a bed for the night. If you have been stuck with the bishop, start here."
+  },
+  {
+   "name": "A night with himself",
+   "at": {
+    "no": 56
+   },
+   "text": "Volume I, Book Seventh, Chapter 3, “A Tempest in a Skull”. A man alone in a room has until morning to decide something. Long, and you will not put it down."
+  },
+  {
+   "name": "The bucket",
+   "at": {
+    "no": 96
+   },
+   "text": "Volume II, Book Third, Chapter 5. A child is sent into the wood for water, at night, in winter. Everybody who has read this book remembers it."
+  },
+  {
+   "name": "The hole in the wall",
+   "at": {
+    "no": 204
+   },
+   "text": "Volume III, Book Eighth, Chapter 5. A young man climbs on a chest of drawers and looks into the next room. From here the volume runs to its end."
+  },
+  {
+   "name": "The elephant",
+   "at": {
+    "no": 249
+   },
+   "text": "Volume IV, Book Sixth, Chapter 2. Where a boy without a home lives in Paris, and how he receives guests."
+  },
+  {
+   "name": "Under the city",
+   "at": {
+    "no": 328
+   },
+   "text": "Volume V, Book Third. In the dark, with one question: left or right? Now you may be glad of what you know about the tunnels."
+  }
+ ]
+}
