@@ -1,0 +1,18 @@
+{
+ "name": "One Nail",
+ "kind": "people",
+ "pitch": "A small website has exactly one nail in its door, on which a neighbour may hang a note for a week for two euros, if the owner likes it.",
+ "person": "Somebody with a website about bees whose hosting costs 38 euros a year and who never wanted advertising. And a carpenter who gives away 14 planks and knows exactly where beekeepers read.",
+ "unique": "Advertising became hateful because it multiplies and spies. A single place for a single note, chosen by hand, is the opposite, and scarce enough to be read.",
+ "works": "The owner sets a small piece of code into the page. Whoever wants to hang something writes, pays and waits; the owner reads the note and nods or refuses, and then the money goes back by itself. There is a queue, a week at a time, and an empty nail if nobody comes.",
+ "monero": "It carries the idea: sums smaller than any invoice, straight from neighbour to owner, without a network in between that wants a third and an identity card.",
+ "topics": [
+  "hosting websites",
+  "cryptocurrencies",
+  "communication",
+  "social media"
+ ],
+ "exists": "Networks such as A-ads place advertisements without tracking for coins, a plug-in for WordPress sells places directly by card, and some Monero websites rent out banners by e-mail. A search found none that limits itself to a single note and to neighbours.",
+ "doubt": "Two euros a week need a neighbour every week. Many nails will be empty most of the time; it pays the hosting, not a living.",
+ "build": "A small program beside the website with the queue, the owner’s page and a watching wallet, and refunds, which need care because the sender’s address must be asked for. The till of Egg Stand and the purse of Own Rent fit in: a page could pay its own rent from its nail. Uncertain: rules for marking advertisements, which differ by country."
+}

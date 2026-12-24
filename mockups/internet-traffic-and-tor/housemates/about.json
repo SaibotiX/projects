@@ -1,0 +1,18 @@
+{
+ "name": "Housemates",
+ "kind": "people",
+ "pitch": "The things in your flat write to strangers all day; here they do it in front of you, in one group chat, and what you answer is what they must do.",
+ "person": "Someone with a new television, a vacuum robot and a baby camera who has a bad feeling about them but would never open a router page. They look in after dinner, and again on the morning when the camera spoke at 03:12.",
+ "unique": "A firewall you operate by answering. Every device speaks for itself and says who it wrote to and how much; “Not to them any more” is the rule, and the device then tells you what still works. A nameless device is found by a game of hot and cold with the plugs.",
+ "works": "A small program on the router or a small computer beside it sees who each message is for, its size and its time, never what is in it. Known patterns become sentences, and guesses are called guesses. Everything stays in the flat.",
+ "monero": "The chat is free. The address book, which says who is behind an address and what breaks if you forbid it, costs a small sum a year in Monero, so that no list of the things in your home carries your name.",
+ "topics": [
+  "internet traffic",
+  "chats of every kind",
+  "security",
+  "servers"
+ ],
+ "exists": "IoT Inspector (Princeton), Pi-hole and Firewalla show the same traffic as lists and charts, and Firewalla has an AI that explains alarms. A search found none in which the devices are members of a chat and an answer becomes the rule.",
+ "doubt": "The joke could wear off after a week. It then has to be good at staying silent and speaking up only when something is new, as the camera does.",
+ "build": "A DNS and traffic watcher for one small computer, a set of sentence patterns, and the address book. Uncertain: how to see all traffic in homes whose router cannot be changed, and how often the guess about a device is right."
+}

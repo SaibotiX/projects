@@ -1,0 +1,18 @@
+{
+ "name": "Postcard From the Backup",
+ "kind": "people",
+ "pitch": "Every Sunday your backup really fetches one file back, chosen by lot, and the file writes you a postcard about how the journey was.",
+ "person": "Somebody who set up a backup three years ago and has had a slightly bad feeling since. On Sunday with the coffee there is a dog by the sea from 2016, and with it the certainty that the backup works.",
+ "unique": "Checks of backups end in a green tick that nobody reads. Here the proof is something you want to look at, and a torn postcard shows you a dying disk while two whole copies still exist.",
+ "works": "It sits on top of common backup programs. It draws a file, restores it fully from one of the places, compares it with the original and makes the card on your own computer. The text only says what is known: where from, how long, what the picture shows. In silence it checks some hundred more files.",
+ "monero": "Free with your own places. A locked box in a stranger’s cellar as the third place costs a small sum a month in Monero, so the box does not know whose it is.",
+ "topics": [
+  "servers",
+  "security",
+  "cryptography",
+  "hosting websites"
+ ],
+ "exists": "Programs such as restic can check a part of a backup, and careful people let a timer restore random files and send an alarm. Photo services show “on this day”. A search found nobody who joins the two and makes the proof itself something to look forward to.",
+ "doubt": "A drawn file can be embarrassing or sad. Folders must be easy to exclude, and it needs a button “never this one again”.",
+ "build": "Links to two or three backup programs, the draw, the comparison, the cards and the page about a fire. A small helper that says in words what is in a picture can run at home and is not required. Uncertain: old backups whose originals are gone, with which there is nothing to compare."
+}

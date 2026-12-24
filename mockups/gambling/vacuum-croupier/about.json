@@ -1,0 +1,16 @@
+{
+ "name": "The Vacuum Is the Croupier",
+ "kind": "people",
+ "pitch": "The robot vacuum bumbles through the flat every evening anyway; the family bets on where it stands when the bell rings, at odds that come from its own earlier runs.",
+ "person": "A family or a shared flat after supper, who play for beans, peppermints or who has to take the rubbish down.",
+ "unique": "The flat is the roulette table, and the odds are measured, not made up. Whoever moves an armchair beforehand knows more than the board, and that turns pure luck into a small game of cunning.",
+ "works": "The program collects where the robot was at a random moment of each run, and works out what each field must pay so that nobody has an advantage. In the evening it draws a secret time for the bell. The sketch really calculates 200 runs of a robot driving at random.",
+ "monero": "not used; it is played for beans on purpose",
+ "topics": [
+  "gambling",
+  "programming"
+ ],
+ "exists": "Families guess whether the robot will get stuck, a bet with a robot on a pool table is told in a forum, and cow pat bingo is an old village custom. Valetudo gives some robots’ position in the home network. Searches found no game with odds from the robot’s own runs.",
+ "doubt": "Modern robots drive in neat lanes, and then a good memory soon wins every evening. Old ones that drive at random do not know where they are. And the fun may last three evenings.",
+ "build": "A small program beside Valetudo, or for old robots a phone on a shelf that follows the robot by camera. To be tried first: how predictable a tidy robot really is when only the bell is random. The map of a flat is private and must not leave it."
+}

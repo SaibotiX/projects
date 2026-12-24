@@ -1,0 +1,18 @@
+{
+ "name": "Against the Light",
+ "kind": "people",
+ "pitch": "A secret is cut into two noisy pictures: one comes as a postcard, the other to the phone, and only when the card lies on the shining screen does the sentence appear.",
+ "person": "Somebody who wants to tell a friend where the key lies, or the name of the child before anybody else hears it, and enjoys it when a letter has to be solved by hand.",
+ "unique": "Locking and unlocking happens in front of one’s eyes, without a password and without a program that opens anything. The phone serves merely as a lamp, so nobody needs transparent film.",
+ "works": "Every dot becomes four small ones, two of them black, drawn by lot. On the second half they are the same where paper is to remain and opposite where a letter stands. On top of each other the first give grey and the second black. The sketch really calculates that, with your own sentence.",
+ "monero": "not used; the recovery words of a wallet would be one thing to cut in two",
+ "topics": [
+  "cryptography",
+  "communication",
+  "security",
+  "chats of every kind"
+ ],
+ "exists": "The method is by Naor and Shamir, 1994, and there are free programs that make two sheets for printing, also for QR codes (Overlay QR Shares). Searches found nothing that sends one half by post and uses the phone as the light under it.",
+ "doubt": "Paper scatters light, and the dots of the card must meet those of the screen to a fraction of a millimetre; perhaps they must be much coarser than here, and then only a short word fits. Whoever writes on the page has to trust that it forgets the sentence.",
+ "build": "The arithmetic is done in the sketch. What is missing is the real thing: a card from an ordinary printer on three different phones, with marks for lining up and a slider for the exact size. That can be tried in one evening and decides everything. After that a page that works without internet is enough."
+}

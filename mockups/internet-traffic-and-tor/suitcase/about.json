@@ -1,0 +1,19 @@
+{
+ "name": "Suitcase",
+ "kind": "people",
+ "pitch": "Your computer at home packs the part of the internet you would open anyway; without signal you browse as always, and what is missing goes on a list for the next four minutes of wifi.",
+ "person": "Somebody who leaves tomorrow for a hut, a ship or a long train through tunnels. They pack in the evening, and use it again on every journey, and on the day the line at home is dead.",
+ "unique": "Tools that save pages keep what you have already read. This packs what you will want to read, from your own habits, lets you follow links as if nothing were wrong, and turns every missing page into a line on a shopping list.",
+ "works": "A program on your own computer reads your browser history, suggests what to pack and fetches it with the links behind it. On the journey a small helper in the browser serves the packed pages and keeps the list and your letters. At the first signal it works through the list, small and urgent things first.",
+ "monero": "Free with a computer at home. Without one, a packer does the work for well under one euro a suitcase, paid with Monero and called through Tor, so that nobody learns what you read.",
+ "topics": [
+  "internet traffic",
+  "browsing safely",
+  "servers",
+  "reading",
+  "e-readers"
+ ],
+ "exists": "WWWOFFLE did something like it in the days of telephone modems and has rested since 2016. Hoardy-Web and ArchiveBox keep what you have seen, Kiwix offers whole encyclopedias. A search found nothing that packs ahead and lets you go on browsing with a list.",
+ "doubt": "Many websites today are programs that do not run without their server. It must show honestly before the journey which pages will work, and pack the text at least.",
+ "build": "A packer that loads pages like a browser and stores them, a browser add-on for the journey, and the list. Uncertain: how many of a person’s ten favourite websites survive the packing; a trial with real habits is the first step."
+}

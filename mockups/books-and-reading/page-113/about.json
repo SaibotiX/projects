@@ -1,0 +1,17 @@
+{
+ "name": "Page 113 Is Missing",
+ "kind": "people",
+ "pitch": "A second-hand book has a hole in the best scene; somewhere the same edition stands on a stranger’s shelf, and they photograph the missing leaf for you to print and glue in.",
+ "person": "Somebody with a book for one euro from the flea market that stops at page 112. And somebody with the same book between two cookery books, who can make a stranger happy in two minutes.",
+ "unique": "Whether a leaf belongs to the same edition is proved by the sentences themselves: the last word before the hole and the first one after it must run on. And the book carries a foreign leaf from then on, with its origin on the edge.",
+ "works": "You photograph the pages before and after the hole and the title page. Others see what is wanted and look on their shelves. The program straightens their photos, checks both joints and makes a leaf in the size of the book, front and back, for the printer.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "reading",
+  "communication"
+ ],
+ "exists": "Libraries order the same edition from each other and copy missing leaves, and volunteers who digitise old books keep a list of “Missing Page Finders”. For jigsaw pieces there are exchange groups. Searches found nothing of the kind for ordinary readers.",
+ "doubt": "The right book must stand on the shelf of somebody who happens to look in, so it needs many people or much patience. And a cheap book is often bought again for less than the trouble.",
+ "build": "A page with requests, straightening photos, reading the joints and a print sheet in the right size. The law on copying single pages differs from country to country and must be checked first; it would be safest to begin only with books whose protection has run out. For those a scan often exists already, and the program should look there before it asks people."
+}

@@ -1,0 +1,17 @@
+{
+ "name": "The Matchbox Library",
+ "kind": "people",
+ "pitch": "Each e-book moves into a matchbox with a printed label; take a box from the shelf, lay it on the stand, and the e-reader opens that very book on the page where you stopped.",
+ "person": "Somebody with two hundred e-books they have forgotten. And somebody of eighty-seven who finds no way through menus but can take a box from a shelf.",
+ "unique": "E-books get back what they lost: a place in the room, a cover one sees, and an order one can touch. The box is choice, bookmark and gift at once.",
+ "works": "On the underside there is a small square with the name of the book. In the stand lies an old phone looking upwards; it reads the square and tells the e-reader over the home wifi what to open. The page is remembered by the e-reader as always. Labels are made on a page that prints them to size.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "books",
+  "reading"
+ ],
+ "exists": "For films, records and audio books many people have built shelves with cards or tags, and the Toniebox has figures for children. A university library in Florida put cards next to its books that open e-books on a phone. Tiny covers for dolls’ houses are sold in sheets. Searches found none that opens a book on an e-reader.",
+ "doubt": "Two hundred boxes are an evening too many; most people would make ten and leave it at that. Whoever reads one book after the other needs no shelf, and in bed no stand.",
+ "build": "The page for the labels is quickly made. An add-on for KOReader must open a book by name on request; reading a square with an old phone is well tried. To be tested: whether the phone sees well enough at a few centimetres, or whether the stand has to be deeper. For e-readers with a chip reader a sticker would do."
+}

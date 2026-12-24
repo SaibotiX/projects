@@ -1,0 +1,17 @@
+{
+ "name": "Hands Under the Blanket",
+ "kind": "people",
+ "pitch": "You click your tongue, an old phone on the bedside table hears it, and the e-reader turns the page, so that both hands can stay under the blanket.",
+ "person": "Somebody who reads in bed in January. And somebody who can never use their hands for it and would still like to read alone.",
+ "unique": "It needs no new device and no words: one click is enough, two mean back. And a snore means that it remembers the page and turns the light down.",
+ "works": "The phone listens only for short, hard sounds and measures how long each lasts. After a click it calls “next page” over the home wifi; KOReader already has a door for that. Nothing is recorded, nothing leaves the room. In the sketch the sounds are drawn, but the recogniser really decides.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "reading",
+  "programming"
+ ],
+ "exists": "There are remote controls and rings for turning pages, for about 16 dollars and up, apps that react to spoken words, and iPhones are said to be able to turn pages of their own books by a tongue click. For KOReader there are remote controls by phone, but searches found none that listens.",
+ "doubt": "A remote control for 16 dollars does the same without a sound, and whoever lies beside you hears the clicking for two hours. Real bedrooms are louder than drawn ones.",
+ "build": "One of the smallest things here: a page or small app for the old phone and the existing call in KOReader, without a password only in one’s own network. What decides is an evening with real sounds: rain, a clock, a second person, a cat. Browsers let a page listen only over a secure address, so an app may be the simpler way."
+}

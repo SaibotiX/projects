@@ -1,0 +1,18 @@
+{
+ "name": "Over the Fence",
+ "kind": "people",
+ "pitch": "Two neighbours with different providers agree once; when the internet of one is dead, the other’s passes a little across by itself, until both have enough again.",
+ "person": "Somebody who works at home and was thrown out of a call three times this autumn, while next door the television went on playing. They set it up on a Saturday with the neighbours and forget it until it helps.",
+ "unique": "Neighbours could give each other their wifi password today, and nobody does it in the moment it is needed. This makes it an agreement: automatic, with a limit, without looking into each other’s windows, and with a slate that shows who owes whom a cake.",
+ "works": "A small box in each house knocks at its own line. If that falls silent, it borrows over the neighbour’s wifi, up to the agreed share. What is borrowed travels locked and comes out at a third place, so that the lender can neither read it nor be held to account for it.",
+ "monero": "not used",
+ "topics": [
+  "internet traffic",
+  "communication",
+  "servers",
+  "internet protocols"
+ ],
+ "exists": "Community networks such as the one in Red Hook connect whole quarters, companies hold patents on shared wifi, and good routers can switch to a second line. A search found no product with which two households become each other’s second line.",
+ "doubt": "Some providers forbid sharing a line, and it needs a neighbour with another provider within reach. Who has a phone with plenty of data has a spare line already.",
+ "build": "A program for routers with OpenWrt or two small boxes, the knocking, the switch, the limit and the locked pipe to a place where it comes out. Could share the knocking with Who Killed the Internet. Uncertain: who runs the third place, and how well wifi gets through two house walls."
+}

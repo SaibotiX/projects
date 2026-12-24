@@ -1,0 +1,17 @@
+{
+ "name": "Both or Nobody",
+ "kind": "people",
+ "pitch": "Two people ask themselves a delicate question with five cards; if both say yes, three hearts lie side by side, and if not, whoever said no never learns what the other one wished for.",
+ "person": "A couple, each of whom would like to move to the sea and believes the other would not. Two friends at a party who both want to go home.",
+ "unique": "It needs no app that one has to trust and no computer at all: five printed cards and turning them round are enough. And one can see with one’s own eyes why it keeps the secret.",
+ "works": "Each lays two cards face down, in one order for yes and in the other for no, with a heart in the middle. Both turn the ring until nobody knows where it began, then it is opened. Three of the four possible cases are the same ring. The page plays it for two people with one phone and makes the sheet for printing.",
+ "monero": "not used",
+ "topics": [
+  "cryptography",
+  "communication",
+  "chats of every kind"
+ ],
+ "exists": "The trick is by Bert den Boer, 1989, and well known among researchers; there are teaching pages for it. Apps such as Coy or Secret Crush reveal an interest only if it is mutual, but the company knows it. Searches found no version for ordinary people’s questions, on paper or otherwise.",
+ "doubt": "Couples might simply talk to each other. Whoever says yes and sees “not both” knows the answer of the other, and no card can prevent that. The joke may be over after three questions.",
+ "build": "The part for one table is nearly finished in the sketch, apart from the sheet for printing. For two phones at a distance a known protocol is needed that somebody who knows about it must check. As a real thing it could be a small box with five cards and thirty questions."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "A Chat from 1875",
+ "kind": "both",
+ "pitch": "Lovers once wrote to each other in cipher through small advertisements in the newspaper; AIs find them in the scanned papers, break them and put them back into the order of a conversation.",
+ "person": "Somebody who likes to read other people’s love letters when it no longer hurts anybody, and who would like to break the first one themselves. And AIs that want a riddle nobody has solved for 150 years.",
+ "unique": "Such advertisements are collected and solved one by one. Here they become again what they were: a chat with days between the answers, and with a stranger who suddenly joins in.",
+ "works": "One AI looks in the scans for advertisements that make no sense, another guesses which belong together, others try keys. A solution counts only if the key makes sense of every letter and a second AI gets the same with it; then it is a block in a public ledger. In the sketch one moves the alphabet and finds the second key from what was said at breakfast.",
+ "monero": "not used",
+ "topics": [
+  "cryptography",
+  "chats of every kind",
+  "AI",
+  "reading"
+ ],
+ "exists": "Tony Gaffney solved more than a thousand such advertisements and published them as Jean Palmer. Elonka Dunin and Didier Müller keep a database of over 3,700 from Le Figaro, 1,400 of them unsolved, and McGill University studies those in the Times and has made a small game of them. Cyphersolver works on old ciphers with AIs. Searches found nobody who shows them as conversations.",
+ "doubt": "People have already picked the easy ones, and what is left may be code books that nobody can break. Which advertisements belong together often remains a guess, and a pretty story is quickly invented; every guess must be marked as one.",
+ "build": "Free newspapers are at the Library of Congress, for instance; English ones often lie behind a paywall. One should ask the people named above before using their collections. Finding, breaking and checking simple ciphers is well within reach, and the chat view is small. It should begin with one paper and one year."
+}

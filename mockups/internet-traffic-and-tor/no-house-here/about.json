@@ -1,0 +1,18 @@
+{
+ "name": "No House Here",
+ "kind": "people",
+ "pitch": "Reach the computer in your home from anywhere and cut keys for others, room by room; whoever has no key does not find a locked door, but no house at all.",
+ "person": "Somebody with photos, films and the heating on a small computer at home, who flies away tomorrow while a neighbour feeds the cat. They cut a key for two rooms until 4 January.",
+ "unique": "Every other way of sharing puts a door on the internet and hopes that it holds, or puts a company in between. An onion service with keys answers strangers exactly like an address that never existed. Nobody has yet made that usable for people: a rack of keys, and a button to look at your house through somebody else’s eyes.",
+ "works": "Each room, such as photos or heating, is an onion service of its own on the computer at home, with its own list of keys. A key is a printed square that opens in Tor Browser. Taking a key back removes it from the lists, and for that person the house is gone.",
+ "monero": "The house is free. A “porter” that takes in sealed letters while your computer sleeps costs a small sum a month in Monero, because it should know neither your name nor where you live.",
+ "topics": [
+  "hidden services",
+  "internet protocols like Tor",
+  "servers",
+  "security"
+ ],
+ "exists": "Tor has offered such keys for years, for people who edit files by hand. OnionShare shares single folders with a key, Tailscale and similar services connect devices through a company account. A search found no tool with keys per person and room for a home.",
+ "doubt": "Guests must install Tor Browser and it is slower than the open web. For films that may be too slow; photos, lists and the heating are fine.",
+ "build": "A program for a small home computer that manages the onion services, the keys and simple pages for six kinds of rooms. Uncertain: how smoothly a key opens on a telephone, above all on an iPhone, and how quickly a key that was taken back stops working."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Two Halves",
+ "kind": "people",
+ "pitch": "Old phones kept mostly the messages they received; plug in both phones of a couple, and after more than twenty years the two halves tell the conversation together.",
+ "person": "A couple, or two sisters, who find their phones of 2004 in the drawer while clearing out. They charge them for an evening and in the end print two small booklets.",
+ "unique": "There are programs that copy messages from one old phone. That the other half lies in another drawer, and that only both together make a story, nobody seems to have thought of.",
+ "works": "A program on the computer talks to both phones by cable, reads what they received and sorts it by time and number. Gaps stay visible. Only when both have said yes on their own side are the halves joined, and each can take messages out before. In the end there is a booklet to print.",
+ "monero": "not used",
+ "topics": [
+  "chats of every kind",
+  "communication",
+  "programming",
+  "reading"
+ ],
+ "exists": "Gammu and its window Wammu can save messages from many old phones, NbuExplorer opens old backups from Nokia, and services print WhatsApp chats as books. A search found nothing that joins the halves of two phones.",
+ "doubt": "Many of these phones no longer start, their clocks were often wrong, and no one has the cable any more. Whoever has separated may not want to find it.",
+ "build": "Gammu speaks with some hundreds of models already; on top come the joining by time with wrong clocks, the two consents, the taking-out and the booklet. Works Again could teach further phones to talk, and Old Disk the old backups. Uncertain: how many phones one can still charge; swollen batteries must not be, and it has to say so first."
+}

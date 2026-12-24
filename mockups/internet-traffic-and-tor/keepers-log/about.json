@@ -1,0 +1,18 @@
+{
+ "name": "Keeper’s Log",
+ "kind": "people",
+ "pitch": "If a small computer at home carries a little of Tor or a copy of the Monero book, it is a lighthouse; every evening its keeper writes in plain words what it was good for.",
+ "person": "Somebody who set up a relay out of conviction and has looked at curves since. They read the log before going to bed, and that is why the relay is still running a year later.",
+ "unique": "Panels for relays show traffic and processor load. Nobody tells the volunteers what they are there for, what they cannot know on principle, or what would happen if they stopped. Here that is the whole content.",
+ "works": "It sits beside a Tor relay, a Monero node or both, reads only the sums they show anyway and turns them into a short text a day. It points out when a new version closes a gap, and turns the relay down while the own line is needed. It never shows single connections.",
+ "monero": "A Monero node is one of the two things it cares for. Whoever likes can leave an address for the power bill in the log. The program costs nothing.",
+ "topics": [
+  "internet protocols like Tor",
+  "cryptocurrencies",
+  "servers",
+  "internet traffic"
+ ],
+ "exists": "Nyx and Tor Relay Panel show a relay in numbers, Tor Metrics shows it to everybody, and dashboards exist for Monero nodes. A search found nothing that explains to a volunteer in words what the day was good for.",
+ "doubt": "The texts could repeat themselves after two weeks. The keeper must be able to say “nothing new” in one line, and save the long entries for days on which something happens.",
+ "build": "Readers for the control port of Tor and for the Monero node, a stock of sentences with rules for when they apply, the picture and the care for updates. A private Tor network and a private chain are already here for trying it. Uncertain: which sums may be shown without helping anybody who watches the network."
+}

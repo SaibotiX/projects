@@ -1,0 +1,17 @@
+{
+ "name": "Egg Stand",
+ "kind": "people",
+ "pitch": "An old e-reader on the post of a farm stand becomes the till: people choose, pay with their phone, the screen says thank you, and there is nothing at the gate worth stealing.",
+ "person": "Somebody who sells eggs, honey or cut flowers by the road and has lost the tin with the coins for the third time. Also a hut with drinks on a hiking path, or a shelf of second-hand books.",
+ "unique": "Tills are made for shops with a person behind them. This one stands alone in the field, uses a device that lies in many drawers, runs for weeks on a battery and can be read in the sun. Whoever steals it has stolen an old e-reader.",
+ "works": "A page in the e-reader’s own browser shows goods and prices from a small program in the house. That program knows only how to see payments arrive, not how to spend them. When one arrives, the screen says so and the shelf count goes down.",
+ "monero": "It carries the idea: small sums without bank, monthly fee or account, no money at the gate, and nobody can read on the internet what the farm earns. A hosted watcher for people without a computer of their own costs a small sum a month.",
+ "topics": [
+  "cryptocurrencies",
+  "e-readers",
+  "servers"
+ ],
+ "exists": "There are free Monero tills such as XMRpos and Monero Merchant, for a phone or tablet with a cashier. A search found none for an e-reader and none for a stand without a person.",
+ "doubt": "Few people who stop for eggs have Monero. The tin would have to stay beside it for a while, or the first stands stand where such people are.",
+ "build": "The program for the house with the watching wallet, and pages so simple that the browsers of old Kindles, Kobos and Tolinos show them. It can be tried in full with worthless coins. Uncertain: wifi at the gate, and which old e-readers keep a page open for days."
+}

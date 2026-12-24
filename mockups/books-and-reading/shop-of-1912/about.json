@@ -1,0 +1,17 @@
+{
+ "name": "The Shop of 1912",
+ "kind": "both",
+ "pitch": "AIs read a scanned mail-order catalogue of 1912 item by item, and then it is a shop again, in which one looks for things, fills the basket, reckons the freight and sees how long one would have worked for it.",
+ "person": "Somebody who is writing a story and needs to know what a hat cost. A class. And somebody who only wants to stroll past the shop windows in the evening and orders a house by mistake.",
+ "unique": "The catalogues exist as pictures that one leafs through. Nobody has made them into something one can use as it was meant: search, order, add up.",
+ "works": "Each item is one piece of work: cut out, read number, text, weight and price. Two AIs read it without knowing of each other, and doubtful figures are looked for in the next catalogue. What agrees becomes a block in a public ledger with the detail of the page. For people it becomes a shop, in which nothing is really sold.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "AI",
+  "reading"
+ ],
+ "exists": "The Sears catalogue of spring 1912, over 1,200 pages, is on the Internet Archive, and others are at HathiTrust; blogs show single pages. A search found neither a shop made from them nor a table of the goods and prices.",
+ "doubt": "After an evening one has strolled enough. Old catalogues also sold revolvers and patent medicines and spoke of people in ways that hurt; that must be handled, and it should not be hidden.",
+ "build": "One would begin with one department of one catalogue, about 300 items. Reading such print is well within reach for AIs, the small prices are the difficulty. In the USA everything before 1931 is free. Freight and wages in the sketch are rough and need real sources. Together with The Next Train in 1910 it could tell when the stove arrives."
+}

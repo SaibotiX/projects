@@ -1,0 +1,19 @@
+{
+ "name": "Once Round",
+ "kind": "people",
+ "pitch": "An old e-reader travels by post from stranger to stranger; each writes in the margins, leaves a book and sends it on, and it shows the next address through the window of its envelope by itself.",
+ "person": "Somebody with an e-reader in the drawer and a wish for post that is not a bill. And four others who find a thick envelope in the letterbox.",
+ "unique": "The device is its own label: the picture stays without electricity, and the next address is unlocked only when one has finished. So nobody ever learns more than the one address they need.",
+ "works": "Five people sign up for a round. Their addresses lie locked in the device, each for the stop before. On the way there is no network; books, remarks and route all travel inside. When it is home, all addresses are wiped, and everybody may fetch the shelf with the remarks.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "books",
+  "reading",
+  "communication",
+  "cryptography"
+ ],
+ "exists": "BookCrossing has sent paper books into the world since 2001, and there are travelling journals that go round a circle by post. Changeable e-ink labels exist for parcels, for instance on THE BOX by LivingPackets. Searches found no travelling e-reader and no label that knows only the next stop.",
+ "doubt": "One person who lets it lie ends the round. Postal rules for devices with batteries differ, and the US post takes no used devices abroad at all, so many rounds would have to stay within a country or the EU. Postage five times costs more than the e-reader is worth.",
+ "build": "An add-on for KOReader with margin notes, a shelf and the locked addresses, and a small page for signing up. How the next address is unlocked without a network must be thought through carefully, for instance with a code that the next person has sent to the one before. A first round among five acquaintances would show nearly everything."
+}

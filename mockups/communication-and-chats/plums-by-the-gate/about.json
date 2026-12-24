@@ -1,0 +1,18 @@
+{
+ "name": "Plums by the Gate",
+ "kind": "people",
+ "pitch": "An old router at the window carries your note as its network name, so that every phone in the street shows “Plums by the gate, take some”, and whoever joins can answer.",
+ "person": "Somebody with too many plums, a found cat or a pot of soup, who does not want to join a neighbourhood network with a real name for that. And everybody who is walking past looking at their phone anyway.",
+ "unique": "The name of the network is the note, joining it is the answer, and after that the note changes by itself: six bags, five bags, all gone. No app, no account, no internet.",
+ "works": "The router runs free software and is connected to nothing. The household writes 32 characters on a page of its own; whoever joins sees one page with one or two buttons. Names that sound like a login, a bank or free wifi are refused, and phones passing by are not recorded.",
+ "monero": "not used",
+ "topics": [
+  "communication",
+  "internet traffic",
+  "hosting websites",
+  "social media"
+ ],
+ "exists": "People have teased neighbours with network names for years. “Love Your Wifi” and the artwork “Hotspot Poets” send sentences as network names, Neighbornode and PirateBox had a board behind a hotspot. Searches found none in which the name is the note and follows the answers.",
+ "doubt": "People are rightly told not to join unknown open networks, and this asks for exactly that. Reading alone works without joining, and the page never asks for anything, but the habit remains a real objection. Phones also grumble when a network has no internet.",
+ "build": "A small package for OpenWrt with a page for the household and one for the street. To be tried on real phones: how fast a changed name appears in the list, and whether the page opens by itself. How far it reaches depends on the window."
+}

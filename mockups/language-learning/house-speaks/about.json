@@ -1,0 +1,18 @@
+{
+ "name": "The House Speaks Portuguese",
+ "kind": "people",
+ "pitch": "Your flat speaks the language you are learning at the very moment something happens: the kettle boils, and the kitchen says so in Portuguese.",
+ "person": "Somebody who has given up three language apps and has a holiday or a mother-in-law in Porto in half a year. They do nothing for it but live; after fourteen weeks they argue with the washing machine.",
+ "unique": "Courses take words out of life and put them on cards. Here the sentence comes together with the thing, the smell and the need to answer, and the house grows with you: at first it states, then it asks, then it gets cheeky.",
+ "works": "The small computer at home notices what happens anyway: devices that wake up, your phone in the wifi, the weather. It picks a sentence that fits the event and your week, and an old phone on the shelf says it, at most twelve times a day. No microphone listens.",
+ "monero": "Three weeks are free. The whole language, spoken by one person, costs about six euros once in Monero, and half goes to the speaker. The idea does not depend on it.",
+ "topics": [
+  "language learning",
+  "communication",
+  "internet traffic",
+  "servers"
+ ],
+ "exists": "Researchers tried something like it in 2007 with a couple in a home full of sensors, who found it acceptable for four weeks. Home Assistant can say sentences at events if one builds it. A search found no product, and no course that grows with the weeks.",
+ "doubt": "What amuses in week two can annoy in week five. Silence has to be its strongest feature. Reading and writing it does not teach.",
+ "build": "The events come from the same watcher as Housemates or from Home Assistant. Then some forty events with three levels each and two answers, written and spoken by a native: about 600 short recordings a language. Uncertain: how reliably devices without a chip, such as a kettle, can be noticed; a plug that measures power helps."
+}

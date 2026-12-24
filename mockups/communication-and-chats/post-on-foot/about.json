@@ -1,0 +1,18 @@
+{
+ "name": "Post on Foot",
+ "kind": "people",
+ "pitch": "Where there is no signal, people carry the post: whoever walks up to the mountain hut takes locked letters along in their phone, without being able to read them, and brings the answers down.",
+ "person": "A hut-keeper at 2,480 metres who orders bread and needs the storm warning. A hiker who scans a yellow sheet at the lower station out of curiosity and gets soup for it.",
+ "unique": "Everybody who goes to a place without internet carries a machine in their pocket that could bring it there. Nobody had to be asked to do something they were not going to do anyway.",
+ "works": "A square on paper gives the phone the letters for one place, locked, three times over with different people. At the hut a small wifi takes them in and hands out the answers. In the valley the phone passes them on. Double ones are noticed, lost ones go again.",
+ "monero": "not used; soup",
+ "topics": [
+  "communication",
+  "internet protocols",
+  "cryptography",
+  "chats of every kind"
+ ],
+ "exists": "DakNet brought mail to Indian villages by bus from 2003, and research projects in the Arctic and in Taiwan let hikers and snowmobiles carry messages. NNCP does it for experts. A search found nothing that a hut-keeper and a stranger could simply use.",
+ "doubt": "Satellite phones and small satellite dishes are getting cheap, and many huts have them already. It fits where that is too dear or too thirsty for power, and where the mast has just fallen down.",
+ "build": "A page that keeps letters in the phone’s browser without an app, a small box with wifi for the hut and one for the valley, the locks and the acknowledgements. It can be tried with two laptops and a walk. Uncertain: whether phones let a page keep and hand over data without an app; if not, it needs one."
+}

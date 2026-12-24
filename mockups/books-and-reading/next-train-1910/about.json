@@ -1,0 +1,17 @@
+{
+ "name": "The Next Train in 1910",
+ "kind": "both",
+ "pitch": "AIs read the scanned railway timetables of 1910 page by page, and after that people can look up a connection in them as they do today, with change, wait and refreshment room.",
+ "person": "Somebody who is reading an old novel and wonders whether she could have been at the sea by noon. Somebody who writes one. And somebody whose grandfather travelled to the ship.",
+ "unique": "Old timetables exist as pictures, and single lines as tables, but nobody can ask them for a journey. And a timetable checks itself: times must run forwards, and many trains stand on two pages.",
+ "works": "Each page is one piece of work. One AI reads it, a second checks whether the times are possible, and a third looks for the same train elsewhere in the book. If everything fits, the page becomes a block in a public ledger. People choose from, to and a time; the sketch really looks up its connections, in an invented railway.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "AI",
+  "reading"
+ ],
+ "exists": "Bradshaw’s guide of 1910 is freely scanned, among others at HathiTrust. The UK Data Service holds the weekday trains of 1910 on 50 important routes, and Timetable World collects old timetables but says itself that it is no journey planner. Searches found none for that time.",
+ "doubt": "It is a plaything for few people, though these would love it. Tiny figures in bad scans are the hardest thing for reading programs, and one wrong 3 sends somebody to the wrong ship.",
+ "build": "About 1,300 pages with several kinds of tables, footnotes and signs. One should begin with one county and compare it with the data that already exists, whose terms of use must be read first. Looking up connections is well known and small. Later other countries and years could follow, because the same signs appear everywhere."
+}

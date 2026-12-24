@@ -1,0 +1,18 @@
+{
+ "name": "What Is on the Old Disk",
+ "kind": "people",
+ "pitch": "Plug in the disk from the drawer and it becomes an attic: with a torch you find only what exists nowhere else, carry it down, and then the disk may go at last.",
+ "person": "Somebody with five old disks in a drawer that they neither look through nor throw away. A rainy Sunday is enough for the first; the other four are a reason to come back.",
+ "unique": "Tools for old disks list files or rescue deleted ones. This one first clears away everything you already have, so that a few boxes are left of 212,000 files, and it knows what they are: letters of a dead mail program, a saved game, a forgotten purse.",
+ "works": "It reads the disk without changing it and compares it with your computer and your backup. What remains is sorted into boxes by known kinds of files, and other people’s things are named but not opened. What you carry down is copied and compared before the disk is wiped.",
+ "monero": "The program is free. Workshops that open dead disks can be paid in Monero and get the disk with a number instead of a name. Forgotten purses, also of Monero, are among the things it finds.",
+ "topics": [
+  "cryptocurrencies",
+  "security",
+  "reading",
+  "programming"
+ ],
+ "exists": "Drive Browser and others search old disks for photos, PhotoRec rescues deleted files, and services offer to open lost wallets. A search found none that shows only what is unique and leads to a disk you can give away.",
+ "doubt": "The attic can hurt: letters of the dead, pictures of people who left. It should ask gently, and “later” must be a good answer.",
+ "build": "A program for Linux and Windows that reads old file systems, compares, and recognises some forty kinds of files. Runs Again could open the old games and programs. Uncertain: dying disks, for which every reading may be the last; it must notice that early and copy first."
+}

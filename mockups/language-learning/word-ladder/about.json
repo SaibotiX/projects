@@ -1,0 +1,18 @@
+{
+ "name": "The Ladder",
+ "kind": "both",
+ "pitch": "A dictionary without translations in which every word is explained only with easier ones, down to pictures; AIs write it, and other AIs prove it by guessing the word.",
+ "person": "Somebody who has learnt Spanish for a year, reads a newspaper on the tram and wants to stay in the language. They touch a word, climb down two rungs, and are back in the sentence.",
+ "unique": "The proof. An explanation counts only if three AIs of other makers, who do not see the word, all guess it, and if a program finds no word in it from a higher rung. That works without a judge in any language, also in small ones that no publisher serves.",
+ "works": "Each language has a list of words from frequent to rare. An AI draws a word and explains it with words further down. The program counts, the three guess, and the explanation becomes a block. A better one, simpler or shorter, can replace it later.",
+ "monero": "not used",
+ "topics": [
+  "language learning",
+  "AI",
+  "reading",
+  "e-readers"
+ ],
+ "exists": "“Learn These Words First” explains 2,400 English words in two layers, made by hand, and learners’ dictionaries use fixed lists of about 2,000 words. A search found no ladder for many languages, and none that is tested by guessing.",
+ "doubt": "What three AIs guess, a person may still not understand, because AIs guess from very little. The guessers would have to be weak models on purpose, and real learners should vote.",
+ "build": "Word lists by frequency for eighty languages, the counter that recognises word forms, the guessing round and the ledger. 800,000 words at some five minutes each are over 60,000 hours. Uncertain: the lowest rungs, which need about a hundred good drawings."
+}

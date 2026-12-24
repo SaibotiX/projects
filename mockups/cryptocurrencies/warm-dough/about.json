@@ -1,0 +1,17 @@
+{
+ "name": "Bread by Laptop",
+ "kind": "people",
+ "pitch": "An old laptop keeps bread dough warm overnight with its own waste heat: if the dough is cold it calculates harder, if it is warm enough it dawdles, and at seven the bread can go into the oven.",
+ "person": "Somebody who bakes, has a cold kitchen and an old laptop in the drawer. At ten in the evening they say when they want to bake, and go to bed.",
+ "unique": "The temperature is held by the amount of work: calculating is the heating. What it works on is a free extra, your own films, a science project or a little Monero.",
+ "works": "A thermometer on a wire hangs in a plastic box beside the fan outlet. The program reads it every minute, reckons how far the dough is and how much time is left, and gives the processor more or less to do. Without a reading, or if the laptop gets too hot, it does nothing.",
+ "monero": "One of three kinds of work on offer. It brings about a cent a night at best, less than the electricity, and the sketch says so.",
+ "topics": [
+  "cryptocurrencies",
+  "programming",
+  "servers"
+ ],
+ "exists": "There are proofing boxes with a heating mat or lamp, simple programs that only heat the processor, and people who warm rooms by mining. One round of searches found none that holds dough at a temperature through the load of a computer.",
+ "doubt": "A heating mat with a thermostat costs little and does it more simply. And a computer running at night beside a plastic box must be really safe, above all with an old battery.",
+ "build": "A small program, a supported USB thermometer and instructions for the box. The figures in the sketch are assumed: first one must measure on two or three real laptops how much warmth arrives in the box, and whether it is enough in a cold kitchen."
+}

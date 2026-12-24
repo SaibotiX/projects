@@ -1,0 +1,18 @@
+{
+ "name": "A Website Lives Here",
+ "kind": "people",
+ "pitch": "A blue plaque on the gatepost tells that a homemade website lives in this house, and whoever stands in front of it gets to see a garden edition that does not exist on the net.",
+ "person": "Somebody who runs a small website at home on a tiny computer and has never had a visitor who rang the bell. And people out for a walk who read plaques.",
+ "unique": "A website gets a place one can walk to. And that place is worth something: there is a page that reaches only as far as the gate, without a password.",
+ "works": "The small computer sends out a wifi of its own that is separated from the house’s network and shows one more room of the website. Whoever leaves a footprint there is counted on the public page as a visitor on foot. A second page makes the plaque for printing or enamelling.",
+ "monero": "not used",
+ "topics": [
+  "hosting websites",
+  "servers",
+  "communication",
+  "reading"
+ ],
+ "exists": "Blue plaques for people are old, OpenPlaques collects them, and some museums and shops show pages that open only on their own wifi. Searches found neither a plaque for home-hosted websites nor a walk from one to the next.",
+ "doubt": "A plaque tells everybody which website belongs to which door; for many that is precisely what they do not want. And passers-by have to join an unknown wifi, which they are rightly told not to do.",
+ "build": "An image for a small computer with two separate networks, a page for the garden room and the plaque maker. Close to Plums by the Gate, from which the wifi part could come. To be tried: whether the wifi ends at the gate and not only at the next corner."
+}

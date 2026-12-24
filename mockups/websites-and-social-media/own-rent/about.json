@@ -1,0 +1,18 @@
+{
+ "name": "Pays Its Own Rent",
+ "kind": "people",
+ "pitch": "A web page that belongs to nobody, pays its own server from a small purse, and lives as long as somebody finds it useful enough for a few coins.",
+ "person": "Somebody who has kept a list of drinking water on a long path for nine years and wants to stop without the list dying. Later a walker who finds the page at km 11 and leaves it a month of rent.",
+ "unique": "Websites hang on a person with a bank card. This one has its own purse and its own landlord, tells everybody how many days it has left, and goes to sleep instead of vanishing.",
+ "works": "The page and its purse lie with several small hosts at once. Each proves daily that it still keeps the page and gets that day’s rent. If one stops, another takes over. Changes come from whoever holds one of a few pens. An empty purse puts the page to sleep, and a coin wakes it.",
+ "monero": "It carries the idea: a page without an owner can hold and spend very small sums only in a coin that needs no account, no name and no permission.",
+ "topics": [
+  "hosting websites",
+  "cryptocurrencies",
+  "servers",
+  "reading"
+ ],
+ "exists": "Arweave sells storage for ever for one payment, and many hosts take coins from an owner with an account. A search found no website that lives from its own open purse and moves on by itself when a host gives up.",
+ "doubt": "A page without an owner can also hold what nobody should publish. Hosts must be able to refuse a page, and there must be somebody to complain to; that has to be thought through before real money or real strangers come in.",
+ "build": "The purse split among several hosts so that none can take it alone, the daily proof, the move, and the lantern. It can be shown in full on a private chain with three hosts on one machine. Uncertain: how the purse signs its own rent safely; Monero can share a purse among several, but slowly."
+}

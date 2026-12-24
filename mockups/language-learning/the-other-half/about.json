@@ -1,0 +1,17 @@
+{
+ "name": "The Other Half",
+ "kind": "people",
+ "pitch": "A phrasebook made of answers: you ask one question in the street, several people reply the way people really talk, and you go where you think they sent you.",
+ "person": "Somebody who flies to Bologna in three weeks and knows from last time how it goes: the question came out perfectly, and then an old man talked for ten seconds. They play one question on the way to work.",
+ "unique": "Phrasebooks and courses teach you to ask. This teaches only the half that defeats people, and checks it by what you do and not by a translation. After each answer the three words that carried it light up, so you learn how much you may miss.",
+ "works": "Local people record short answers to one everyday question, other locals confirm that one would say it so, and each answer is tied to a place, a seat or a platform that you must choose. The kinds of answers to one question are few, so twenty voices cover nearly all of them.",
+ "monero": "A question with all its answers costs about as much as a coffee, and half goes in very small sums to the speakers whose voices are used, in many countries and without a bank.",
+ "topics": [
+  "language learning",
+  "communication",
+  "cryptocurrencies"
+ ],
+ "exists": "Easy Languages films street interviews in 40 languages, Memrise has clips of locals, and some old phrasebooks print possible answers to point at. A search found none that drills the replies to your own question and lets you act on them.",
+ "doubt": "Without real voices it is nothing, and collecting twenty good ones for a question takes people on the ground. Computer voices would betray the idea.",
+ "build": "A recorder, a check by locals, scenes to act in and a small payment to speakers. One city, one language and ten questions make a real first version. Uncertain: whether enough speakers come for sums this small."
+}

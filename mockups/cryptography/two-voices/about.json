@@ -1,0 +1,18 @@
+{
+ "name": "Two Voices",
+ "kind": "people",
+ "pitch": "Two phones lie side by side and each sings one voice of a tune made from its own key; the same key gives a song for two, and if somebody sits in the line you hear and see it.",
+ "person": "Two people who use a locked messenger and have never compared the sixty digits, because nobody does that. Now they sit in the café together, and it takes five seconds.",
+ "unique": "Nobody has to compare anything any more: the fitting together itself is the check. It can be heard across the table and seen as two ribbons side by side, and one likes to show it to others.",
+ "works": "Each phone makes a melody of 16 beats from its own copy of the key; one sings it, the other a third above. If the keys differ, the voices run apart. Before that both commit themselves, so that somebody in between cannot try out keys that happen to go well together.",
+ "monero": "not used",
+ "topics": [
+  "cryptography",
+  "security",
+  "chats of every kind",
+  "communication"
+ ],
+ "exists": "Signal and WhatsApp compare digits or scan a square. In research there were “Loud and Clear” with spoken sentences, HAPADEP with audible melodies, and a protocol called “Harmony” in which two devices play in tune with each other. Searches found no messenger or app that people can use for this.",
+ "doubt": "Scanning a square is stricter and just as quick. Measured for this sketch: about 7 in 100 false pairs have at most three harsh beats, and an ear may miss that; the picture showed no such case in 200,000 tries. A bugged phone sings beautifully all the same.",
+ "build": "The tune is easy; the exchange with the commitment must be made and checked by people who know such protocols, and the two phones must start at the same moment. It would best live inside an existing free messenger, whose makers one would have to win over. A listening test with twenty people belongs at the beginning."
+}

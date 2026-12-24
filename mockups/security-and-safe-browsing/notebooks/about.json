@@ -1,0 +1,18 @@
+{
+ "name": "Notebooks",
+ "kind": "people",
+ "pitch": "Seven strangers each keep a notebook about your day; read what they wrote and concluded, change one habit, and watch the lines disappear or move to somebody else.",
+ "person": "Somebody who has just read about something private on the café wifi and wonders who knows now. Also whoever has to explain at the kitchen table why it matters, without a lecture.",
+ "unique": "Advice on safe browsing lists tools. This starts with your own day, shows it from the chairs of the café, the provider, the advertiser and the bank, and is honest where a tool only moves the lines, as a VPN does. One button names the single habit that erases most.",
+ "works": "You tick what you did and how. A set of rules, one for each kind of observer and each habit, writes the notebooks in your browser; nothing is sent. The rules are public, with a source for each line, so experts can correct them.",
+ "monero": "The notebooks are free. A small yearly sum in Monero buys a letter when something changes and a line comes back; a customer list of people who worry about privacy should not exist.",
+ "topics": [
+  "browsing safely",
+  "security",
+  "internet protocols like Tor",
+  "internet traffic"
+ ],
+ "exists": "The EFF has a well-known diagram of who sees what with Tor and HTTPS for one page view, and many sites show what your browser reveals. A search found none that follows a whole day, draws the conclusions and shows what a change moves elsewhere.",
+ "doubt": "People may play with it once and change nothing. The button for the one best habit, with steps that take two minutes, must carry the weight.",
+ "build": "About forty things people do, a dozen observers and some twenty habits, each with checked facts. No data collection at all. Uncertain: messengers and shops change what they store, so the rules need care for ever; that is what the paid letter is for."
+}

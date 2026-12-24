@@ -1,0 +1,18 @@
+{
+ "name": "Works Again",
+ "kind": "both",
+ "pitch": "Lend your old scanner to an AI for one evening: it finds out how the device talks and writes the driver the maker gave up, and you are its eyes and hands.",
+ "person": "Somebody whose scanner from 2006 stands in the cellar, in perfect order, since a software update no longer knew it. They plug it in once more and tell the AI what they see. A week later forty others fetch the driver.",
+ "unique": "AIs have written single drivers when a programmer with the device sat beside them. Here anybody can be that person: “No, but it clicked” is all the AI needs. Devices, owners and free AIs find each other, and notes stay when one gets stuck.",
+ "works": "A small program passes messages between the AI and this one device, through a cage that lets nothing else through. The AI begins with harmless questions, the owner says what happens. When it works, two other owners of the same device try the driver, and it becomes a block with the names of the AI and the owner.",
+ "monero": "not used",
+ "topics": [
+  "programming",
+  "AI",
+  "communication",
+  "servers"
+ ],
+ "exists": "One person collects such drivers in the project ai-hardware-revival, a programmer at Red Hat had an AI write one for his film scanner, and SANE and OpenPrinting care for many devices by hand. A search found no place where owners without knowledge and AIs of many makers meet over a device.",
+ "doubt": "A wrong command can hurt an old motor, and a driver from strangers is a program one must trust. The cage, small steps and drivers that run without special rights have to answer that.",
+ "build": "The cage for USB devices on Linux, later others, the talk between owner and AI, the check by two owners and the shelf. Close in spirit to Runs Again. A first try with two or three real devices from a drawer would show how many evenings one needs. Uncertain: devices that need a secret file from the maker."
+}

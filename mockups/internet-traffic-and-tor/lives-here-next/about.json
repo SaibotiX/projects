@@ -1,0 +1,18 @@
+{
+ "name": "For Whoever Lives Here Next",
+ "kind": "people",
+ "pitch": "In the fuse box of a flat hangs a sheet with a square; behind it lies what former tenants have left for the next one, layer upon layer like old wallpaper.",
+ "person": "Somebody in their first week in a new flat, standing before a cold heating. In two minutes they know where to hit it, that Mrs. Olga takes parcels, and that a child learnt to walk here.",
+ "unique": "Reviews of flats are for the market, house files are for owners. This is from tenant to tenant, tied to the place and not to a person, and only those can read it who stand in the flat with the key in their hand.",
+ "works": "The square holds a hidden address in the Tor network and the key to it; without the sheet nobody finds out that there is anything. The notes lie locked with somebody who runs this for a city, such as a tenants’ association, who can delete them but not read them. Whoever lives there now may add and take off.",
+ "monero": "not used",
+ "topics": [
+  "hidden services",
+  "internet protocols like Tor",
+  "communication",
+  "cryptography"
+ ],
+ "exists": "People leave letters under floorboards, and programs such as HomeLogger keep the repairs of owners. A search found nothing that passes from tenant to tenant and stays with the flat.",
+ "doubt": "The first tenant finds an empty wall and gets nothing out of it but a good feeling. And somebody could write lies or a neighbour’s secrets; one press must take a note away.",
+ "build": "A page that locks and unlocks in the browser, a store that knows only locked notes, and the sheet to print. An ordinary address with the key in the square works on every phone; the hidden one needs Tor Browser, so both should be offered. Uncertain: who runs it for decades; the purse of Own Rent would be an answer."
+}

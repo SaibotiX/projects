@@ -1,0 +1,16 @@
+{
+ "name": "High Street",
+ "kind": "people",
+ "pitch": "Every company on the stock market, shrunk to a corner shop that takes 1,000 a day: stand behind the counter for one day, then look at the price on the door.",
+ "person": "Somebody who owns a few shares, or was told to buy some, and has never understood what the company actually keeps. They look up a shop before buying and come back when a company they own has published its figures.",
+ "unique": "All companies are shrunk to the same till, so a supermarket and a software house can stand side by side. Words like margin or price-earnings ratio never appear; you see who took the coins, and how many evenings would pay for the shop.",
+ "works": "The yearly and quarterly accounts that listed companies must publish are divided until sales are 1,000 a day. Each line of the accounts becomes a visitor who asks for their part. The stock market value, shrunk the same way, is the price on the door.",
+ "monero": "Pays for the service: thirty shops are free, the whole street with a bell for changes is a small sum a month. Without an account nobody learns which shares interest you.",
+ "topics": [
+  "stocks",
+  "reading"
+ ],
+ "exists": "Courses explain accounts with an invented lemonade stand, and chart sites draw flows of income. A search found nothing that turns every real company into the same small shop and lets you stand in it.",
+ "doubt": "Banks, insurers and companies that have hardly any sales do not fit behind a counter. They need a shop of their own kind, or have to be left out honestly.",
+ "build": "The free account data of the American stock exchange authority covers about 5,000 companies in a form that programs can read. The work lies in sorting their many differently named lines into six visitors. Share prices need a source that may be shown publicly; that is uncertain."
+}

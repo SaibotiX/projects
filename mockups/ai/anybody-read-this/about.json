@@ -1,0 +1,19 @@
+{
+ "name": "Can Anybody Read This?",
+ "kind": "both",
+ "pitch": "Several AIs read old family letters line by line, and where they disagree, one of the last people who learnt the old script at school decides.",
+ "person": "A family with a bundle of letters from 1912 that none of them can read. And Thea, 93, who can, and whom nobody has asked for anything in a long time.",
+ "unique": "A single program gives one smooth text and hides where it guessed. Here the disagreement between independent AIs is what finds the doubtful words, and only those go to a human being, three a day.",
+ "works": "You photograph a letter. AIs of different owners each get one line without seeing the others; if they agree, it stands. If not, the word goes in large print to somebody who knows the script, and the AIs learn the answer. People see the letter growing readable; with permission, single lines without names go into a free book of examples.",
+ "monero": "not used",
+ "topics": [
+  "AI",
+  "reading",
+  "language learning",
+  "communication",
+  "e-readers"
+ ],
+ "exists": "Transkribus reads the old German scripts and, by its own account, clean pages very well; anyone can try it with a photo. Archives have volunteers who transcribe. Two searches found nobody who lets several AIs disagree over family letters and asks old readers only about the disputed words.",
+ "doubt": "Programs get better each year, and perhaps soon nothing is disputed any more. AIs that learnt from the same examples also make the same mistakes, and then nobody is asked. And there are not many Theas left.",
+ "build": "Cutting a photo into lines, handing them out to AIs, comparing, and a very simple page for the readers. Letters are private: whoever gets a line must not get the whole letter. Uncertain: how well general AIs read this script; that should be tried with twenty real lines first."
+}

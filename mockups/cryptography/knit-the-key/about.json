@@ -1,0 +1,17 @@
+{
+ "name": "Knit the Key",
+ "kind": "people",
+ "pitch": "The key to your savings becomes three pieces of knitting; one alone is only warm and gives nothing away, any two together under the camera are the key.",
+ "person": "Somebody who has the recovery words of their wallet on a slip in the drawer and a bad conscience about it. And somebody in the family who knits.",
+ "unique": "Not the secret is knitted but shares of it, so that every single piece may be worn, given away and photographed. The pattern is there three times and carries a checksum: knitting mistakes and moth holes do no harm, and too many are noticed.",
+ "works": "The program splits the key by the well-known method of Shamir and draws three patterns of 16 by 28 stitches, with a helper for row after row. To open, the camera reads two pieces, corrects mistakes by majority and joins them. The arithmetic in the sketch is real, only the camera is not.",
+ "monero": "The key of a Monero wallet is the first thing one would knit; it works for any other secret of the same length.",
+ "topics": [
+  "cryptography",
+  "cryptocurrencies",
+  "security"
+ ],
+ "exists": "Crypto-Knit and others turn encrypted messages into knitting patterns, binary scarves are well known, and shares of recovery words exist on paper and steel (SLIP-39). Searches found nobody who knits shares, or lets a camera read them with corrections.",
+ "doubt": "Knitting takes weeks, and whoever is in a hurry stamps steel. If two pieces come together in one house or one photo, the protection is gone. And in twenty years somebody must still know what the pot holder is.",
+ "build": "The splitting is small and there are checked libraries for it; the hard part is reading stretched, crooked knitting with a camera, to be tried with a real swatch first. The key may only be handled on a computer without internet, and a printed description of the method belongs with it, so that the pieces can be read without this program."
+}

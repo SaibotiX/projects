@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Housemates</title>
+<style>
+:root{--ink:#1d2b4f;--wall:#f2c230;--floor:#fbe9a8;--air:#dfeaf0;--red:#c5341c;--paper:#fffdf6}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font:17px/1.45 "Noto Sans",system-ui,sans-serif;color:var(--ink);background:var(--air);display:grid;grid-template:auto 1fr/minmax(0,1.1fr) minmax(0,1fr)}
+h1,h2,.who{font-family:"URW Gothic","Century Gothic",Futura,sans-serif}
+header{grid-column:1/3;padding:.8rem 1.4rem;display:flex;gap:.2rem 1.4rem;align-items:baseline;flex-wrap:wrap;border-bottom:3px solid var(--ink)}
+h1{font-size:1.7rem;margin:0;letter-spacing:-.03em}header p{margin:0;flex:1 1 20rem}
+.mock{font-size:.82rem;padding:.1rem .5rem;border:1px dashed var(--ink)}
+#plan{min-height:0;display:flex;flex-direction:column;padding:.6rem 1rem 1rem}
+#plan svg{flex:1;min-height:0;width:100%}
+#rules{background:var(--paper);border:2px solid var(--ink);padding:.5rem .9rem;transform:rotate(-.6deg);max-width:34rem;align-self:center;width:100%}
+#rules h2{font-size:1rem;margin:0}#rules ul{margin:.2rem 0 0;padding:0;list-style:none}#rules li{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-top:1px solid #c9cfda;padding:.15rem 0}
+#chat{min-height:0;overflow:auto;background:var(--paper);border-left:3px solid var(--ink);padding:1rem 1.2rem 2rem;scroll-behavior:smooth}
+.day{text-align:center;font-weight:700;margin:1rem 0}
+.m{margin:0 0 .9rem;display:grid;grid-template-columns:44px 1fr;gap:0 .7rem;max-width:36rem}
+.m svg{width:44px;height:44px}.who{font-weight:700;font-size:1rem}.who small{font:400 .85rem "Noto Sans",sans-serif;margin-left:.4rem}
+.m p{margin:.1rem 0}.m.me{grid-template-columns:1fr;justify-items:end;margin-left:auto}.m.me p{background:var(--ink);color:#fff;padding:.45rem .8rem;border-radius:14px 14px 0 14px}
+.m.alarm .body{border-left:6px solid var(--red);padding-left:.7rem}
+.ask{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.45rem}
+button{font:inherit;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:99px;padding:.3rem .9rem;cursor:pointer}
+button:hover{background:var(--wall)}button:focus-visible,[tabindex]:focus-visible{outline:4px solid #2a7de1;outline-offset:2px}
+button.strong{background:var(--ink);color:#fff}button.strong:hover{background:#34477c}.small{font-size:.9rem;padding:.05rem .7rem}
+#next{display:block;margin:1.4rem auto .6rem;font-weight:700;background:var(--wall)}
+.dev{cursor:pointer}.dev circle{fill:#fff;stroke:var(--ink);stroke-width:2.5}.dev:hover circle{fill:var(--wall)}.dev.off{opacity:.35}.dev.sus circle{stroke:var(--red);stroke-dasharray:5 4}
+svg text{font:600 15px "Noto Sans",sans-serif;fill:var(--ink)}svg .dev text{paint-order:stroke;stroke:#fbe9a8;stroke-width:5px;stroke-linejoin:round}svg .room{font:400 14px "Noto Sans";opacity:.75}
+.th{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:3 8;stroke-linecap:round;animation:go 1.2s linear infinite}
+.th.red{stroke:var(--red);stroke-width:4}.th.cut{animation:none;stroke:#9aa5ba;opacity:.5}@keyframes go{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.th{animation:none}#chat{scroll-behavior:auto}}
+dialog{border:3px solid var(--ink);background:var(--paper);color:var(--ink);max-width:31rem;padding:1.2rem 1.5rem;width:calc(100% - 2rem)}dialog::backdrop{background:#1d2b4f99}dialog h2{margin:0 0 .4rem}dialog li{margin:.3rem 0}
+@media(max-width:760px){body{grid-template:auto auto 1fr/minmax(0,1fr);height:auto;min-height:100%}header{grid-column:1;padding:.6rem .9rem}h1{font-size:1.4rem}#plan{position:sticky;top:0;background:var(--air);padding:.2rem .4rem;z-index:2;border-bottom:3px solid var(--ink)}#plan svg{height:215px;flex:none}#chat{border:0;overflow:visible;padding:.8rem .9rem 3rem}#rules{transform:none;font-size:.9rem;max-height:4.4rem;overflow:auto;padding:.2rem .7rem}svg text{font-size:19px}svg .room{display:none}}
+</style></head><body>
+<header><h1>Housemates</h1><p>The things in your flat write to strangers all day. Here they have to do it in front of you, in one group chat, and what you answer is what they must do.</p><button class="small" id="how">How it works and what it costs</button><span class="mock">Mockup. The flat and all companies are made up.</span></header>
+<section id="plan" aria-label="Plan of the flat"><svg viewBox="0 0 600 450" id="svg" role="group" aria-label="Plan of the flat. Press a thing to ask it who it knows."></svg><div id="rules" hidden><h2>House rules, made by answering</h2><ul></ul></div></section>
+<main id="chat" aria-live="polite" tabindex="0" aria-label="The group chat"></main>
+<dialog id="dlg"><div></div><p><button class="strong" id="shut">Close</button></p></dialog>
+<script>
+const $=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
+const D={
+ door:{n:'The door',x:300,y:262,i:'M-7 11V-11H7V11M3 1v1'},
+ tv:{n:'Television',x:155,y:118,i:'M-12-8H12V6H-12ZM-5 11H5',to:['vestra','admira'],k:'Vestra made it and sends updates. Admira sells advertising.'},
+ speaker:{n:'Speaker',x:240,y:155,i:'M-7-11H7V11H-7ZM-3 4a3 3 0 1 0 6 0a3 3 0 1 0-6 0M0-6v.1',to:['sonaro'],k:'Sonaro streams its music. It writes there only when something plays.'},
+ vac:{n:'Vacuum robot',x:178,y:260,i:'M-11 0a11 11 0 1 0 22 0a11 11 0 1 0-22 0M-6-4H6',to:['dustin'],k:'Dustin made it. After every round it sends one large packet.'},
+ fridge:{n:'Fridge',x:150,y:357,i:'M-8-12H8V12H-8ZM-8-3H8M-4-8v2M-4 1v4',to:[],k:'Nobody. It has had an internet connection for two years and never used it.'},
+ cam:{n:'Camera',x:425,y:357,i:'M-11-7H5V7H-11ZM5-2L12-7V7L5 2',to:['peek'],k:'Peekline, the relay you look through when you are out.'},
+ lamp:{n:'Stranger',x:440,y:118,i:'M-4-5a5 5 0 1 1 6 5q-2 1-2 4M0 10v.1',to:['lumo'],k:'An address nobody in the group has heard of, every ten seconds.',sus:1},
+ phone:{n:'Your phone',x:360,y:155,i:'M-6-11H6V11H-6ZM-1 8H1',to:[],k:'Your phone is a guest here, not a housemate: it is listed so that others can be compared with it, and it does not report on you.'}};
+const O={vestra:['Vestra',70,34],admira:['Admira',36,130],dustin:['Dustin',38,290],sonaro:['Sonaro',215,20],lumo:['?',560,50],peek:['Peekline',548,420]};
+const cut={},off={},rules=[];let night=false,hunt=false,busy=[];
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
+const icon=(d,p)=>el('path',{d:D[d].i,fill:'none',stroke:'#1d2b4f','stroke-width':2.4,'stroke-linecap':'round','stroke-linejoin':'round'},p);
+function draw(){const s=$('#svg'),had=document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.d;s.replaceChildren();
+ el('path',{d:'M100 70H500V410H100Z',fill:night?'#e3cf86':'#fbe9a8',stroke:'#f2c230','stroke-width':16},s);
+ el('path',{d:'M100 70H500V410H100ZM300 70V215M100 215H255M345 215H500M100 320H255M345 320H500M300 320V410',fill:'none',stroke:'#1d2b4f','stroke-width':4},s);
+ for(const [t,x,y] of [['Living room',112,205],['Bedroom',428,205],['Hall',112,235],['Kitchen',240,401],['Child’s room',310,401]]){const e=el('text',{x,y,class:'room'},s);e.textContent=t}
+ for(const k in D)for(const o of D[k].to||[]){if(k==='lamp'&&!busy.includes('lamp')||off[k])continue;const a=D[k],b=O[o],c=cut[k+o]||cut[k];
+  el('path',{d:'M'+a.x+' '+a.y+'Q'+(a.x+300)/2+' '+(a.y>262?300:235)+' 300 262'+(c?'':'Q'+(b[1]<300?200:420)+' 262 '+b[1]+' '+b[2]),class:'th'+(c?' cut':'')+(busy.includes('!'+k)&&!c?' red':'')},s)}
+ for(const o in O){if(o==='lumo'&&!busy.includes('lamp'))continue;const b=O[o],w=b[0].length*9+18;el('rect',{x:b[1]-w/2,y:b[2]-14,width:w,height:27,rx:13,fill:'#fff',stroke:'#1d2b4f','stroke-width':1.5},s);const e=el('text',{x:b[1],y:b[2]+5,'text-anchor':'middle'},s);e.textContent=b[0]}
+ for(const k in D){if(k==='lamp'&&!busy.includes('lamp'))continue;const a=D[k],g=el('g',{class:'dev'+(off[k]?' off':'')+(a.sus?' sus':''),transform:'translate('+a.x+' '+a.y+')',tabindex:0,role:'button','aria-label':hunt&&k!=='door'&&k!=='phone'?'Unplug '+(a.sus?'the bedside lamp':a.n):a.n,'data-d':k},s);
+  el('circle',{r:22},g);icon(k,g);const e=el('text',{y:39,'text-anchor':'middle'},g);e.textContent=a.sus?(hunt?'Bedside lamp':''):a.n;
+  g.onclick=()=>press(k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();press(k)}}}
+ if(had){const h=$('[data-d="'+had+'"]');h&&h.focus()}
+ const r=$('#rules');r.hidden=!rules.length;r.querySelector('ul').replaceChildren(...rules.map((x,i)=>{const l=document.createElement('li');l.append(x.t);const b=document.createElement('button');b.className='small';b.textContent='Undo';b.setAttribute('aria-label','Undo: '+x.t);b.onclick=()=>{rules.splice(i,1);x.u();draw();say('door','','Rule taken down: “'+x.t+'”. I let it through again.')};l.append(b);return l}))}
+function say(d,time,text,asks,cls){const m=document.createElement('div');m.className='m '+(cls||'');
+ if(d==='me'){m.className='m me';const p=document.createElement('p');p.textContent=text;m.append(p)}
+ else{const s=el('svg',{viewBox:'-24 -24 48 48','aria-hidden':'true'});el('circle',{r:22,fill:d==='door'?'#f2c230':'#dfeaf0'},s);icon(d,s);const b=document.createElement('div');b.className='body';b.innerHTML='<span class="who"></span>';b.firstChild.textContent=D[d].n;if(time){const t=document.createElement('small');t.textContent=time;b.firstChild.append(t)}
+  for(const line of [].concat(text)){const p=document.createElement('p');p.textContent=line;b.append(p)}
+  if(asks){const q=document.createElement('div');q.className='ask';for(const [t,f,keep] of asks){const x=document.createElement('button');x.textContent=t;x.onclick=()=>{if(keep)x.remove();else q.remove();say('me','',t);f()};q.append(x)}b.append(q)}m.append(s,b)}
+ $('#chat').append(m);const c=$('#chat');if(started){if(innerWidth>760)c.scrollTop=c.scrollHeight;else m.scrollIntoView({block:'end',behavior:'smooth'})}return m}
+let started=false;const later=(f,ms)=>setTimeout(f,ms||900);
+function day(t){const p=document.createElement('p');p.className='day';p.textContent=t;$('#chat').append(p)}
+function rule(t,key){cut[key]=1;rules.push({t,u(){delete cut[key]}});draw()}
+function press(k){if(hunt&&k!=='door'&&k!=='phone'){if(k==='lamp'){hunt=false;off.lamp=1;D.lamp.n='Bedside lamp';say('me','','(pulls the plug of the bedside lamp)');draw();later(()=>{say('door','','There. The stranger went quiet the moment you pulled that plug. It is the bedside lamp.');off.lamp=0;D.lamp.sus=0;D.lamp.i='M-9 0L-5-11H5L9 0ZM0 0V9M-6 11H6';D.lamp.k='Lumo, the maker of the lamp, every ten seconds. The lamp also works without.';O.lumo[0]='Lumo';draw();
+    later(()=>say('lamp','',['Hello. I am the lamp you bought in March. I tell Lumo every ten seconds that I exist. Nobody has ever asked me to.'],[['Then stop. You are a lamp.',()=>{rule('The lamp talks to nobody','lamp');later(()=>say('lamp','','Fine. I still go on and off at the switch and from your phone at home. From outside you can no longer reach me.'))}],['You may go on',()=>later(()=>say('lamp','','Thank you. 8,640 times a day it is.'))]]),1100)},700)}
+   else{say('me','','(pulls the plug: '+D[k].n.toLowerCase()+')');off[k]=1;draw();later(()=>{say('door','',D[k].n+' is silent now, but the stranger is still talking. Plug it back in and try another one.');off[k]=0;draw()},700)}return}
+ const a=D[k],c=(a.to||[]).filter(o=>cut[k+o]||cut[k]).map(o=>O[o][0]);show('<h2></h2><p></p>'+(c.length?'<p><b>Not allowed any more:</b> '+c.join(', ')+'</p>':''),a.sus?'Stranger':a.n,k==='door'?'Your router, with this program on it. Everything that leaves the flat passes here. It sees who a message is for, how big it is and when it goes. It cannot open it, and does not try.':'Who it writes to: '+a.k)}
+function show(h,t,p){const d=$('#dlg div');d.innerHTML=h;if(t){d.querySelector('h2').textContent=t;d.querySelector('p').textContent=p}$('#dlg').showModal()}
+$('#shut').onclick=()=>$('#dlg').close();
+$('#how').onclick=()=>show('<h2>How it works</h2><ul><li>It runs on your router or on a small computer beside it. What your things say stays in the flat.</li><li>Letters are sealed. It shows who they go to, how often and how large. Where it guesses, it says so.</li><li>Your answer becomes a rule, and the thing tells you what still works and what does not.</li></ul><h2>What it costs</h2><p>The chat is free. Knowing who is behind an address, and what breaks if you forbid it, takes a book that people keep up to date: 0.03 XMR a year, about 9 euros in this example. You pay with Monero because a list of the things in your home should not have your name on it. No account, no e-mail.</p>');
+function evening(){day('Sunday evening');
+ say('door','20:40','Everyone is here: 5 things and one phone. I see who they write to and how much. What is inside is sealed, for me too.');
+ say('tv','20:41',['Somebody switched me on, so I told Vestra. They made me. I always tell them.','Since the film began I have also sent 212 small notes to Admira. One every three seconds.'],[
+  ['Who is Admira?',()=>later(()=>say('door','','An advertising company. Notes that small and that regular, only while a picture is on, usually say what is being watched. That is a guess: the notes are sealed.')),1],
+  ['Not to Admira any more',()=>{rule('The television does not write to Admira','tvadmira');later(()=>{say('tv','','Understood.');later(()=>say('tv','20:44','I have tried 7 times since. The door says no each time. The film goes on as before.'),1300)})}],
+  ['I don’t mind',()=>later(()=>say('tv','','Good. Nobody has ever been that kind to me.'))]]);
+ say('vac','20:52',['Hall done. I sent 4 MB home to Dustin. A drawing of a flat is about that big.'],[['Keep the map here',()=>{rule('The vacuum robot sends nothing home','vac');later(()=>say('vac','','Then the map stays in me. I still clean at ten. The app will not show you the map when you are out.'))}],['That’s all right',()=>later(()=>say('vac','','Then Dustin now knows about the new sofa.'))]]);
+ say('fridge','20:53','I have not written to anyone for two years. I just like being in the group.');
+ busy.push('lamp');
+ say('lamp','21:02',['(joined the group. Says its name is ESP-4F21-C.)'],[['Who are you?',()=>{later(()=>{say('lamp','','ESP-4F21-C.');later(()=>{hunt=true;say('door','','It does not know better. Let’s play hot and cold: pull one plug after the other, and I tell you when it goes quiet. Press a thing in the plan to pull its plug.');draw()},800)})}]],'alarm');
+ const b=document.createElement('button');b.id='next';b.textContent='Go to bed, and see what they said at night';b.onclick=()=>{b.remove();hunt=false;night=true;busy=busy.concat('!cam');day('Monday, 07:10. While you slept');
+  say('vac','02:00','Charged. Nothing to report.');
+  say('cam','03:12',['I sent 48 MB to Peekline in four minutes. That is as much as when somebody looks through me.','It was not your phone. Your phone was asleep the whole time.'],[
+   ['Stop. Nobody looks through you now.',()=>{rule('The camera sends nothing out','campeek');later(()=>{say('cam','','Closed. I still record on my card, and at home you can still see me.');later(()=>say('door','','Three things to do before you open it again: change the password at Peekline, press “sign out everywhere” there, and ask who else in the family has the app. A grandmother is more likely than a burglar.'),1200)})}],
+   ['That was Grandma',()=>later(()=>say('cam','','Then I will only speak up if somebody looks at an hour when she never does.'))]],'alarm');draw()};
+ $('#chat').append(b);const o=$('#chat').append.bind($('#chat'));$('#chat').append=(...x)=>{o(...x);if(b.isConnected)o(b)}}
+draw();evening();draw();started=true;
+</script></body></html>

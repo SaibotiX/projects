@@ -1,0 +1,18 @@
+{
+ "name": "Who Killed the Internet?",
+ "kind": "people",
+ "pitch": "When the line is dead everybody blames the router; a small program on your computer has watched all the suspects, says who it was, and writes the provider a letter with evidence and witnesses.",
+ "person": "The one in the household whom everybody calls when the film stops. They open the case, see in ten seconds that it was not the router, and in December send off the letter with six cases.",
+ "unique": "Two things. Neighbours with the same provider are witnesses: if three households fall silent in the same second, it was none of their routers. And the result is a story and a finished letter, not a table of measurements.",
+ "works": "Every few seconds it knocks at five doors one behind the other: wifi, router, the provider’s first box, the directory of names, the wide world. The first that is silent is the culprit; patterns such as “always at lunch” reveal the microwave oven. Witnesses share only provider and time.",
+ "monero": "Every case is solved for free. The complete file for the provider costs about three euros in Monero, without an account.",
+ "topics": [
+  "internet traffic",
+  "internet protocols",
+  "communication",
+  "servers"
+ ],
+ "exists": "ISPProof, WiFi or ISP and others already tell whether router, provider or directory was at fault and keep a log, and Downdetector gathers complaints. A search found none with neighbours as witnesses of the same second, none with a letter for the law of one’s country, and none one would open for pleasure.",
+ "doubt": "The diagnosis itself is not new. If witnesses in the same street are missing, only the way of telling remains; it needs many users in one place, or a town that joins in.",
+ "build": "The small watcher for a home computer or router, the rules for some fifteen kinds of culprits, the exchange of times between strangers without giving away where they live, and letters for a few countries. Close to Housemates, which could carry it. Uncertain: how few details suffice to find witnesses in the same street."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Nobody Renewed It",
+ "kind": "both",
+ "pitch": "Lay an old American book under the camera, and AIs prove whether it has long belonged to everybody because nobody renewed its rights in the 28th year.",
+ "person": "Somebody with a lovely forgotten book from 1938 who would like to read it out, reprint it or put it on every e-reader, and does not know whether they may.",
+ "unique": "What is proved is a gap: a picture of the printed list with the name before and the name after, and nothing in between. Databases can only say “not found”, and that may be a typing error.",
+ "works": "AIs of different owners read the title page, reckon the lists in question and look up the book by title, author and publisher, each without the others. A last one tries to find the entry after all. If all of them agree, the book is a block in a public ledger with the pictures; people see the newly free books and can go through each search.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "AI",
+  "reading",
+  "e-readers"
+ ],
+ "exists": "Volunteers of HathiTrust checked such books by hand and opened more than 160,000 volumes. The New York Public Library typed up the lists and estimates that about three quarters were not renewed. There are search tools of Stanford and AI checkers on top of databases, such as Public Domain Check. Searches found none that shows the gap in the printed list as proof.",
+ "doubt": "Much of this has been done, and what is left are often the difficult cases. It holds only for the USA; readers in Europe mostly have to wait until 70 years after the author’s death. An error could cost somebody money.",
+ "build": "The scanned lists are on the Internet Archive and the New York data is free to use, so the AIs can find the place quickly and then read the picture. The rules for books from abroad, pictures and forewords need somebody who knows the law. It should begin with books that HathiTrust has already decided, to see how often the AIs agree."
+}

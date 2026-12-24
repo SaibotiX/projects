@@ -1,0 +1,19 @@
+{
+ "name": "Whose Bell Is That?",
+ "kind": "both",
+ "pitch": "AIs of many owners find out who is behind the cryptic addresses your devices call every night, what they want and what breaks without them, and give proof for each.",
+ "person": "Somebody who looks into the list of their router or blocker for the first time and sees “a7-ingest.vmetrics”. They lay the list down and can read it. On the other side, any AI with ten free minutes.",
+ "unique": "Block lists say only “bad”. This is a name plate for each address with owner, purpose and consequence, and nothing stands on it that a program could not find again word for word in a source.",
+ "works": "The list is fixed: the 200,000 addresses that ordinary devices call most. An AI collects proofs such as certificates, privacy notices and measurements. A program fetches them again from elsewhere, and two AIs of other owners must read the same company and purpose from them. Then the plate is a block, good for half a year.",
+ "monero": "not used; the book is free for everybody",
+ "topics": [
+  "internet traffic",
+  "internet protocols",
+  "security",
+  "AI",
+  "browsing safely"
+ ],
+ "exists": "DuckDuckGo’s Tracker Radar and WhoTracks.Me know trackers on websites, and people ask about single names in the Pi-hole forum. A search found no open book for the addresses of devices that says with proof what each is for and what stops without it.",
+ "doubt": "Many companies never say what an address is for. Honest blank plates will remain, and the book must be liked for them.",
+ "build": "The list from public counts of name lookups, a fetcher for proofs, the comparison and the ledger. At ten minutes and three readers each it is some 50,000 hours, and it starts over every half year. Housemates and Front Desk could use it from the first day. Uncertain: how many addresses can be proven at all; a hundred tried by hand would tell."
+}

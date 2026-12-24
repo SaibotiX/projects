@@ -1,0 +1,18 @@
+{
+ "name": "The Same Page",
+ "kind": "people",
+ "pitch": "Two e-readers in two cities hold the same book, and the page turns only when both have read it.",
+ "person": "Somebody who sits in a hotel for the third week running and does not want to telephone every evening but does want to be together. Or a father at sea and a child that has just learnt to read.",
+ "unique": "The waiting is the thing. Other programs let one lead and the other follow, or show how far each has got. Here nobody can run ahead and nobody is late; one line touched says more than a message.",
+ "works": "Each e-reader reports only two things to the other, locked: finished with this page, and this line touched. When both are finished both turn. Whoever stops for the day closes both books. Without wifi both stay on the page.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "reading",
+  "books",
+  "communication"
+ ],
+ "exists": "ReadParty and TogetherRead let two people read with a shared page on screens, PagePair joins two Kindles into one spread, Readeo was for picture books with video. A search found none in which the page waits for both.",
+ "doubt": "People read at different speeds, and a fast reader may find the waiting a torture instead of a comfort. For short pages in the evening it fits, for a thriller perhaps not.",
+ "build": "An add-on for KOReader and a small server that passes two kinds of locked signals, among the smaller things here. Firm Ground already has an add-on to build on. Uncertain: the same book has different pages on different devices; one counts by places in the text and gives both the same layout."
+}

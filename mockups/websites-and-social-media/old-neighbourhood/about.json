@@ -1,0 +1,18 @@
+{
+ "name": "The Old Neighbourhood",
+ "kind": "both",
+ "pitch": "AIs of many owners go from house to house through the rescued homepages of the nineties and put lost pictures, colours and links back, with proof and without inventing anything; people take a walk there.",
+ "person": "Somebody who had a page about bridges or their cat in 1999 and wants to know whether it still stands. And everybody who misses the old internet and stays for an hour.",
+ "unique": "Archives show the ruins, and artists have repaired some twenty pages by hand. This repairs street by street, says for each piece how one knows that it is the right one, and leaves a frame empty when nobody knows.",
+ "works": "The list is the rescued towns, page by page. An AI looks for missing files in other saves, at neighbours and on later pages of the same person. A program checks name, size, bytes and neighbouring words; two AIs of other owners must choose the same candidate. Then the house is a block and is linked to its neighbours again.",
+ "monero": "not used",
+ "topics": [
+  "hosting websites",
+  "social media",
+  "AI",
+  "reading"
+ ],
+ "exists": "Restorativland shows rescued GeoCities pages by neighbourhood, and the project One Terabyte of Kilobyte Age has restored single ones by hand. A search found nobody who lets AIs do it with checked clues, and no ledger of it.",
+ "doubt": "These pages belong to people who are partly still alive, and were young then. Names, addresses and children have to be filtered before anything is shown, and a wish to take a page down must be granted at once.",
+ "build": "The free copies of the old towns (about a terabyte), a search by file name, size and fingerprint, the checks, the ledger and the street. At ten minutes a page a few hundred thousand pages are more than 30,000 hours. In spirit a sister of Runs Again. Uncertain: how often a missing file exists anywhere; a hundred pages would tell."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "He Returned Hone",
+ "kind": "both",
+ "pitch": "You stumble over a misprint in a free old e-book and press the word; AIs compare it with the photograph of the printed page, and the book is mended for you and everybody after you.",
+ "person": "Somebody in bed with an e-reader and a novel of 1874 in which the captain returns “hone”. Until now they sigh and read on.",
+ "unique": "The AIs that check are not told what is suspected; they see only the little picture and write down what stands there. And not everything odd is a mistake: old spelling and the printer’s own errors stay, with a note.",
+ "works": "The word goes from the e-reader to AIs of different owners. One finds the place in the scan, two others read the detail blind. If they agree, the finding becomes a block in a public ledger, with the detail as proof. The e-readers fetch only the changed words.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "books",
+  "reading",
+  "AI"
+ ],
+ "exists": "Project Gutenberg takes reports and asks people to check a printed source first; Distributed Proofreaders are volunteers who proofread scans. A study of 2021 found such errors in hundreds of Gutenberg books with a language model, without looking at the scan. Searches found no path from the finger on the e-reader to the mended book.",
+ "doubt": "Many well-kept free books have very few errors left, and the volunteers may not want lists from AIs. For some books nobody knows which printing the text was taken from.",
+ "build": "An add-on for KOReader, finding the right place in the scans of the Internet Archive, blind reading, and a ledger with small pictures. Uncertain is the matching of text and edition; one should begin with twenty books whose scan is known."
+}

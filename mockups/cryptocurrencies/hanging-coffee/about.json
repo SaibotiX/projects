@@ -1,0 +1,17 @@
+{
+ "name": "One Is Hanging",
+ "kind": "people",
+ "pitch": "Whoever is doing well pays for a second coffee; an old e-reader in the café window shows what is hanging, and whoever cannot pay just asks for it at the counter.",
+ "person": "Somebody who passes a café window with three euros to spare. And somebody without them, who does not want to explain that to anybody.",
+ "unique": "The old Neapolitan custom becomes visible from the street, with a small note on each cup: for somebody who was up all night. The giver stays unknown, and the taker needs neither phone nor voucher.",
+ "works": "A square beside the e-reader leads to a page: what, for whom, pay. As soon as the payment has arrived, the cup hangs on the line; at the counter one tap takes it down. The notes come from a list the café writes, so that no strangers’ texts stand in the window. In the evening the sheet shows what came in and what went out.",
+ "monero": "It pays for the hanging cup, straight to the café’s own wallet, and does not tell the café who gave. Coins at the counter work just as well.",
+ "topics": [
+  "cryptocurrencies",
+  "e-readers",
+  "communication"
+ ],
+ "exists": "Suspended coffee is an old custom from Naples, with slips on a board or a list in many cafés, and shops already take Monero with programs such as PayXMR. Searches found nothing that joins the two, or shows the cups in the window by itself.",
+ "doubt": "A jar and a piece of chalk do nearly the same. Few café guests have Monero, so most cups would come from coins. And everything depends on the café really handing them out.",
+ "build": "Close to the Egg Stand: receiving with a view-only wallet and a page for old e-readers are the same parts. On top come the line, the notes and the evening sheet. Uncertain is how the café should enter such prepaid cups in its books; that must be asked before it is used for real."
+}

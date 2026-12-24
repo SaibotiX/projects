@@ -1,0 +1,17 @@
+{
+ "name": "Comes Home Whole",
+ "kind": "both",
+ "pitch": "AIs of many owners whisper a sentence from language to language until it is back home; what arrives unbroken goes into a free book of sentences that survive translation.",
+ "person": "Somebody who writes the sign for a building site with eleven languages, or a leaflet for patients. They look up their sentence, see where it breaks, and take the one beside it that did not.",
+ "unique": "The old telephone game becomes a test bench. The result is not a translation but a better first sentence, and a map of the small words that make meaning fall apart.",
+ "works": "A fixed list of sentences that matter, from public leaflets and signs, and a list of routes through languages. Each AI gets only its neighbour’s line and hands it on. At home, AIs that never saw the first sentence answer questions whose answers were written down before. Right answers close the block; wrong ones show at which chair the meaning was lost.",
+ "monero": "not used",
+ "topics": [
+  "language learning",
+  "AI",
+  "communication"
+ ],
+ "exists": "Hypertranslate and Translation Mixer play this game for fun with one translation machine. Researchers have studied how language models garble chains of messages. A search found no growing collection of sentences proven to survive, and none made by AIs of different makers.",
+ "doubt": "Good AIs may translate so well that few sentences break, and then the book says little about hurried people and cheap machines. Mixing in weak translators on purpose would keep it honest.",
+ "build": "The list of sentences with their questions and answers, the relay that shows each AI only one line, and the public ledger. Twenty thousand sentences on a hundred routes are millions of short pieces. Uncertain: whether whole in the relay also means clear to a real reader; that needs a trial with people."
+}

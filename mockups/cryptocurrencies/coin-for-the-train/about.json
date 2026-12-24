@@ -1,0 +1,16 @@
+{
+ "name": "A Coin for the Train",
+ "kind": "people",
+ "pitch": "An old phone on the pane becomes a coin slot: whoever stands in front of the closed shop pays twenty cents, and the model railway in the window starts to run.",
+ "person": "A child with a grandparent in front of a dark toy shop at eight in the evening. And a shopkeeper who hears next morning that the train ran 31 times.",
+ "unique": "The old coin slot comes back, without a machine and without breaking the pane. One can put it on anything that has a plug, and three sockets already make a little theatre.",
+ "works": "The phone shows a square and a price. As soon as the payment shows up in the network, it switches a socket on for the set time; for such small sums nobody waits for the confirmation. The owner sets a price and a time for each socket and sees the sum in the evening.",
+ "monero": "It is the coin: small sums without a card fee, without an account and without the shop learning who made the train run. The wallet on the phone can only receive.",
+ "topics": [
+  "cryptocurrencies",
+  "programming"
+ ],
+ "exists": "A shop in Utah lets its model trains run for tokens, there are children’s rides with coin or card, and hobby projects switch sockets for payments in other currencies such as USDC. Searches found no slot for Monero and none for a shop window.",
+ "doubt": "Few people in the street have Monero, and a child certainly has not. A button that simply costs nothing would make more trains run. Whoever pays without confirmation can cheat, even if only by twenty cents.",
+ "build": "The receiving part exists with the Egg Stand; on top comes switching a socket in the home network, for which there are open models. Only things that may run unattended, with a limit for the evening. To be measured: how many seconds pass from paying to starting, because a child does not wait for ten."
+}

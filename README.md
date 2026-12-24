@@ -121,6 +121,10 @@
 | [lineup](gambling-and-games/lineup/) | Self-hosted website to test a suspicion about your own life: your record is hidden among 19 made by pure luck, and friends or a jury who do not know the question say which one stands out. | complete |
 | [forreal](gambling-and-games/forreal/) | Fair head starts for family games: how many pairs, pieces or points the weaker player gets tonight, so that both play as hard as they can and each wins about every second time. Unfinished; everything stays in the browser. | **unfinished** |
 
+### Mockups
+
+[mockups](mockups/) holds 74 clickable sketches of further ideas, sorted by the same kind of topics. They are single web pages with invented data, not working programs.
+
 ## Requirements
 
 - Python 3.12 or later and a current browser for most of them. The README of each project has the exact list.

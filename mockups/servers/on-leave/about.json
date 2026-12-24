@@ -1,0 +1,18 @@
+{
+ "name": "On Leave",
+ "kind": "people",
+ "pitch": "The programs on your server are staff with punch cards: whoever nobody seems to need is sent on leave for two weeks, and if somebody screams it is back within seconds.",
+ "person": "Somebody whose small server is full after six years and who has forgotten what half of it is for. They go through the rack once a year, on a rainy Sunday, and shut two doors to the street while they are at it.",
+ "unique": "Administrators have long known the “scream test”: switch off and see who complains. Here it is made safe and friendly: every absence has an end, a call from any visitor wakes the program by itself, and you read who it was.",
+ "works": "It lists what runs on the server, who last asked for it and which other programs lean on it. Leave stops a program and leaves a doorkeeper at its door, who starts it as soon as somebody knocks. After two quiet weeks its files are packed into one box with instructions and kept for a year.",
+ "monero": "not used",
+ "topics": [
+  "servers",
+  "hosting websites",
+  "security",
+  "programming"
+ ],
+ "exists": "Kor finds unused parts in large clusters, Microsoft describes the scream test for its own use, and Sablier can put web programs to sleep until somebody comes. A search found no tool for owners of small servers that joins finding, leave, waking and farewell.",
+ "doubt": "Some programs are needed once a year and scream only then, in the middle of the tax return. The list of such rare jobs must be good, and the box must really unpack.",
+ "build": "A reader for containers and system services on Linux, the doorkeeper, the packing and unpacking, and the rack. Water My Server and Front Desk know much of this already. Uncertain: programs that talk to each other without a door, for example through files."
+}

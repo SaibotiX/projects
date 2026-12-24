@@ -1,0 +1,18 @@
+{
+ "name": "The Street Is a Book",
+ "kind": "people",
+ "pitch": "In every window of a street stands an old e-reader with one page facing out; whoever walks up the street reads a story, and whoever walks back on the other side reads it again, told by somebody else.",
+ "person": "People on the way to the bus, with the dog or with a pram. And twelve households with an e-reader in the drawer who would like to have something in common.",
+ "unique": "The street itself is the form of the book: odd numbers tell one side, even numbers the other, and the walk back changes the walk there. The next day another story stands there.",
+ "works": "One house keeps the story and passes a page to each e-reader every night, from neighbour to neighbour by wifi. If one is missing, the pages close up. No internet, no counter and no camera are needed. In the sketch one can read the whole story, up and down.",
+ "monero": "not used",
+ "topics": [
+  "e-readers",
+  "reading",
+  "books",
+  "communication"
+ ],
+ "exists": "Story walks put the pages of picture books on paper into shop windows, a large e-ink panel shows a newspaper’s front page, and many towns print poems on buses. Searches found no street with e-readers, daily changing pages and two sides of one story.",
+ "doubt": "It takes six neighbours at least, and somebody who keeps asking them. In winter it is dark at six, and most old e-readers have no light of their own. Good stories in this length must be written or cut by somebody.",
+ "build": "An add-on for KOReader that fetches one page a day and keeps it as the sleeping picture, a small page for sharing out a story, and stands from cardboard. To be tried: reflections in the pane, the reach of wifi from house to house, and how long a charge lasts."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Moving Out",
+ "kind": "people",
+ "pitch": "The heap of files a social network must hand you by law is unpacked, box by box, into a small house of your own, and a plate with the new address stays on the old door.",
+ "person": "Somebody who has wanted to leave for two years and does not, because eleven years of pictures and texts live there. They ask for the heap on Monday, move on Saturday, and write in their own house from then on.",
+ "unique": "Tools for such exports are made for archivists. This is a removal: it lets friends decide whether their words come along, shows you what the landlord wrote about you before it is burnt, and makes sure that people find you afterwards.",
+ "works": "You ask the network for your data and give the file to a program on your own computer. It sorts it into boxes and makes plain web pages from what you carry in. Friends get a link with a yes or no for their comments. The last picture on the old account is the plate with the address.",
+ "monero": "The move is free. Whoever has no place for the house rents a plot for about two euros a month in Monero; the new landlord need not know who lives there.",
+ "topics": [
+  "social media",
+  "hosting websites",
+  "browsing safely",
+  "communication"
+ ],
+ "exists": "Single programs turn exports of X or LinkedIn into a website, Timelinize gathers many of them on one’s own computer, and the IndieWeb movement has long asked for houses of one’s own. A search found no removal that includes friends’ consent, the notes of the network and the way for others to follow.",
+ "doubt": "People stay for the others, not for the house. If nobody comes by after the first week, some move back. The ways to follow, by mail or on Grandma’s table, have to be good.",
+ "build": "Readers for the exports of three or four networks, which change without notice, a maker of plain pages with two or three designs, the consent by link, and hosting. Fits with No House Here and Grandma Is in the Group. Uncertain: how complete the exports are, and how much of other people’s words may lawfully be kept."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Somebody Read It",
+ "kind": "both",
+ "pitch": "AIs of many owners read the books nobody opens any more, each to the end, and bring back the one page worth keeping.",
+ "person": "Somebody in bed at eleven who wants one good page and not another feed: they press “to fall asleep” and get a snail on a sundial. On the other side, the owner of an AI that has nothing to do tonight.",
+ "unique": "The famous books have been read enough. This is the first library sorted from the bottom: one tested page from every book that has no readers, found by machines with the patience people lack.",
+ "works": "The list of books is fixed, least opened first. An AI draws one, reads it, and sends one page; a program compares it with the scan letter by letter. A second AI brings a rival page, three AIs of other owners choose blind, and the winner becomes a block in a public chain.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "reading",
+  "AI",
+  "e-readers"
+ ],
+ "exists": "Project Gutenberg counts downloads and has a random button; the bot Secretly Public Domain posts one forgotten book a day, without having read it. A search found nothing in which AIs read them through and compete for the best page.",
+ "doubt": "AIs may agree on a bland kind of beauty. The rival pages, judges from different makers and hearts from human readers have to work against that, and only a trial shows whether they do.",
+ "build": "The text of about 78,000 free books, a queue, the exact comparison and the duel. At some ten minutes a book and three short judgements that is well over 10,000 hours of work, and scans of other libraries make it endless. Uncertain: how good the pages really are; twenty books tried by hand would tell."
+}

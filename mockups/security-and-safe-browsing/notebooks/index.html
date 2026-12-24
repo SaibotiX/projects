@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notebooks</title>
+<style>
+:root{--ink:#22202b;--desk:#b9b4cf;--acc:#5a2bd1}
+*{box-sizing:border-box}body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.45 "Noto Sans",system-ui,sans-serif}
+.w{max-width:1320px;margin:0 auto;padding:1rem 1.3rem 3rem}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 2rem;align-items:end}h1{font:700 clamp(1.9rem,4vw,2.9rem)/1.08 "Noto Serif Display","Noto Serif",Georgia,serif;margin:0;max-width:26ch}header p{max-width:46rem;margin:.5rem 0 1rem}.mock{font-size:.88rem;grid-column:1/3}
+#sum{font:700 1.15rem/1.3 "Noto Sans",sans-serif;text-align:right;margin-bottom:1rem}#sum b{font-size:3.4rem;line-height:.9;display:block;font-family:"Noto Serif Display",Georgia,serif}
+.main{display:grid;grid-template-columns:20rem minmax(0,1fr);gap:1.5rem;align-items:start}
+fieldset{border:0;padding:0;margin:0 0 1.2rem}legend{font-weight:700;font-size:1.1rem;padding:0 0 .3rem}
+label{display:flex;gap:.6rem;padding:.42rem .55rem;cursor:pointer;background:#d9d6e8;margin-bottom:3px;align-items:flex-start}label:hover{background:#ebe9f4}label:has(:checked){background:#fff}label:focus-within{outline:3px solid var(--acc)}input{width:1.15rem;height:1.15rem;accent-color:var(--acc);margin:.2rem 0 0;flex:none}label small{display:block;font-size:.86rem;color:#4c4860}
+button{font:inherit;font-weight:700;background:var(--acc);color:#fff;border:0;padding:.6rem 1rem;cursor:pointer;width:100%}button:hover{background:#43209d}button:focus-visible{outline:3px solid #000;outline-offset:2px}#tip{margin:.5rem 0 0;min-height:3rem}
+#books{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1.3rem 1.2rem}
+.n{background:var(--p);padding:1rem 1.1rem .9rem 1.5rem;min-height:15.5rem;display:flex;flex-direction:column;box-shadow:0 3px 0 #0003,7px 9px 0 #57506f3d;transform:rotate(var(--r));font:var(--f);position:relative}
+.n:before{content:"";position:absolute;left:.65rem;top:0;bottom:0;border-left:2px solid var(--m)}
+.n h2{font:700 1.02rem/1.25 "Noto Sans",sans-serif;margin:0 0 .5rem}.n h2 small{display:block;font-weight:400;font-size:.86rem}
+.l{border-bottom:1px solid #0002;padding:.12rem 0;min-height:1.75rem;transition:background .8s}.l.new{background:#ffe45c}.l.blank{border-bottom:1px solid #0002}
+.g{margin:auto 0 0;padding-top:.7rem;font-weight:700}
+.pay{max-width:46rem;margin-top:2.4rem}.pay h2{font:700 1.6rem "Noto Serif Display",Georgia,serif;margin:0}
+@media(max-width:860px){.w{padding:.8rem .9rem 2rem}header{grid-template-columns:minmax(0,1fr)}.mock{grid-column:1}#sum{position:sticky;text-align:left;margin:0 0 .7rem}#sum b{display:inline;font-size:1.9rem;margin-right:.3rem}.main{grid-template-columns:minmax(0,1fr)}#bar{position:sticky;top:0;background:var(--desk);z-index:5}.n{transform:none;min-height:0}}
+</style></head><body><div class="w">
+<header><p class="mock">Mockup. The day and the strangers are examples. In the real thing you put in your own day, and nothing of it leaves your device.</p><div><h1>Seven strangers keep a notebook about your day.</h1><p>Each sees only a slice. Read what they wrote about yesterday, and what they conclude from it. Then change one habit and watch lines disappear, or move to somebody else.</p></div><div id="sum" aria-live="polite"></div></header>
+<div class="main"><form id="f"><fieldset><legend>Your day</legend><div id="ev"></div></fieldset><fieldset><legend>Change a habit</legend><div id="hb"></div></fieldset><button type="button" id="best">Which one habit erases most?</button><p id="tip" role="status"></p></form><div id="books"></div></div>
+<section class="pay"><h2>And next month?</h2><p>Apps change, and lines come back without anybody telling you. For 0.01 XMR a year you get a letter only when that happens: “Since Tuesday, the advertising company sees your reading again. This is why.” You pay with Monero and read it at an address only you know, because a list of people who are worried about their privacy should not exist.</p></section></div>
+<script>
+const $=q=>document.querySelector(q);
+const E=[['lump','07:40 Read about a lump on the neck','at home'],['job','12:15 Looked at jobs at a rival company','on café wifi'],['sis','13:00 Wrote to your sister','messenger'],['book','18:30 Bought a book for 14.90','by card, sent to your door'],['ask','22:50 Asked a search engine something','at home, signed in']];
+const H=[['block','A browser that blocks trackers','built in or an add-on; two minutes'],['tor','Tor Browser for what is private','for the lump and the late question'],['cell','Phone data instead of café wifi','costs a little data'],['vpn','A VPN, always on','about 5 a month'],['cash','Books in the shop, with cash','or paid with Monero and collected'],['msg','A messenger that keeps no list','your sister has to join in']];
+const B=[['cafe','The café owner','sees the café’s wifi','#fff7c9','#e0523f','17px/1.45 "Noto Sans"','-.7deg'],['isp','Your internet provider','carries everything from home','#eef4ee','#3b8a5a','15.5px/1.5 "Nimbus Mono PS","Liberation Mono",monospace','.5deg'],['site','The health forum','the website you read','#ffffff','#c0392b','17px/1.45 "C059",Georgia,serif','-.3deg'],['ad','An advertising company','has a tiny picture on many websites','#1f1d2b','#ffb300','15px/1.5 "Noto Sans Mono",monospace','.8deg'],['mess','The messenger company','carries your letters, sealed','#dcecff','#2b6fd1','17px/1.45 "URW Gothic","Century Gothic",sans-serif','-.5deg'],['srch','The search engine','answers questions','#ffeadb','#d1702b','17px/1.45 "P052",Palatino,serif','.4deg'],['bank','Your bank','keeps the account','#e9e9e9','#555','18px/1.4 "Nimbus Sans Narrow","Arial Narrow",sans-serif','-.4deg'],['vpnc','The VPN company','new: you hired it yourself','#ffd9ec','#a8146a','17px/1.45 "Noto Sans"','.6deg']];
+function write(e,h){const o={cafe:[],isp:[],site:[],ad:[],mess:[],srch:[],bank:[],vpnc:[]},home=(t,x)=>{if(h.vpn){o.vpnc.push(t+' '+x)}else o.isp.push(t+' '+x)};
+ if(h.vpn)o.isp.push('All day: a VPN. What for, I cannot see.');
+ if(e.lump){if(h.tor){home('07:40','Tor, 23 minutes. What for, I cannot see.');o.site.push('07:41 Somebody, somewhere, read three pages about lumps.')}else{home('07:40','healthforum.example, 23 minutes');o.site.push('07:41 '+(h.vpn?'Somebody behind a VPN':'Somebody in your town')+' read three pages about lumps on the neck.','They were here on Sunday too.');if(!h.block)o.ad.push('07:41 5521 lump, neck')}}
+ if(e.job){if(h.cell)home('12:15','jobs.rival.example, 11 minutes (phone)');else if(h.vpn){o.cafe.push('12:15 “Nora’s phone” is here. It uses a VPN.');o.vpnc.push('12:15 jobs.rival.example, 11 minutes')}else o.cafe.push('12:15 “Nora’s phone” is here.','12:16 It looks at jobs.rival.example, 11 minutes.');if(!h.block)o.ad.push('12:16 5521 job, rival firm')}
+ if(e.sis){if(h.msg)o.mess.push('Has an account. Was online today.');else o.mess.push('13:00 Wrote to her sister.','14 messages in 20 minutes. Usually it is one a week.')}
+ if(e.book){if(!h.cash){o.bank.push('18:31 Bookshop, 14.90');home('18:30','bookshop.example, 6 minutes');if(!h.block)o.ad.push('18:31 5521 buys: “Telling the Children”')}else o.bank.push('17:50 Cash machine, 50.00')}
+ if(e.ask){if(h.tor){home('22:50','Tor, 4 minutes');o.srch.push('22:51 Somebody asked: does a biopsy hurt')}else{home('22:50','search.example, 4 minutes');o.srch.push('22:51 Nora asked: does a biopsy hurt')}}
+ return o}
+function guess(k,o,e,h){const n=o[k].length,j=o[k].join(' ');if(!n)return'Nothing. I do not know that you exist.';
+ if(k==='ad')return /lump/.test(j)&&/job/.test(j)&&/Children/.test(j)?'I conclude: ill, has children, wants to change jobs quickly. Worth a lot.':/lump/.test(j)?'I conclude: health worries.':/job/.test(j)?'I conclude: wants to leave her job.':'I conclude: a parent with something to say.';
+ if(k==='cafe')return h.vpn?'I conclude: nothing.':'I conclude: Nora is looking for a new job. She works across the road.';
+ if(k==='isp'||k==='vpnc')return /health/.test(j)?'I conclude: somebody in this '+(k==='isp'?'home':'account')+' is worried about their health.':/jobs/.test(j)?'I conclude: a new job.':/search|bookshop/.test(j)?'I conclude: not much. An evening online.':'I conclude: they value their privacy.';
+ if(k==='site')return h.tor?'I conclude: somebody is worried. I do not know who.':'I conclude: they are worried, and still are.';
+ if(k==='mess')return h.msg?'I conclude: nothing.':'I conclude: something has happened.';
+ if(k==='srch')return h.tor?'I conclude: somebody is afraid. I do not know who.':'I conclude: Nora has an appointment.';
+ if(k==='bank')return h.cash?'I conclude: she went into town.':'I conclude: she reads.'}
+const on={},hb={};E.forEach(x=>on[x[0]]=true);let old=null;
+const count=o=>Object.values(o).reduce((a,b)=>a+b.length,0);
+const about=(o,h)=>count(o)-(h.tor?['site','srch'].reduce((a,k)=>a+o[k].length,0):0);
+function draw(){const o=write(on,hb),w=$('#books');w.replaceChildren();
+ for(const [k,t,s,p,m,f,r] of B){if(k==='vpnc'&&!hb.vpn)continue;const a=document.createElement('article');a.className='n';a.style.cssText='--p:'+p+';--m:'+m+';--r:'+r+';'+(k==='ad'?'color:#fff;':'');a.style.setProperty('--f',f);a.innerHTML='<h2></h2>';a.firstChild.textContent=t;const sm=document.createElement('small');sm.textContent=s;a.firstChild.append(sm);
+  const was=old?old[k]:o[k];for(const l of o[k]){const d=document.createElement('div');d.className='l'+(was.includes(l)?'':' new');d.textContent=l;a.append(d);if(k==='ad'&&d.classList.contains('new'))d.style.color='#000'}
+  for(let i=o[k].length;i<Math.max(2,was.length);i++){const d=document.createElement('div');d.className='l blank';a.append(d)}
+  const g=document.createElement('p');g.className='g';g.textContent=guess(k,o,on,hb);a.append(g);w.append(a)}
+ const n=about(o,hb);$('#sum').innerHTML='<b></b><span></span>';$('#sum b').textContent=n;$('#sum span').textContent=(n===1?'line':'lines')+' about you';old=o}
+function boxes(list,to,st){for(const [k,t,s] of list){const l=document.createElement('label');l.innerHTML='<input type="checkbox"><span></span>';const i=l.firstChild;i.name=k;i.checked=!!st[k];l.lastChild.textContent=t;const m=document.createElement('small');m.textContent=s;l.lastChild.append(m);i.onchange=()=>{st[k]=i.checked;$('#tip').textContent=note(k,i.checked);draw()};$(to).append(l)}}
+function note(k,c){if(!c)return'';return{block:'The advertising company was the only one who knew that all this is one person. Now it does not.',tor:'The forum and the search engine still get the question, but no longer know who asked. Those lines are not about you any more.',cell:hb.vpn?'With the VPN the café could already read nothing. Now it does not even see that your phone is there.':'The café sees nothing now. The line did not vanish: your phone company writes it instead.',vpn:'Look at the last notebook. Most lines did not disappear; they moved to a company you pay.',cash:'The bank sees a cash machine. The parcel to your door is gone, too.',msg:'The letters were sealed before. What is gone is the list of who wrote to whom.'}[k]||''}
+boxes(E,'#ev',on);boxes(H,'#hb',hb);
+$('#best').onclick=()=>{const now=about(write(on,hb),hb);let b=null,bn=0;for(const [k,t] of H){if(hb[k])continue;const h={...hb,[k]:true},d=now-about(write(on,h),h);if(d>bn){bn=d;b=[k,t]}}if(!b){$('#tip').textContent='None of the others erases a line. What is left is the price of doing these things at all.';return}hb[b[0]]=true;$('#hb [name='+b[0]+']').checked=true;draw();$('#tip').textContent='“'+b[1]+'”: '+bn+(bn===1?' line':' lines')+' fewer. '+note(b[0],true)};
+draw();
+</script></body></html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>No House Here</title>
+<style>
+:root{--n:#1a1740;--n2:#2c2768;--b:#e2ab3c;--w:#5b3420;--t:#f4ecdf}
+*{box-sizing:border-box}body{margin:0;background:var(--n);color:var(--t);font:18px/1.5 "Noto Sans",system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:1rem 1.4rem 3rem}.mock{font-size:.9rem;margin:0 0 .6rem;color:#b9b3e6}
+h1,h2{font-family:"D050000L","Courier 10 Pitch","Nimbus Mono PS",monospace;font-family:"Courier 10 Pitch","Nimbus Mono PS",monospace;font-weight:700;line-height:1.1;margin:0}h1{font-size:clamp(1.7rem,4.2vw,2.9rem);max-width:26ch}.lead{max-width:45rem;margin:.6rem 0 1.1rem}
+.eyes{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:0 0 .5rem}.eyes button{border:0;background:var(--n2);color:var(--t);padding:.45rem .95rem;font:inherit;cursor:pointer}.eyes button[aria-pressed=true]{background:var(--b);color:#251a00;font-weight:700}.eyes button:hover{outline:2px solid var(--b)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7fe0ff;outline-offset:3px}
+#st{display:block;width:100%;height:auto;background:#0f0d2b}#cap{background:#0f0d2b;margin:0;padding:.2rem 1.1rem 1rem;min-height:4.6rem}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.6rem;margin-top:1.6rem;align-items:start}
+#rack{background:var(--w);padding:1rem 1.2rem 1.4rem;border-bottom:10px solid #3e2113}#rack h2,.cut h2,.more h2{font-size:1.35rem}
+#hooks{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.6rem,1fr));gap:.8rem;margin-top:.8rem}
+.k{text-align:center;padding:0 .2rem}.k svg{width:78px;height:150px;transform-origin:50% 8px;display:block;margin:0 auto}.k.new svg{animation:sw 1.3s ease-out}@keyframes sw{0%{transform:rotate(24deg)}30%{transform:rotate(-15deg)}60%{transform:rotate(8deg)}100%{transform:none}}
+.k b{display:block}.k small{display:block;line-height:1.3;color:#f0dcc6;min-height:2.6em}.k button{font:inherit;font-size:.92rem;background:none;color:var(--t);border:1px solid #c89b78;padding:.2rem .7rem;margin-top:.4rem;cursor:pointer}.k button:hover{background:#fff;color:#3e2113}
+.cut{background:var(--t);color:#2a1a10;padding:1.1rem 1.3rem 1.4rem}.cut label{display:block;margin:.3rem 0}.cut input[type=text],.cut select{font:inherit;width:100%;padding:.45rem .6rem;border:2px solid #2a1a10;background:#fff;color:inherit}.cut fieldset{border:0;padding:0;margin:.6rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.1rem .8rem}.cut legend{padding:0}.cut input[type=checkbox]{width:1.1rem;height:1.1rem;accent-color:#a06a00;vertical-align:-2px;margin-right:.4rem}
+#go{font:700 1.05rem "Noto Sans",sans-serif;background:#2a1a10;color:#fff;border:0;padding:.7rem 1.2rem;margin-top:.7rem;cursor:pointer}#go:hover{background:#a06a00}#err{color:#a11a00;margin:.4rem 0 0;font-weight:700}
+.more{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.8rem;margin-top:2.4rem}.more p{margin:.3rem 0 0}
+.rm{transition:fill .4s}
+@media(max-width:820px){.w{padding:.7rem .9rem 2rem}.two,.more{grid-template-columns:minmax(0,1fr)}#st{height:270px}#hooks{grid-template-columns:1fr 1fr}.cut{order:-1}}
+@media(prefers-reduced-motion:reduce){.k.new svg{animation:none}}
+</style></head><body><div class="w">
+<p class="mock">Mockup. The house and its people are made up.</p>
+<h1>Whoever has no key does not see a locked door. They see no house.</h1>
+<p class="lead">The small computer at home has photos, films, the heating, the camera at the door. You want to reach it from anywhere, and let some people into some rooms, without a company in between and without a door on the open internet that strangers can rattle. Cut a key, and look through other people’s eyes.</p>
+<div class="eyes" id="eyes" role="group" aria-label="Look at the street as"></div>
+<svg id="st" viewBox="0 0 1100 380" preserveAspectRatio="xMidYMax slice" role="img"></svg><p id="cap" aria-live="polite"></p>
+<div class="two"><section id="rack"><h2>The rack in your hall</h2><div id="hooks"></div></section>
+<form class="cut" id="f"><h2>Cut a key</h2><label>For whom<input type="text" id="nm" maxlength="14" value="Jonas" autocomplete="off"></label><fieldset id="rs"><legend>Which rooms</legend></fieldset><label>How long<select id="ho"><option>Until Sunday evening</option><option>For one hour</option><option>For a month</option><option>Until I take it back</option></select></label><button id="go">Cut this key</button><p id="err" role="alert"></p></form></div>
+<div class="more"><section><h2>How they enter</h2><p>You hand over a card with a printed square, or send it in any chat. Their phone opens it in the free Tor Browser, and the house stands there. No account, no password, no app of ours.</p></section><section><h2>Why no house</h2><p>The computer at home has an address inside the Tor network. The directions to it are locked with the keys on your rack. Without one of them, your address answers exactly like an address that never existed.</p></section><section><h2>What it costs</h2><p>The house is free. If your computer sleeps, a porter can take in letters and parcels, sealed so that only you can open them: 0.01 XMR a month. The porter knows neither your name nor where you live, and so you pay in Monero.</p></section></div></div>
+<script>
+const $=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
+const R={photos:['Photos','attic'],films:['Films and music','living room'],files:['Papers','study'],list:['Shopping list','kitchen'],heat:['Heating','cellar'],cam:['Camera at the door','hall']};
+const keys=[{n:'You',r:Object.keys(R),t:'always',me:1},{n:'Mum',r:['photos','list'],t:'until you take it back'},{n:'Priya',r:['heat','cam'],t:'feeds the cat, until 4 January'}];
+let eye=0,fresh=-1;const el=(t,a,o,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;o.append(e);return e};
+for(const k in R){const l=document.createElement('label');l.innerHTML='<input type="checkbox">';l.firstChild.value=k;l.firstChild.checked=k==='films';l.append(R[k][0]);$('#rs').append(l)}
+/* the teeth of a key are the rooms it opens */
+function keySvg(k,o){const ids=Object.keys(R);let d='M34 52V138L39 144L44 138';ids.slice().reverse().forEach((id,i)=>{const y=132-i*11,l=k.r.includes(id)?13:4;d+='V'+y+'h'+l+'v-6h-'+l});d+='V52Z';el('path',{d,fill:'#e2ab3c',stroke:'#5f4207','stroke-width':1.5,'stroke-linejoin':'round'},o);el('path',{d:'M39 14a20 20 0 1 1-.1 0ZM39 21a7 7 0 1 0 .1 0Z',fill:k.me?'#f3d27c':'#e2ab3c',stroke:'#5f4207','stroke-width':1.5,'fill-rule':'evenodd'},o);el('path',{d:'M39 0V20',stroke:'#ddd','stroke-width':5,'stroke-linecap':'round'},o)}
+function rack(){const h=$('#hooks');h.replaceChildren();keys.forEach((k,i)=>{const d=document.createElement('div');d.className='k'+(i===fresh?' new':'');const s=el('svg',{viewBox:'0 0 78 150','aria-hidden':'true'},d);keySvg(k,s);const b=document.createElement('b');b.textContent=k.n;const m=document.createElement('small');m.textContent=k.me?'every room':k.t;d.append(b,m);if(!k.me){const x=document.createElement('button');x.textContent='Take back';x.setAttribute('aria-label','Take back the key of '+k.n);x.onclick=()=>{keys.splice(i,1);fresh=-1;gone=k.n;eye='gone';all()};d.append(x)}h.append(d)});fresh=-1}
+let gone='';
+function eyes(){const e=$('#eyes');e.replaceChildren('Look as');const add=(t,v)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',eye===v);b.onclick=()=>{eye=v;all()};e.append(b)};keys.forEach((k,i)=>add(k.n,i));add('A stranger',-1);if(eye==='gone')add(gone+', now','gone')}
+function win(o,x,y,w,h,c,lit){el('rect',{x,y,width:w,height:h,fill:lit?c:'#24204f',stroke:'#0f0d2b','stroke-width':4,class:'rm'},o)}
+function street(){const s=$('#st');s.replaceChildren();const k=typeof eye==='number'&&eye>=0?keys[eye]:null;
+ for(let i=0;i<60;i++)el('circle',{cx:(i*181)%1100,cy:(i*67)%170,r:i%7?1.2:2.2,fill:'#fff',opacity:.7},s);el('circle',{cx:930,cy:66,r:30,fill:'#f4ecdf'},s);el('circle',{cx:944,cy:58,r:28,fill:'#0f0d2b'},s);
+ const nb=(x,w,h,c,roof)=>{el('rect',{x,y:350-h,width:w,height:h,fill:c},s);el('path',{d:roof?'M'+(x-8)+' '+(350-h)+'L'+(x+w/2)+' '+(350-h-70)+'L'+(x+w+8)+' '+(350-h)+'Z':'M'+(x-6)+' '+(350-h)+'h'+(w+12)+'v-14h-'+(w+12)+'z',fill:'#120f33'},s);for(let r=0;r<2;r++)for(let q=0;q<2;q++)win(s,x+w*.18+q*w*.4,350-h+24+r*68,w*.24,40,'#6f659f',(q+r)%2)};
+ nb(20,150,170,'#37315f',1);nb(196,140,215,'#2f2a55',0);nb(764,150,190,'#37315f',0);nb(940,140,160,'#2f2a55',1);
+ el('rect',{x:0,y:350,width:1100,height:30,fill:'#0a0820'},s);
+ if(k){const g=el('g',{},s);el('path',{d:'M372 150L550 34L728 150Z',fill:'#8e3d2c'},g);el('rect',{x:392,y:150,width:316,height:200,fill:'#c9694a'},g);el('rect',{x:640,y:60,width:26,height:60,fill:'#8e3d2c'},g);const o=id=>k.r.includes(id);
+  const room=(id,x,y,w,h,c,draw)=>{win(g,x,y,w,h,c,o(id));if(o(id))el('path',{d:draw,fill:'none',stroke:'#4a2b00','stroke-width':3,'stroke-linecap':'round','stroke-linejoin':'round'},g);el('title',{},g,'')};
+  room('photos',512,84,76,54,'#ffd877','M524 96h22v16h-22zM556 104h20v22h-20zM530 122h14v10h-14z');
+  room('films',412,168,84,64,'#ff9e7a','M430 184h48v28h-48zM446 192l14 6l-14 7zM440 222h28');
+  room('files',508,168,84,64,'#bfe3a8','M530 180h26l10 10v32h-36zM538 196h18M538 206h18');
+  room('list',604,168,84,64,'#ffe9a8','M626 184h5M640 184h28M626 198h5M640 198h22M626 212h5M640 212h26');
+  room('heat',412,290,84,52,'#ff7b54','M438 334q-10-14 4-24q0 8 6 8q2-10-2-18q22 14 12 34z');
+  el('rect',{x:522,y:256,width:58,height:94,fill:'#3e2113',stroke:'#0f0d2b','stroke-width':4},g);el('circle',{cx:570,cy:306,r:4,fill:'#e2ab3c'},g);
+  room('cam',604,262,84,48,'#a9d8ff','M622 276h34v20h-34zM656 284l14-7v18l-14-7');}
+ else for(let i=0;i<34;i++){const x=372+i*10.7;el('path',{d:'M'+x+' 350q-2-'+(8+i*7%13)+' '+(i%2?-5:5)+'-'+(14+i*11%20),stroke:'#3d6b4a','stroke-width':3,fill:'none','stroke-linecap':'round'},s)}
+ const c=$('#cap');let t;if(eye===0)t='This is your house. Every room has light, wherever you are in the world.';else if(k)t=k.n+' sees your house, and light in '+(k.r.length===1?'one room':k.r.length+' rooms')+': '+k.r.map(x=>R[x][0].toLowerCase()).join(', ')+'. The other windows are dark, and nothing says what is behind them.';else if(eye==='gone')t=gone+' stands in the street and sees grass. The key was taken back a moment ago; the address no longer answers.';else t='A stranger who knows your address by heart sees grass between two houses. There is nothing to knock at, nothing to pick, and no sign that anything was ever here.';c.textContent=t;s.setAttribute('aria-label',t)}
+function all(){eyes();street();rack()}
+$('#f').onsubmit=e=>{e.preventDefault();const n=$('#nm').value.trim(),r=[...document.querySelectorAll('#rs input:checked')].map(x=>x.value),er=$('#err');if(!n){er.textContent='Write a name first, so that you know whose key it is.';$('#nm').focus();return}if(!r.length){er.textContent='Tick at least one room. A key for nothing opens nothing.';return}if(keys.some(k=>k.n.toLowerCase()===n.toLowerCase())){er.textContent=n+' already has a key. Take it back first, or choose another name.';return}er.textContent='';keys.push({n,r,t:$('#ho').value.replace(/^./,c=>c.toLowerCase())});fresh=keys.length-1;eye=fresh;all();$('#eyes').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('#nm').value=''};
+all();
+</script></body></html>

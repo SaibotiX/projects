@@ -1,0 +1,16 @@
+{
+ "name": "The Bookmaker’s Stool",
+ "kind": "people",
+ "pitch": "A betting game in which you are the bookmaker: you write on the board what each wooden duck pays, and try to smile whoever wins.",
+ "person": "Friends who like to bet, on an evening when they would otherwise all lose to the same website. Alone, somebody who wants to know in ten minutes why the house always wins.",
+ "unique": "Betting games put you in front of the counter. Here the skill is behind it: prices, a queue that reacts to them, and a red bar that shows what each winner would cost you. You learn how gambling works by being the one who earns from it.",
+ "works": "One race takes three minutes. Alone, villagers with their own opinions and foolishness come to your board. With friends, each takes the stool for one race while the others bet from their telephones. A race is made from secret numbers of all players, so nobody can arrange it.",
+ "monero": "Friends may put the same small sum into one purse, shared out by chips after the last race. There is no house, no cut, and nobody can lose more than their share of the purse.",
+ "topics": [
+  "gambling",
+  "cryptocurrencies"
+ ],
+ "exists": "There are betting simulators with play money such as FakeBet and TryToBet, where you are the customer, and a programmer’s script that models a bookmaker. A search found no playable game with the player behind the board. Our own housewins makes you the house too, but as a savings jar for roulette.",
+ "doubt": "Bets among friends for real coins can be gambling in the eyes of the law, which differs from country to country. With chips only it is still a full game.",
+ "build": "A small game: rules, villagers that feel human, telephones that join by a link, the purse. Most of the care goes into the villagers and into short, funny races. Uncertain: how many friends have the patience for prices."
+}

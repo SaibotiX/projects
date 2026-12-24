@@ -1,0 +1,18 @@
+{
+ "name": "A Friend on a String",
+ "kind": "people",
+ "pitch": "A friendship bracelet whose beads are the key of your friend’s phone: if somebody else writes in her name one day, the beads on the display no longer match those on your wrist.",
+ "person": "Two friends of fourteen or of forty with a box of beads. Later one of them, who gets a message, “new phone, what was the door code again?”",
+ "unique": "Checking a key becomes a present that one wears. One sees it every day, and it needs neither digits nor a second meeting. The shape of each bead says the same as its colour.",
+ "works": "The phone makes a row of 24 beads in eight kinds from the public part of its key and says which one comes next. The other phone draws the same row beside the name in the chat and compares it by camera or by eye. One wrong bead means mis-threaded; with another key about twenty are wrong.",
+ "monero": "not used",
+ "topics": [
+  "cryptography",
+  "chats of every kind",
+  "security",
+  "communication"
+ ],
+ "exists": "Children thread their names as binary bracelets, a patent of 2010 describes beads with messages, and in research there are pictures instead of digits. Signal and WhatsApp have a square to scan. Searches found no jewellery that carries the key of another person.",
+ "doubt": "Messengers warn already when a key changes, and nobody takes notice; perhaps nobody would look at the wrist either. 24 beads hold 72 bits, a good deal less than the sixty digits: enough for friends, if the making is deliberately slow, but not for people with powerful enemies.",
+ "build": "The row of beads is small; it must be worked out slowly, so that nobody can search for a similar one, and somebody who knows about it has to check that. It should live inside an existing free messenger or beside one that shows its key. Reading beads by camera can come later, because the eye is enough. The first trial costs a box of beads."
+}

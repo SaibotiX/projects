@@ -1,0 +1,18 @@
+{
+ "name": "The Canoe by the Lake",
+ "kind": "people",
+ "pitch": "Hang a sheet of paper on things that mostly stand about, a canoe, a cider press, a trailer; whoever wants to use one pays by phone for an hour and gets the number of the lock, and you need not be there.",
+ "person": "Somebody whose canoe goes out on nine days a year. And somebody who stands on the bank with a free afternoon and no canoe.",
+ "unique": "Such lending exists only with a company, an app and a lock on the internet. Here a sheet of paper and a number lock from the hardware shop are enough, and the owner and the borrower never need to know each other.",
+ "works": "The square on the sheet opens a page from a small program at the owner’s home. It shows whether the thing is free, takes the payment and hands out the number. With the simple lock the owner changes the number each week; a better one computes from clock and secret which number is valid when, without internet.",
+ "monero": "It carries the idea: very small sums straight to the owner, without account, fee or name, and a payment can open a lock by itself.",
+ "topics": [
+  "cryptocurrencies",
+  "cryptography",
+  "communication",
+  "servers"
+ ],
+ "exists": "Companies lend bicycles and boats by app, university projects open lockers by QR code, and some locks compute their numbers without internet. A search found nothing free that lets a private person lend one single thing this way. It is close to our Egg Stand and could share its till.",
+ "doubt": "With the simple lock an old number works until Sunday. And whoever lends something on which people can come to harm needs insurance; a cider press is easier than a canoe.",
+ "build": "The till of Egg Stand with a calendar and numbers for a lock; it can be tried with worthless coins and an eight-euro lock. The computing lock is a small board with a battery and a bolt, and a second step. Uncertain: liability and tax for private lending, which differ by country."
+}

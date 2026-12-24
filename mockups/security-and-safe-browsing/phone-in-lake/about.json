@@ -1,0 +1,18 @@
+{
+ "name": "Phone in the Lake",
+ "kind": "people",
+ "pitch": "A drill for the day your phone is gone: let it fall, see which accounts it pulls down with it, and tie the one rope that saves the most.",
+ "person": "Somebody who has just heard how a friend was locked out of everything for a week. They try it in the evening in ten minutes, write one sheet of paper, and repeat it once a year or before a journey.",
+ "unique": "Checklists ask account by account. This looks at who depends on whom, finds the loop in which the mail waits for the password safe and the safe for the mail, and says which single step loosens it.",
+ "works": "You name your accounts and tick how you get in, never a password. A program follows the ropes from the lost phone and works out what is reachable, by which way and when. Then comes the real drill: the phone lies in a drawer for an hour, and you try.",
+ "monero": "The lake is free. For a small sum a year it watches whether services change their way back in and tells you which rope has come loose; paid in Monero, because such a list should not have a name on it.",
+ "topics": [
+  "security",
+  "browsing safely",
+  "cryptocurrencies",
+  "communication"
+ ],
+ "exists": "There are checklists for the lost phone, three-minute audits and advice to hold a drill twice a year. A search found none that works out the dependencies between accounts or finds such loops.",
+ "doubt": "A list of a person’s weak points is itself a danger. It has to stay on the device, work without the internet and forget everything on request.",
+ "build": "A page that runs entirely in the browser, a set of rules for some hundred common services and how one gets back into each, the search for loops and the drill with a clock. Uncertain: services change their rules without notice, so the rules need care; that is what the yearly sum pays for."
+}

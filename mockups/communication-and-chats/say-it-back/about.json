@@ -1,0 +1,17 @@
+{
+ "name": "Say It Back",
+ "kind": "people",
+ "pitch": "A chat for quarrels with one rule: your keyboard stays locked until you have said what the other one means, and they agree.",
+ "person": "Somebody who has written the angry message at 21:14 and has not sent it yet. They send a link to this room instead. The second time, one of the two only says: shall we go into the room?",
+ "unique": "Every chat makes answering quick. This one puts a lock between reading and answering, and only the other person has the key. No machine judges, scores or gives advice.",
+ "works": "One writes. The other says it back in their own words; the writer presses yes, or no with a hint. Then the keyboard opens and the roles change. At the end both keep one page with what each wanted understood, and either can delete the rest for both.",
+ "monero": "The first quarrel is free, later rooms cost about one euro, paid in Monero, so that nobody appears on a list of people who quarrel.",
+ "topics": [
+  "chats of every kind",
+  "communication",
+  "cryptography"
+ ],
+ "exists": "The rule comes from the psychologist Anatol Rapoport and is used in couples therapy, on paper worksheets. A search found many guides and no chat that enforces it.",
+ "doubt": "Whoever is really angry leaves the room and uses the ordinary chat. It works only when both agree beforehand, best on a good day.",
+ "build": "A small chat for two with locked messages, the turn-taking and the closing page: one of the smallest things on this list. What needs care are the words and how it feels when somebody presses no for the third time."
+}

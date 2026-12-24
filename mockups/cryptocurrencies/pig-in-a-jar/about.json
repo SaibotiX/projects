@@ -1,0 +1,18 @@
+{
+ "name": "Pig in a Jar",
+ "kind": "people",
+ "pitch": "An old phone in a preserving jar becomes a piggy bank: when Grandma sends a coin from afar it falls and clinks, and the lid opens only when child and parents put their two halves of the key together.",
+ "person": "A family with a child of about seven, an old phone in the drawer and grandparents 600 kilometres away. The child looks in every morning; the grandparents get a picture of a pleased pig.",
+ "unique": "Savings apps for children are accounts with a company behind them. This is a thing on a shelf made of rubbish and a jar, holds real coins without a bank, and nobody can open it alone, not even the parents.",
+ "works": "A program on the old phone shows a pig and knows only how to see coins arrive. The key to spend is made in two halves, which Monero calls a shared wallet; both are needed for every payment. A computer in the family or a rented watcher tells the phone when something has come.",
+ "monero": "It carries the idea: very small gifts across borders without fee, account or date of birth, and a key that can be sawn in two.",
+ "topics": [
+  "cryptocurrencies",
+  "cryptography",
+  "communication",
+  "security"
+ ],
+ "exists": "Pigzbe sold a piggy bank with a coin of its own from 2018 and seems to have fallen silent, CryptoKids Piggy is a demonstration without real coins, and there are jars that count metal coins. A search found none for Monero, none made from an old phone and none with two halves of a key.",
+ "doubt": "The value of the coins can halve, and a child understands that badly. An old battery on a cable must be healthy and not grow hot; the jar needs a hole, and it should say when a phone is unfit.",
+ "build": "A page for old phones that always stays on, the watching wallet, the shared wallet with two halves on cards, and a simple way to send. It can be tried in full with worthless coins. Uncertain: shared wallets in Monero need several rounds of messages for each payment, which must become two scans of a card."
+}

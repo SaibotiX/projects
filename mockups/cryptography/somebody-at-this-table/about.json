@@ -1,0 +1,17 @@
+{
+ "name": "Somebody at This Table",
+ "kind": "people",
+ "pitch": "With coins and folding menus a table finds out whether one of them has paid the bill, wants to go home or is not doing well, without anybody learning who.",
+ "person": "Four friends in a restaurant whose bill has been paid. And one of them who, on another evening, cannot pay their share and could not bring themselves to say so.",
+ "unique": "A sentence is said aloud at the table and yet belongs to nobody. That is not promised but can be seen: whomever one accuses, the hidden coins could always have lain in a way that fits.",
+ "works": "Between each two neighbours lies a coin that only they see. Each says whether their two coins are the same or different, and whoever it was says the opposite. An odd number of “different” means somebody here. As a box it needs no electricity; for people who are apart, phones can do the same without a server learning it.",
+ "monero": "not used",
+ "topics": [
+  "cryptography",
+  "communication",
+  "chats of every kind"
+ ],
+ "exists": "The method is by David Chaum, 1988, known as the dining cryptographers, and stands in every textbook. There are research programs built on it, and apps such as Ghost for anonymous messages among friends with other methods. Searches found no box and no app that brings it to a dinner table.",
+ "doubt": "One has to explain it once, and some will miscount. If two say it at the same time it cancels out, and it takes another round or two. And if somebody is really not doing well, an anonymous sentence is only a beginning.",
+ "build": "The page for one person exists in the sketch; what is needed is a version in which each has their own phone, or simply the box with eight menus, eight coins and a card with the rules. The arithmetic was tried 200,000 times here without a mistake. For phones at a distance somebody who knows such protocols must check it."
+}

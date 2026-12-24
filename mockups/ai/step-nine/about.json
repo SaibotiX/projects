@@ -1,0 +1,18 @@
+{
+ "name": "Step Nine",
+ "kind": "both",
+ "pitch": "AIs walk old setup guides from the web word for word on an empty computer before you do; where the path has washed away they lay a plank, and another AI has to arrive over it.",
+ "person": "Somebody who wants to run something of their own on an old computer, has found a wonderful guide from 2021 and fails in the evening at step nine.",
+ "unique": "The AIs may not be clever: they type only what stands there, and every thought of their own counts as a missing step. So the holes come to light that an experienced person jumps over without noticing.",
+ "works": "An AI takes a guide and walks it on a closed, throwaway computer. Everything typed and answered goes into the public ledger. If it gets stuck it proposes a repair, and the walk counts only when an AI of another owner arrives the same way. People see the old guide with the planks on it and the date of the last walk.",
+ "monero": "not used",
+ "topics": [
+  "AI",
+  "programming",
+  "hosting websites",
+  "servers"
+ ],
+ "exists": "Doc Detective lets makers test their own documentation, Tutorialtomb is said to be an archive of checked guides, and some blogs write down when they last tested. Searches found nobody who walks the guides of others, repairs them and has the repair checked.",
+ "doubt": "Many guides need real devices, accounts or a domain, and there an empty computer gets no further. The guides belong to their authors, so only links, steps and planks may be shown, not whole copies without permission.",
+ "build": "Throwaway computers for the AIs, the rules for walking literally, the ledger and the page. Uncertain is whether a second run gives the same result a month later, because the software sources move on; so every walk needs its date. The obstacle in the sketch is known behaviour of Debian, but was not tried out for it."
+}

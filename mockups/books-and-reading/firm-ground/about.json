@@ -1,0 +1,17 @@
+{
+ "name": "Firm Ground",
+ "kind": "people",
+ "pitch": "Walking maps for long books: where the ground gets soft, how many turned back there, and how many pages it is until it carries you again.",
+ "person": "Somebody on page 152 of Moby-Dick who has not opened it for nine days. They want to know one thing: does it stay like this? They look again at the next soft stretch, and before choosing the next big book.",
+ "unique": "Ratings judge a whole book and come from those who finished. This uses the ones who gave up, and tells you at your page whether to go on, go around or stop with a good conscience, without giving away the story.",
+ "works": "E-readers know the last page opened. Readers who agree share only that number, and one word about each stretch if they went on. From many such numbers comes the height map; short texts about the detours are written by people who know the book.",
+ "monero": "Old books are free. New books and the signpost on the e-reader cost a small sum a year in Monero, so that what you read and where you gave up is tied to nobody.",
+ "topics": [
+  "books",
+  "reading",
+  "e-readers"
+ ],
+ "exists": "The mathematician Jordan Ellenberg once guessed from Kindle highlights how far people get. Blogs list chapters to skip, and apps such as BookCast show notes at your page. A search found no map of where readers of a book stop and how those who went on felt.",
+ "doubt": "It needs many readers of the same book before a map is true. The first maps would have to be drawn by hand by people who know the book, and say so.",
+ "build": "An add-on for the free reading program KOReader that shares the last page, a small server, and thirty maps drawn by hand for the start. Uncertain: whether enough people share their place; Amazon has these numbers and does not give them out."
+}

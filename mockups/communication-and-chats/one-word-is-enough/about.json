@@ -1,0 +1,18 @@
+{
+ "name": "One Word Is Enough",
+ "kind": "both",
+ "pitch": "In old telegraph code books a single word stood for a whole sentence; AIs read them, and people can write to each other with them again.",
+ "person": "Two people who like to have a language of their own, and a family chat in which one evening nothing stands but “CATAPULT”.",
+ "unique": "The books become usable from both sides: one says what one means and gets the word, or looks up a word that has arrived. So reading old scans turns into a way of chatting.",
+ "works": "Each page is one piece of work. The code words stand in alphabetical order, so a misread word is noticed at once, and an index by subject checks the meaning. If two AIs agree, the page becomes a block in a public ledger. People choose sentences, see what the telegram would have cost and send it; the answer comes in code, too.",
+ "monero": "not used",
+ "topics": [
+  "chats of every kind",
+  "books",
+  "AI",
+  "communication"
+ ],
+ "exists": "John McVey keeps a directory of over a hundred such books with scans and some transcripts. The Anglo-American Telegraphic Code of 1891 is on the Internet Archive and out of copyright; Lapham’s Quarterly has quoted pretty words from it. Searches found no place where one can look up or write with them.",
+ "doubt": "It is a joke for a few weeks, and most of the entries are about freight, cotton and prices, not about aunts. The good ones must be found among some ten thousand.",
+ "build": "To begin with, one book: about 470 pages in clean print, which AIs should read well. Then a small page to look things up and to copy the words into any chat; an app of its own is not needed. Only four code words in the sketch are real, taken from a second source, and even these should be checked in the book itself."
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Radio for One",
+ "kind": "people",
+ "pitch": "An old radio with an old phone inside becomes a station for a single listener: on the dial are his grandchildren, his choir, and at five the novel that the family reads to him in turn.",
+ "person": "A grandfather who can hardly see and has switched on the radio at 16:58 every day for years. And a family of five in four towns, each of whom has ten minutes on the tram.",
+ "unique": "Aids for old people bring something new to learn. This uses the one device he has always mastered, and gives the family a task that is lovelier than “ring him some time”: chapter twelve still needs a voice.",
+ "works": "The family speaks into the phone and chooses his radio, from the chat they already have or a simple page. The station sorts it on to the dial, puts the chapters in order and crackles in between. If he holds the one key and speaks, his voice is a message in the family chat.",
+ "monero": "not used",
+ "topics": [
+  "communication",
+  "books",
+  "reading",
+  "chats of every kind"
+ ],
+ "exists": "Bruno is a designer’s radio with one key for recorded messages, Yayagram sends voices from a box to Telegram, Relish sells a radio for people with dementia. A search found none with the family as stations on a real dial, and none in which a family reads a novel together over distance.",
+ "doubt": "Somebody has to build the phone into the radio; not every family has such a person. A repair café could do it on a Saturday. Books still under copyright may be read at home, but the rules for sending them differ.",
+ "build": "A program for old phones or a small board that plays by the position of a knob, a page for speaking and reading, the order of chapters, and instructions with pictures for the building-in. A sister of Grandma Is in the Group and able to share its helper in the chat. Uncertain: how best to read the old knob; a cheap turning sensor should do."
+}

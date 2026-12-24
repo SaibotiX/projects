@@ -1,0 +1,18 @@
+{
+ "name": "Bound Backup",
+ "kind": "people",
+ "pitch": "Once a year your website becomes a real book, and its last nine pages hold the whole site for a camera, so that a phone and the book can bring it back.",
+ "person": "Somebody who has written about a river for fifteen years and wants it to outlast them. They give three copies away at Christmas; a grandchild photographs nine pages in 2051.",
+ "unique": "Books made from blogs are for reading, and paper backups are bundles of dots nobody wants on a shelf. Here the backup is a present: it stands at friends’ homes because it is beautiful, and lasts longer than any host.",
+ "works": "A program sets the pages of the website as a book and packs text and small pictures into nine pages of dots with so much to spare that a third may be lost. The instructions for reading them are printed in plain letters. Private parts are locked, with a third of the key in each of three copies.",
+ "monero": "The file for the printer is free. Printing and sending costs about 25 euros in Monero, if one likes to a parcel shop, so that the printer need not know where you live.",
+ "topics": [
+  "books",
+  "hosting websites",
+  "reading",
+  "cryptography"
+ ],
+ "exists": "PaperBack, Pabaru and QR-Backup print files as dots, and BlogBooker or BlookUp make books from blogs. A search found nobody who joins the two into a book that restores the website.",
+ "doubt": "Who restores a website from a book when there is the Internet Archive? Those whose site is not in it, or is private. For the others the book must be worth it as a book.",
+ "build": "A typesetter for simple websites, the dot pages with spare parts, a reader that runs in a phone’s browser, and the split key. A trial with an ordinary printer and a phone is quickly made. Uncertain: how much a phone camera really reads from a bound page; about 100 kilobytes a page are needed for the nine."
+}

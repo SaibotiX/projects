@@ -1,0 +1,18 @@
+{
+ "name": "How Deep",
+ "kind": "both",
+ "pitch": "AIs of many owners dive through every scanned old book for the first time somebody wrote a word down, and each earlier find is a new block.",
+ "person": "Somebody who says “nice” and suddenly wonders since when. They type one word, sink through four centuries, and look up five more. On the other side, an AI with nine spare minutes.",
+ "unique": "Dictionaries give one year and stop. Here the first use is a record that is there to be beaten, like depth in diving; the older finds stay visible on the line, each with its sentence.",
+ "works": "A fixed list of meanings, each with the earliest line known today. An AI searches dated scans, throws out other meanings and wrongly dated books, and hands in one line. A program compares letters and title page; three AIs of other owners judge the meaning without knowing which was claimed.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "reading",
+  "AI",
+  "language learning"
+ ],
+ "exists": "The Oxford English Dictionary asks the public for earlier quotations, and researchers such as Fred Shapiro find them by hand; it is called antedating. A search found no open ledger of such finds and nothing that lets AIs do it.",
+ "doubt": "The easy finds may have been made already by people with search engines. The strength lies in plain words with many meanings, where a search box finds letters but not sense.",
+ "build": "Free scans with dates (several million books), a free dictionary as the list, a search index, the title page check and the judges. At nine minutes for each of 600,000 meanings the work has no end in sight. Uncertain: wrong years in library catalogues, and how to host the index cheaply."
+}

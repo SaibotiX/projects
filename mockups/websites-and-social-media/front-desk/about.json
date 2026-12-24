@@ -1,0 +1,19 @@
+{
+ "name": "Front Desk",
+ "kind": "people",
+ "pitch": "Your website as a small hotel: see which people and which robots are in which room right now, hear from each who they are, and say at the front desk what they may do.",
+ "person": "Somebody with a website of their own about plum cakes and old radios. They look in with the evening tea, find a robot in the photos that has carried off 412 pages, and show it out.",
+ "unique": "Statistics count visitors, and defences shut robots out without a word. Here every visitor stands in a room and speaks, good robots and bad ones are told apart by whether they bring people, and your answer is the rule.",
+ "works": "A small program in front of the website sees which page is asked for, how fast and by whom, and checks whether a robot really comes from where it says. Known patterns become guests with a sentence. Rules slow down, turn away or keep out of single rooms.",
+ "monero": "The program is free. The list of robots, who sends them and whether they keep their word, is kept up to date by people and costs a small sum a year in Monero.",
+ "topics": [
+  "hosting websites",
+  "servers",
+  "internet traffic",
+  "AI",
+  "security"
+ ],
+ "exists": "Anubis and CrowdSec keep AI robots out, Crawler Analytics shows them in charts, GoAccess counts visitors live. A search found nothing that shows people and robots together in one house and lets the owner answer them.",
+ "doubt": "On a quiet website the hotel stands empty for hours, and on a large one it is overcrowded. It suits sites with some ten to some thousand visitors a day.",
+ "build": "A program for common web servers that reads each request, the list of known robots with their true addresses, the rules, and the house. Close to our Housemates, so parts can be shared. Uncertain: robots that pretend to be ordinary people; it must say honestly when it is only guessing."
+}

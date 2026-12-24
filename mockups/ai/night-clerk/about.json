@@ -1,0 +1,18 @@
+{
+ "name": "The Night Clerk",
+ "kind": "people",
+ "pitch": "An old, slow computer under the stairs with a small AI works through your pile at night, unnamed scans, photos, receipts, and in the morning a slip lies there with what it found and what it wants to ask.",
+ "person": "Somebody with 412 files called Scan0001 and an old computer in the cupboard. They say “good night” in the evening, read the slip with their coffee and answer two questions.",
+ "unique": "Everybody wants AI to be fast. This makes slowness harmless and turns old hardware into something useful, without a cloud. And it admits what it does not know: two honest questions in the morning in place of a hundred silent mistakes.",
+ "works": "A program for old computers fetches a small free AI once and then needs no internet. In the evening it takes work from the pile, says how many nights it will need, and in the morning lays out suggestions. Nothing is moved or renamed until you nod, and your answers count for the next night.",
+ "monero": "not used",
+ "topics": [
+  "AI",
+  "servers",
+  "security",
+  "reading"
+ ],
+ "exists": "Paperless-ngx with a local AI does much of this for people who like to set things up, and guides advise letting it run overnight. A search found no finished clerk for several kinds of piles, with a morning slip and questions, for a computer from the cupboard.",
+ "doubt": "Small AIs on old machines make mistakes, and a wrong date on a certificate is worse than none. It must show the place it read from beside each suggestion.",
+ "build": "One program that brings the AI along, four kinds of work, the slip as a page and on paper, and an honest measure of speed on the first evening. Uncertain: what an AI that fits eight gigabytes really reads from faded receipts; fifty real papers would tell."
+}

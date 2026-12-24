@@ -1,0 +1,18 @@
+{
+ "name": "Post for the Website",
+ "kind": "people",
+ "pitch": "A website with a real letterbox: readers print a card for the page they have read and write by hand, the owner photographs it, and it appears under that very page.",
+ "person": "Somebody with a website about old apples who switched off comments in 2016 because of the robots and has missed the readers since. And a reader of 81 who takes the card from the library.",
+ "unique": "Comments became worthless because they are free. A stamp and three days are enough to keep out every robot and all anger, and what comes is worth keeping. The square in the corner spares the owner all sorting.",
+ "works": "A small program makes a printable card for each page with its name in a square. The owner photographs what the post brings; the program finds the page, cuts the picture straight and suggests the text in type. The owner looks at each card and hangs it up or keeps it.",
+ "monero": "not used; the stamp is the price",
+ "topics": [
+  "hosting websites",
+  "communication",
+  "reading",
+  "social media"
+ ],
+ "exists": "A guesthouse shows its scanned guest book, and widgets let visitors draw with a finger. A search found no tool that sorts paper cards to single pages of a website by themselves.",
+ "doubt": "Who still has stamps and a printer in the house? Few, and few cards are exactly what is wanted; with none at all in half a year it is sad.",
+ "build": "Among the smallest here: a card for each page, reading the square, straightening the picture, a page for the owner and an insert for common website makers. Reading handwriting can run at home and may be wrong; the owner corrects it. Uncertain: only whether people write."
+}

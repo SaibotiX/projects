@@ -1,0 +1,18 @@
+{
+ "name": "Water My Server",
+ "kind": "people",
+ "pitch": "People with small servers look after each other’s while they travel, like neighbours who water plants: with a watering can, and without the key to the flat.",
+ "person": "The one person in the choir who understands the website, on the evening before three weeks in Norway. And the neighbour who looks at the window every morning with coffee and sees whether leaves hang.",
+ "unique": "Monitoring tools wake the owner. This gives a second person five safe things to do and nothing else, and says in plain words what is wrong. A server becomes something you can hand to a friend.",
+ "works": "A small program on each server measures its health and knows a handful of repairs that can be undone. The sitter gets a card with the ones the owner allowed, sees no files and no command line, and every step is written down. Days of sitting are swapped for days away.",
+ "monero": "Whoever has no friend with a server pays an experienced sitter about one euro a day in Monero, released when they are back and all is well. Neither side has to say who they are.",
+ "topics": [
+  "servers",
+  "hosting websites",
+  "communication",
+  "security"
+ ],
+ "exists": "There are alarm services for companies, and a club of Canadian photographers shares volunteer webmasters. A search found no exchange among owners of small servers and no card with safe repairs for a layperson.",
+ "doubt": "Whoever runs their own server often trusts nobody with it. The promise that a sitter can do only five harmless things must be easy to check.",
+ "build": "The program for common Linux servers with five repairs, the window with the plants, the chat and the count of days. Uncertain: whether the five repairs cover enough of what really goes wrong; a list of real failures from self-hosting forums would show it."
+}

@@ -1,0 +1,17 @@
+{
+ "name": "What Became of This Share?",
+ "kind": "both",
+ "pitch": "Lay an old share from the attic under the camera and see, station by station, what became of the company; AIs of many owners trace it through old papers, each step with proof.",
+ "person": "Somebody who clears out their grandfather’s desk and finds a sheet over a hundred crowns in a radio works. In ten seconds they know whether it is a claim, a picture for the wall or the souvenir of a swindle.",
+ "unique": "Such research is sold sheet by sheet today. Here the trail of a company is laid once and then open to everybody, and it is cut into single stations, so that no AI needs to know the whole story.",
+ "works": "The list is the companies in scanned yearbooks of the exchanges. An AI looks for the next station of one company, a merger, a new name, an end, and hands in the sentence from an official paper. A program finds it again in the scan, and two AIs of other owners must read the same from it. Then the station is a block.",
+ "monero": "not used",
+ "topics": [
+  "stocks",
+  "AI",
+  "reading"
+ ],
+ "exists": "Scripophily.com sells such research from an archive of its own, the New York Public Library offers its members a database of changes in capital, and ScripoTime lists papers for collectors. A search found no open book of these trails and nothing in which AIs lay them.",
+ "doubt": "Most trails end in nothing, and a wrong hope hurts. It must say “no claim” as clearly as “claim”, and it does not replace the word of a lawyer or a share office.",
+ "build": "Scanned yearbooks and official gazettes that are free to use, a search in them, the check of each sentence and the ledger. At four stations each and ten minutes a station 300,000 companies are some 200,000 hours. Uncertain: how many gazettes can be read by machine; one country and one decade would be the first try."
+}

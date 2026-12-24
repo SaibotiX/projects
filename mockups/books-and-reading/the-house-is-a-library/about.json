@@ -1,0 +1,17 @@
+{
+ "name": "The House Is a Library",
+ "kind": "people",
+ "pitch": "Each flat photographs one shelf, and out of it comes a poster for the stairwell with the spines of all the books; if you want one, you ring the bell.",
+ "person": "Somebody who was about to order a book that stands two floors above them. And Mr. Petrov, who is always at home and likes it when somebody rings.",
+ "unique": "The program works for one evening and then goes away; what remains is paper. And before anybody else sees the shelf, one covers the spines that are none of the neighbours’ business.",
+ "works": "One person in the house collects the photos, the program straightens them, reads the titles and draws the spines side by side. Everybody covers what they like, then it is printed on several sheets. Whoever borrows sticks a slip over the spine. The photos are deleted.",
+ "monero": "not used",
+ "topics": [
+  "books",
+  "reading",
+  "communication"
+ ],
+ "exists": "There are several apps for lending among neighbours, also for a single building: Bookyard, ShelfShare, sharemybooks. Programs that read spines from a photo exist as well, for instance ShelfSpot for public book boxes. Searches found none that ends as a poster and then needs nothing more.",
+ "doubt": "Somebody has to begin and ring at every door, and that is harder than the program. A list of titles from one evening would do nearly the same. And a poster shows every visitor what stands in which flat; valuable books do not belong on it.",
+ "build": "Reading spines from a photo is the only hard part, and the models for it exist; whether they run on an ordinary computer at home without sending the photos away must be tried. The rest is drawing and printing. One house with six flats is trial enough."
+}

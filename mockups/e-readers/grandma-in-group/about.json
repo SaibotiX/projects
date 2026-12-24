@@ -1,0 +1,18 @@
+{
+ "name": "Grandma Is in the Group",
+ "kind": "people",
+ "pitch": "What the family writes to Grandma turns up as a page in large print on an old e-reader on her kitchen table; she presses an answer or writes with her finger, and it stands in the family chat.",
+ "person": "A grandchild who is tired of printing photos and of hearing “nobody told me”. And Grandma, every morning with her coffee, who only ever turns a page.",
+ "unique": "Devices for old people are bought new, have a camera or only show messages. This uses the e-reader from the drawer, makes her a full member of the chat the family already has, and lets her answer in her own handwriting.",
+ "works": "A helper in the group sends on only what somebody marks for her table, and pictures. The e-reader’s own browser shows it as pages with three fitting answers and a surface to write on. Her answer goes back into the group as text or as a picture.",
+ "monero": "Free with a small computer in the family. A hosted table costs about three euros a month in Monero; the messages pass through locked, and nobody learns who has a grandmother that lives alone.",
+ "topics": [
+  "e-readers",
+  "chats of every kind",
+  "communication",
+  "servers"
+ ],
+ "exists": "KOMP is a screen with one knob for the old, Lovebox shows short messages, and MomBoard was one person’s e-ink board for his mother. A search found none that uses an ordinary old e-reader, joins an existing group and lets the person answer.",
+ "doubt": "WhatsApp, where most families are, lets no helper in officially. With Matrix, Telegram or Signal it works to different degrees; for WhatsApp families it might need a group of its own.",
+ "build": "Pages for the browsers of old Kindles, Kobos and Tolinos, a helper for one or two chats, the three answers and the writing surface. Uncertain: how well writing with a finger works on slow e-ink screens, and whether the browser stays open for days."
+}

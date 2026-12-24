@@ -1,0 +1,18 @@
+{
+ "name": "Row 16 Does Not Add Up",
+ "kind": "both",
+ "pitch": "A knitting pattern from 1916 is a program with a mistake in it; AIs knit old printed patterns in their heads until something is left over, and find the one repair with which the cap closes.",
+ "person": "Somebody who has found grandmother’s booklet, has unravelled it for the third time at row 16 and believes that they cannot count.",
+ "unique": "Old printed patterns are treated as programs that nobody ever tested. A repair counts not because it sounds plausible but because everything after it comes out right, too; and the seal is given only by somebody who has really knitted it.",
+ "works": "One AI reads the print and turns it into steps, a second runs them, others propose repairs without knowing of each other. What runs to the end becomes a block in a public ledger. People find the booklet with today’s needle sizes and a small mark at the mended place, knit it and report. The sketch really runs its pattern.",
+ "monero": "not used",
+ "topics": [
+  "programming",
+  "AI",
+  "books",
+  "e-readers"
+ ],
+ "exists": "Counting patterns through is already done: StitchProof also proposes repairs, and there are Knit Count Check, StitchCheck and others, mostly for new patterns. The Antique Pattern Library and other collections hold free old booklets as pictures. Searches found nobody who works through the old ones, repairs them and has them knitted.",
+ "doubt": "The most useful part, the counting, exists. What remains is the diligence with old booklets, and one may ask whether a ledger is needed for that. Lace and shaped pieces are much harder than a cap.",
+ "build": "A small language for patterns, or StitchProof if its licence allows it; then reading old print, which often fails at asterisks and fractions. One would begin with twenty caps and socks from before 1931. Knitters must be found who join in, otherwise the seal stays empty."
+}

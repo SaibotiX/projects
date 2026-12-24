@@ -1,0 +1,17 @@
+{
+ "name": "The Server Cuckoo",
+ "kind": "people",
+ "pitch": "A cuckoo clock looks after your small server at home: on the hour it checks five things and calls if all is well; if it stays silent, something is wrong.",
+ "person": "Somebody with photos, a website and a backup on a small computer at home, who does not want to look at curves and has switched off the warning mails long ago.",
+ "unique": "The good news makes the noise, and the bad news is the silence. So power cuts, dead wifi and a dead server are covered as well, without any message having to get through. And everybody in the kitchen understands it.",
+ "works": "An old phone in a wooden box, or a real cuckoo clock with a small motor, asks the server every hour about backup, website, space, certificate and the way in from outside. If all is well it calls. Whoever pulls the cord gets one sentence with what is wrong and what usually helps.",
+ "monero": "not used",
+ "topics": [
+  "servers",
+  "hosting websites",
+  "security"
+ ],
+ "exists": "Services such as Healthchecks and Cronitor also take silence for a failure, but then send a message, and Uptime Kuma draws tables. There are lamps and small displays on a Raspberry Pi. Searches found no clock that calls only when all is well.",
+ "doubt": "People do not easily notice what is missing: a cuckoo that has been silent for three days may be missed by nobody. And after two weeks the household may want to throw it out of the window.",
+ "build": "A web page for old phones and a handful of small checks that need only reading rights on the server. The real clock with a motor is handicraft and an extra. To be tried: whether one call at breakfast works better than one every hour."
+}
